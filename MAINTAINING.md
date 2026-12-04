@@ -47,7 +47,7 @@ Retention: the newest 3 alpha builds and every stable build are kept. The script
 
 ## Adding a language
 
-Planned, not yet available (no placeholder pages are published): Chinese (`zh`), Ukrainian (`uk`), German (`de`), Spanish (`es`), French (`fr`).
+Published: English, Russian, German, Ukrainian. Planned, not yet available (no placeholder pages are published): Chinese (`zh`), Spanish (`es`), French (`fr`).
 
 For a language code `xx`:
 

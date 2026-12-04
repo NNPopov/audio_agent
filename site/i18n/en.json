@@ -35,7 +35,9 @@
       "Calling a contact (the phone dialer opens, you press call) and routes in the maps app, with saved places such as home or work.",
       "Reading your unread text messages aloud, with numbers and codes hidden.",
       "Skip the answer that is being spoken, or rephrase your last question.",
-      "A light or dark theme, and a black screen for driving."
+      "Hear earlier answers again: say \"read the previous answer\" or \"go back two answers\", or press the play button on a message. Jump 15 seconds back or forward inside a spoken answer.",
+      "A light or dark theme, and a black screen for driving.",
+      "Voice in English, Russian and German (German is new and not yet proofread by a native-level reader). Screens in English, Russian, German and Ukrainian. Ukrainian is the interface only: the app does not understand or speak Ukrainian."
     ],
     "whatText2": "It has no server of its own and no account. It talks directly to AI services (Qwen and DeepSeek) with API keys that you enter yourself, so you need your own keys and an agreement with those providers.",
     "whoHeading": "Who it is for",
@@ -92,7 +94,7 @@
     "useText": "Short version:",
     "use": [
       "Hold the big Record button on the Agent tab, speak, and let go. The answer is spoken aloud.",
-      "Short commands work at once: \"pause\", \"next track\", \"set a timer for five minutes\", \"what time is it\".",
+      "Short commands work at once in the command languages you choose (by default the screen language): \"pause\", \"next track\", \"set a timer for five minutes\", \"what time is it\".",
       "Ask for music, reminders, notes and lists, calendar events, weather, calling a contact or a route.",
       "Use a remote control, a keyboard key, the notification button or a long press of the power button, so you do not have to touch the screen.",
       "Say \"what can you do\" to hear spoken help."
@@ -150,7 +152,7 @@
       "Hear the answer read aloud.",
       "Ask again. You are back at step 2, in the same chat, and it keeps what was said."
     ],
-    "s1Det": "You can stop, replay or skip an answer, or ask it to rephrase. Light and dark themes, four text sizes and a black screen for driving.",
+    "s1Det": "You can stop, replay or skip an answer, go back to earlier answers, or rephrase your question. Voice works in English, Russian and German (German is new, not yet proofread); screens also in Ukrainian, interface only. Light and dark themes, four text sizes and a black screen for driving.",
     "s2Label": "2 · Controls",
     "s2H": "One button can do six things.",
     "s2Lead": "Press it any way you can. Each kind of press can do something different, and you choose what.",

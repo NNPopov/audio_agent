@@ -87,20 +87,29 @@ If the Qwen check says "works", you are ready to talk.
 ## Your first conversation {#first}
 
 1. Open the Agent tab.
-2. Press and hold the big button "RECORD: hold and speak". Keep holding while you talk.
+2. Press and hold the wide record button labelled "hold and speak". Keep holding while you talk.
 3. Say something short, for example "what time is it" or "set a timer for one minute".
 4. Let go. The app sends your words, and the answer is spoken aloud. The text also appears in the chat.
 
 **Short or long answer.** A short answer is quick. A long answer is more detailed. On the remote control there are two record buttons for this. For the on-screen button, the notification and the power button, you choose in Settings, Ways to talk. You can also say "more detail" or "shorter" at any time.
 
 Buttons under the chat:
-- Stop / play: stops what is being spoken and cancels waiting requests. Music that was playing comes back.
-- Replay: speaks the last answer again.
-- Skip answer: cuts the answer that is being spoken and goes on to the next one.
-- Rephrase: deletes your last question and its answer from the chat and starts a new recording, so you can ask again.
+- Stop / play: pauses the spoken answer and resumes it from the same place. When nothing is paused, it plays the last answer.
+- Replay: plays the last answer again. Press again within 3 seconds for the answer before it, and so on. Hold it to jump 15 seconds back inside the answer.
+- Skip answer: cuts the answer that is being spoken and goes on to the next one. Hold it to jump 15 seconds forward.
+- Rephrase: deletes your last question and its answer from the chat, so you can record the question again.
 - Model: switches the AI model. Normally you do not need it.
 
+A message of the assistant also has a small play button, as long as its sound is still on the phone.
+
 To start a fresh conversation, say "new chat".
+
+### Languages
+
+- The screens are in English, Russian, German or Ukrainian: like the phone, or as chosen in Settings, Language and look.
+- Voice (commands, spoken phrases, help) works in English, Russian and German. German is new and has not yet been proofread by a native-level reader.
+- Ukrainian is the interface only. The app does not understand or speak Ukrainian, because the speech provider does not support it. With a Ukrainian screen, spoken phrases and help are in Russian.
+- In the same section you choose "Voice commands: primary language" (by default "Same as the screen"; Russian when the screen is Ukrainian) and, if you wish, "Voice commands: second language". Short commands run at once only in these languages. A phrase in another language goes to the AI model.
 
 ## Hands-free control {#hands-free}
 
@@ -119,7 +128,9 @@ The app has ready profiles, and you can make your own for any remote. As an exam
 - Heart: switch model. Star: new chat.
 - R1: unlock.
 
-You do not need a remote with many buttons. The buttons only replace spoken commands: instead of saying "stop" or "repeat" you press a button. Everything in the list above can also be said, and with one button (see "One button only") you can do the same things by voice.
+You do not need a remote with many buttons. The buttons only replace spoken commands: instead of saying "stop" or "repeat" you press a button. Most of the list above can also be said, and with one button (see "One button only") you can do the same things by voice.
+
+A few more actions are in no ready profile, and you can give them to a button yourself: "Back 15 s (answer)" and "Forward 15 s (answer)" jump inside the spoken answer; "Confirm (yes to the delete question)" and "Cancel (no to the delete question)" answer the question the app asks before it deletes something.
 
 The remote locks itself after 15 seconds without presses, to avoid stray presses in a pocket. Press R1 to unlock. If the phone screen is off, the first press of R1 only wakes the screen. Press R1 a second time. This is normal.
 
@@ -154,7 +165,7 @@ See "Optional: the power button" above.
 ## What you can say and what you can press {#say}
 
 There are two kinds of controls, and the second is optional.
-- Voice commands: you just say them. Nothing to set up. You can speak normally, the exact words do not matter much, in English or Russian.
+- Voice commands: you just say them. Nothing to set up. You can speak normally, the exact words do not matter much. Use English, Russian or German; short commands run at once only in your command languages (see "Languages").
 - Buttons: actions that you can give to a button of a remote, a keyboard key or the on-screen button. You may give them, or not. Each of them also has a voice phrase or a button on the screen, so one button and your voice are enough.
 
 Short commands such as pause, next track or the time work at once, without the AI model. A phrase counts as short when the recording lasts up to about 4.5 seconds or has at most 8 words, and the whole phrase matches a command. A timer set in any other wording, or with a correction ("set a timer for ten, no, for fifteen minutes"), goes through the model. Right after you search past chats, short phrases such as "show more", "previous results", "read the results again" and "open the second one" also work at once. Short requests such as the weather, the time or a timer are marked as commands and deleted from the chat after a day. To keep one, add "and put this in the chat". A phrase the phone does not recognise as a command is not lost: it goes to the AI model (LLM) on its own. Such requests take a few seconds.
@@ -170,11 +181,13 @@ The page [Voice commands](../../commands/en/) lists every group of commands and 
     - With a document attached: "Which section covers the double charge?" "What is in chapter five?"
   - The answer
     - "More detail." "Shorter." "Repeat."
+    - "Read the previous answer." "Go back two answers."
     - "Skip the answer." "Rephrase my last question."
   - Music (music files must be on the phone)
     - "Play (artist name)." "Play the album ..." "Play the track ..."
     - "Pause", "next track", "previous track", "what's playing".
     - "Louder", "quieter", "volume 50 percent".
+    - On the Player tab, hold Previous or Next to go 10 seconds back or forward in the track.
     - "Save the playlist ..." "Play the playlist ..."
   - Time and reminders
     - "What time is it?"
@@ -242,13 +255,29 @@ A chat with a document has a paperclip mark in the list of chats. When you delet
 - "Find the chat about Kafka" searches your past chats by topic. Then say "open chat" and its name.
 - "Split the chat, the last three questions into a new chat" moves the end of a conversation to a new chat.
 
-On the screen: tap a chat in the list to open it. Press and hold a chat to copy its brief summary, copy the whole chat, delete it or paste a document. Press and hold a message and choose to start a new chat from there (the branch). Deleting a chat and branching are done on the screen, not by voice.
+On the screen: tap a chat in the list to open it. Press and hold a chat to copy its brief summary, copy the whole chat, delete it or paste a document. Press and hold a message and choose to start a new chat from there (the branch); branching is done on the screen.
+
+You can also delete the open chat by voice: "delete this chat". The app asks first; answer "yes, delete" or "no". A deleted chat stays in the trash for 7 days: say "restore the chat", or use the "Trash" line at the end of the chat list.
+
+### Memory
+
+The assistant can keep short facts about you between chats. In Settings, Memory they are listed by topic; you can change or delete them or switch memory off. By voice: "what do you remember about me", "forget everything about cars". Long press a chat and choose "Topics…" to see or set its topics. The option "Past chats by topic in a new chat" is off by default.
+
+### Voice and answer settings
+
+Settings, Voice and answers also holds:
+- "Recognition": streaming (shortest wait, costs about 2.6 times more), in parts (default) or whole recording;
+- "If Qwen recognition fails, use DeepSeek" (off by default; needs the DeepSeek key; the recording then goes to DeepSeek);
+- "Longest recording": 2 (default), 5, 10 or 15 minutes; 4 at most for a whole recording;
+- "Web searches per request": 3 (default), 5, 7 or 10;
+- "Qwen model": the model Qwen answers with;
+- "Spoken answers kept": how many of the latest spoken answers stay on the phone to be played again (50 by default).
 
 ## Saved places, themes and the black screen {#places}
 
 **Saved places.** In Settings, then Saved places, tap "Add place". Give it a name such as "home", "work" or "doctor". You can add other names for it, an address or coordinates, or tap "My location now". Then say "take me to the doctor" and the maps app opens with the route. You can also say "remember this place as cottage" when you are there.
 
-**Themes.** In Settings, then Language and look, you can choose the screen language (English or Russian, or like the phone) and the theme: Light, Dark, or Like the system.
+**Themes.** In Settings, then Language and look, you can choose the screen language (English, Russian, German, Ukrainian, or "System default"; see "Languages"), the voice command languages and the theme: Light, Dark, or Like the system.
 
 **Black screen.** In the same section, the button "Black screen" shows a fully black, dim screen that ignores touches and stays on. It is meant for driving, so the screen does not light up. To leave it, press Back or Esc on a connected keyboard, or press the power button.
 

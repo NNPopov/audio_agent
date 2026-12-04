@@ -12,7 +12,7 @@ There are two paths. Every group below says which one its phrases take.
 
 **Through the model.** The AI model understands everything else. It accepts free wording, long sentences and corrections on the way, for example: "set a timer for ten, no, better for fifteen minutes". The answer takes a few seconds.
 
-The screen language does not matter. English and Russian phrases always work, and the answer comes in the language of your phrase. A phrase that mixes two languages ("play next трек") goes to the model.
+Phrases that run at once work only in your command languages: Settings, Language and look, "Voice commands: primary language" (by default "Same as the screen"; Russian when the screen is Ukrainian) and, if you choose one, "Voice commands: second language". Commands exist in English, Russian and German. German is new and has not yet been proofread by a native-level reader; Ukrainian is an interface language only and has no voice commands. A phrase in another language goes to the model, and the answer comes in the language of your phrase (English, Russian or German). A phrase that mixes two languages ("play next трек") also goes to the model. The examples below are in English.
 
 **Service exchanges.** Short requests such as the weather, the time, a timer, reminders, music and chat control are marked as commands. They are not kept in the brief summary and the memory of the chat, and they are deleted after a day. To keep such an exchange in the chat, add "and put this in the chat" to the phrase.
 
@@ -51,11 +51,18 @@ The screen language does not matter. English and Russian phrases always work, an
 **Through the model.**
 - "Remember that I already published the privacy policy." "Don't explain Docker to me."
 - "Forget number 3." "Forget that I know the privacy policy."
-- "Forget everything." The app asks once, answer "yes".
+- "Forget everything." "Forget everything about cars." The app asks first: answer "yes, delete" or "no". A bare "yes" deletes nothing.
+- "What do you remember about cars?" Reads one topic only.
 - "Turn memory off." "Turn memory on."
 
 **Runs at once, without the model.**
 - "What do you remember about me?" "What is in your memory?" Reads the list with numbers.
+
+### Delete a chat
+
+**Through the model.**
+- "Delete this chat." Only the open chat. The app asks first: answer "yes, delete" or "no".
+- "Restore the chat." Brings back the chat deleted last. A deleted chat stays in the trash for 7 days.
 
 ### Documents and connected services
 
@@ -68,6 +75,8 @@ The screen language does not matter. English and Russian phrases always work, an
 **Runs at once, without the model.**
 - "More detail." For the whole chat. "Shorter."
 - "Repeat." "Say that again." Repeats the last answer.
+- "Read the previous answer." Say it again to go one answer further back.
+- "Go back two answers." The number as a word or a digit. The saved sound of the open chat is played; if the sound of an answer is gone, the app says so.
 - "Skip the answer." "Skip the recording." "Stop reading." Cuts the spoken answer, the next one follows.
 - "Stop." "Stop the playback." "Stop the playback, please." Stops everything that sounds: the answer and the music. The music queue is kept.
 - "Rephrase my last question." Deletes the last question with its answer so that you can ask it again.
@@ -105,7 +114,7 @@ The music files must be on the phone.
 **Through the model.**
 - "Save this as the playlist Road."
 - "Play the playlist Road." "What playlists do I have?"
-- "Delete the playlist Road." The app asks you to confirm.
+- "Delete the playlist Road." The app asks you to confirm: answer "yes, delete" or "no". Deleting a reminder or a saved place asks the same way.
 
 ## Time, timer, reminders, calendar {#time}
 

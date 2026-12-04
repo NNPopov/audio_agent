@@ -15,8 +15,11 @@ What it can do, all by voice:
 - Weather, time, news and web search (search and news need a DeepSeek key).
 - Calendar, calling a contact, routes and saved places, reading unread text messages aloud.
 - Skip the answer that is being spoken, rephrase your last question, light and dark themes.
+- Hear earlier answers again by voice or with the play button on a message, and jump back or forward inside a spoken answer.
 
-**Web page and downloads:** https://nnpopov.github.io/audio_agent/ (English and Russian)
+**Languages.** Voice (commands, spoken phrases, help): English, Russian, German (German is new and not yet proofread by a native-level reader). App screens: English, Russian, German, Ukrainian. Ukrainian is the interface only: the app does not understand or speak Ukrainian.
+
+**Web page and downloads:** https://nnpopov.github.io/audio_agent/ (English, Russian, German and Ukrainian)
 
 **Status: ALPHA.** Earlier than beta. It is experimental software made by one person: expect bugs, missing features and changes without notice, and do not rely on it for anything important or safety-critical. No guarantee of support or updates.
 
@@ -30,7 +33,7 @@ Requires Android 12 or newer. The app is not in Google Play.
 2. Open the file on the phone. Android asks to allow installing apps from that source (your browser or file manager): allow it for this install. Play Protect may warn that the app is unknown; that is expected for an app outside Google Play.
 3. Open Audio Agent, read the first screens (they explain each permission) and enter your own API keys in Settings.
 
-Step by step, for beginners: the [user guide](https://nnpopov.github.io/audio_agent/guide/) ([по-русски](https://nnpopov.github.io/audio_agent/guide/ru/)).
+Step by step, for beginners: the [user guide](https://nnpopov.github.io/audio_agent/guide/) ([по-русски](https://nnpopov.github.io/audio_agent/guide/ru/), [Deutsch](https://nnpopov.github.io/audio_agent/guide/de/), [українською](https://nnpopov.github.io/audio_agent/guide/uk/)).
 
 ## You need your own keys
 

@@ -10,7 +10,9 @@
 <meta name="referrer" content="no-referrer">
 <link rel="stylesheet" href="../../assets/style.css">
 <link rel="alternate" hreflang="en" href="../en/">
+<link rel="alternate" hreflang="de" href="../de/">
 <link rel="alternate" hreflang="ru" href="../ru/">
+<link rel="alternate" hreflang="uk" href="../uk/">
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -20,7 +22,9 @@
 <nav class="langs" aria-label="Language">
 <ul>
 <li><a href="../en/" lang="en" hreflang="en" aria-current="page">English</a></li>
+<li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li>
 <li><a href="../ru/" lang="ru" hreflang="ru">Русский</a></li>
+<li><a href="../uk/" lang="uk" hreflang="uk">Українська</a></li>
 </ul>
 </nav>
 </div>
@@ -35,7 +39,7 @@
 <p>There are two paths. Every group below says which one its phrases take.</p>
 <p><strong>Runs at once, without the model.</strong> The phone recognises short phrases itself and runs them in a fraction of a second. The whole phrase must match. The recording must be no longer than about 4.5 seconds, or no longer than 8 words. &quot;Please&quot; and filler words such as &quot;okay&quot; or &quot;well&quot; are not counted, wherever they are in the phrase. If the phone does not recognise a phrase as a command (it is longer, worded differently or has a correction), nothing is lost: it goes to the AI model (LLM) on its own, which carries out the request.</p>
 <p><strong>Through the model.</strong> The AI model understands everything else. It accepts free wording, long sentences and corrections on the way, for example: &quot;set a timer for ten, no, better for fifteen minutes&quot;. The answer takes a few seconds.</p>
-<p>The screen language does not matter. English and Russian phrases always work, and the answer comes in the language of your phrase. A phrase that mixes two languages (&quot;play next трек&quot;) goes to the model.</p>
+<p>Phrases that run at once work only in your command languages: Settings, Language and look, &quot;Voice commands: primary language&quot; (by default &quot;Same as the screen&quot;; Russian when the screen is Ukrainian) and, if you choose one, &quot;Voice commands: second language&quot;. Commands exist in English, Russian and German. German is new and has not yet been proofread by a native-level reader; Ukrainian is an interface language only and has no voice commands. A phrase in another language goes to the model, and the answer comes in the language of your phrase (English, Russian or German). A phrase that mixes two languages (&quot;play next трек&quot;) also goes to the model. The examples below are in English.</p>
 <p><strong>Service exchanges.</strong> Short requests such as the weather, the time, a timer, reminders, music and chat control are marked as commands. They are not kept in the brief summary and the memory of the chat, and they are deleted after a day. To keep such an exchange in the chat, add &quot;and put this in the chat&quot; to the phrase.</p>
 <h2 id="chats">Chats and memory</h2>
 <h3>New and previous chat</h3>
@@ -70,12 +74,19 @@
 <ul>
 <li>&quot;Remember that I already published the privacy policy.&quot; &quot;Don&#39;t explain Docker to me.&quot;</li>
 <li>&quot;Forget number 3.&quot; &quot;Forget that I know the privacy policy.&quot;</li>
-<li>&quot;Forget everything.&quot; The app asks once, answer &quot;yes&quot;.</li>
+<li>&quot;Forget everything.&quot; &quot;Forget everything about cars.&quot; The app asks first: answer &quot;yes, delete&quot; or &quot;no&quot;. A bare &quot;yes&quot; deletes nothing.</li>
+<li>&quot;What do you remember about cars?&quot; Reads one topic only.</li>
 <li>&quot;Turn memory off.&quot; &quot;Turn memory on.&quot;</li>
 </ul>
 <p><strong>Runs at once, without the model.</strong></p>
 <ul>
 <li>&quot;What do you remember about me?&quot; &quot;What is in your memory?&quot; Reads the list with numbers.</li>
+</ul>
+<h3>Delete a chat</h3>
+<p><strong>Through the model.</strong></p>
+<ul>
+<li>&quot;Delete this chat.&quot; Only the open chat. The app asks first: answer &quot;yes, delete&quot; or &quot;no&quot;.</li>
+<li>&quot;Restore the chat.&quot; Brings back the chat deleted last. A deleted chat stays in the trash for 7 days.</li>
 </ul>
 <h3>Documents and connected services</h3>
 <p><strong>Through the model.</strong></p>
@@ -88,6 +99,8 @@
 <ul>
 <li>&quot;More detail.&quot; For the whole chat. &quot;Shorter.&quot;</li>
 <li>&quot;Repeat.&quot; &quot;Say that again.&quot; Repeats the last answer.</li>
+<li>&quot;Read the previous answer.&quot; Say it again to go one answer further back.</li>
+<li>&quot;Go back two answers.&quot; The number as a word or a digit. The saved sound of the open chat is played; if the sound of an answer is gone, the app says so.</li>
 <li>&quot;Skip the answer.&quot; &quot;Skip the recording.&quot; &quot;Stop reading.&quot; Cuts the spoken answer, the next one follows.</li>
 <li>&quot;Stop.&quot; &quot;Stop the playback.&quot; &quot;Stop the playback, please.&quot; Stops everything that sounds: the answer and the music. The music queue is kept.</li>
 <li>&quot;Rephrase my last question.&quot; Deletes the last question with its answer so that you can ask it again.</li>
@@ -123,7 +136,7 @@
 <ul>
 <li>&quot;Save this as the playlist Road.&quot;</li>
 <li>&quot;Play the playlist Road.&quot; &quot;What playlists do I have?&quot;</li>
-<li>&quot;Delete the playlist Road.&quot; The app asks you to confirm.</li>
+<li>&quot;Delete the playlist Road.&quot; The app asks you to confirm: answer &quot;yes, delete&quot; or &quot;no&quot;. Deleting a reminder or a saved place asks the same way.</li>
 </ul>
 <h2 id="time">Time, timer, reminders, calendar</h2>
 <h3>Time and timer</h3>

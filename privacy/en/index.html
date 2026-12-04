@@ -10,7 +10,9 @@
 <meta name="referrer" content="no-referrer">
 <link rel="stylesheet" href="../../assets/style.css">
 <link rel="alternate" hreflang="en" href="../en/">
+<link rel="alternate" hreflang="de" href="../de/">
 <link rel="alternate" hreflang="ru" href="../ru/">
+<link rel="alternate" hreflang="uk" href="../uk/">
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -20,7 +22,9 @@
 <nav class="langs" aria-label="Language">
 <ul>
 <li><a href="../en/" lang="en" hreflang="en" aria-current="page">English</a></li>
+<li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li>
 <li><a href="../ru/" lang="ru" hreflang="ru">Русский</a></li>
+<li><a href="../uk/" lang="uk" hreflang="uk">Українська</a></li>
 </ul>
 </nav>
 </div>
@@ -29,13 +33,14 @@
 <div class="wrap">
 
 <h1>Privacy policy: Audio Agent</h1>
-<p>Last updated: 2026-11-22. Русская версия: <a href="../ru/">Русский</a>.</p>
+<p>Last updated: 2026-11-29. Русская версия: <a href="../ru/">Русский</a>.</p>
 <p>Audio Agent is a voice assistant for Android. You press a button, speak, and the assistant answers aloud and can run actions such as music, timers, reminders, notes and calls. This policy says in plain words what the app handles, where it goes and how you delete it.</p>
 <h2>The short version</h2>
 <ul>
 <li>The app has <strong>no server of its own</strong>. The developer does not receive your voice, your text, your chats or your settings.</li>
 <li>The app has <strong>no accounts, no analytics, no advertising and no tracking</strong> of any kind.</li>
 <li>To answer you, the app sends your <strong>voice recording and the text of your requests</strong> directly from your phone to the AI providers whose keys you entered (Qwen and DeepSeek). The keys are yours, and so is your agreement with those providers.</li>
+<li>If you add <strong>remote tool servers (MCP)</strong> yourself, the app contacts only those servers, and what a connected server returns goes to the language model above (see &quot;Remote tool servers (MCP)&quot;).</li>
 <li>Everything else (chats, reminders, notes, playlists, settings, the event log) stays <strong>on your phone</strong> until you delete it.</li>
 </ul>
 <h2>What the app handles and where it goes</h2>
@@ -66,9 +71,29 @@
 <li><strong>Music on the phone</strong>: the app reads the list of audio files on your phone to play them. A track or playlist name you say is part of your request.</li>
 </ul>
 <h3>Stored only on your phone</h3>
-<p>Chats and their messages, audio of the latest spoken answers, recordings of your latest requests (the newest 30 are kept, older ones are deleted automatically), reminders, notes and lists, saved places (name and coordinates), playlists and play history, documents you attached, token counters, settings, remote-control profiles and the event log. Your API keys are stored in the app&#39;s private storage on the phone. App data is excluded from Android backup.</p>
+<p>Chats and their messages, memory lines (see &quot;Memory across chats&quot;), audio of the latest spoken answers, recordings of your latest requests (the newest 30 are kept, older ones are deleted automatically), reminders, notes and lists, saved places (name and coordinates), playlists and play history, documents you attached, token counters, settings, remote-control profiles, the list of remote tool servers you added (with their keys, see &quot;Remote tool servers (MCP)&quot;) and the event log. Your API keys are stored in the app&#39;s private storage on the phone. App data is excluded from Android backup.</p>
 <p>The <strong>event log</strong> is a diagnostic text file on the phone. By default it is brief: it records what happened (for example &quot;request accepted, 54 characters&quot;), not what you said, names or error messages. A detailed level exists as an option you can switch on yourself for troubleshooting. The log keeps about the last 300 lines and is rotated by size. It never leaves the phone unless you press &quot;Share log&quot; and send it yourself; you see what is sent before it goes anywhere.</p>
 <p>If you save the audio of a chat to your music library (&quot;save chat audio&quot;), the files go to the folder Music/AudioAgent on your phone. They are ordinary files that stay until you delete them.</p>
+<h3>Memory across chats</h3>
+<p>The assistant can keep short facts about you between chats, for example &quot;knows what a signing key is&quot; or &quot;already published the privacy policy&quot;, so that it does not explain the same thing again. This is the &quot;Memory&quot; feature, and it is <strong>on by default</strong>; you can switch it off in Settings &gt; Memory or by saying &quot;turn memory off&quot;.</p>
+<ul>
+<li><strong>What it holds.</strong> Short lines of text in your own words: facts about you, things you told the assistant that you know or have done, and topics already covered. A line is created when you ask (&quot;remember that ...&quot;), when you type it on the Memory screen, or by the assistant at the end of a chat, from what <strong>you</strong> said in that chat. The assistant&#39;s own answers, documents, web pages, message contents and the results of actions are not used as a source.</li>
+<li><strong>What it never holds.</strong> Passwords, keys and tokens, phone, card and account numbers, message contents, addresses, and health, politics, religion and money details, and workplace access, mobile operator and country of residence. The app refuses such lines even if you ask for them. Lines about your interests and skills, your family and the age of a child, or where you are from may be kept, because they help the assistant answer at your level; you can see, change and delete each line.</li>
+<li><strong>Where it is.</strong> On your phone only, in the app&#39;s private storage (it is excluded from Android backup).</li>
+<li><strong>What is sent.</strong> The saved lines are part of the text sent with your requests to the language model you selected (Qwen or DeepSeek, see above), in the same way as the earlier messages of a chat. At the end of a chat, a short request with the numbered lines and <strong>your own messages of that chat</strong> (with keys, e-mail addresses, links and long numbers removed) goes to the same provider&#39;s cheaper model to find facts worth keeping. Nothing goes to the developer. In the same way, a second short request at the end of a chat, with only <strong>your own messages</strong> of that chat (the same removal of keys, e-mail addresses, links and long numbers), asks the cheaper model for up to two topics of the chat, a few tags and a one or two sentence summary of what you asked; they stay on your phone with the chat, group the memory lines by topic and are not made for private chats or chats that hold only commands. If you switch on &quot;Past chats by topic in a new chat&quot; (off by default), short summaries of your earlier chats and their numbers are added to the text of a new chat&#39;s first request so the assistant can refer to them and open one when you ask.</li>
+<li><strong>Your control.</strong> Settings &gt; Memory shows every line; you can change, delete or add lines, delete all of them, and switch the feature off. By voice: &quot;what do you remember about me&quot;, &quot;forget number 3&quot;, &quot;forget everything&quot;, &quot;turn memory off&quot;. With memory off, no line is sent or saved and the lines already stored stay on the phone, unused, until you delete them. Clear data or uninstalling the app deletes them too.</li>
+</ul>
+<h3>Remote tool servers (MCP)</h3>
+<p>In Settings &gt; Keys &gt; &quot;MCP servers&quot; you can add remote tool servers (the Model Context Protocol), for example a server with your own archive of recordings and transcripts. <strong>Only you add servers</strong>, and the app contacts only the servers you added.</p>
+<ul>
+<li><strong>What you enter and where it is stored.</strong> A name, an address, a key and a short description. They are stored on your phone only, in a file in the app&#39;s private storage. The app does <strong>not encrypt this file</strong> in this version. The list is not part of any export the app makes, is excluded from Android backup and is never written to the event log. &quot;Delete server&quot; removes the entry together with its key.</li>
+<li><strong>When the app contacts a server.</strong> When you press &quot;Check&quot;, when you connect the service to a chat, and later in that chat when the assistant needs the service&#39;s tools or calls one. A server you have not checked or connected to a chat is not contacted. Each request carries your key to that server, so that the server knows who is asking.</li>
+<li><strong>What goes to the server.</strong> The arguments of each call (for example search words or an identifier), which the language model fills in from your request, and the key. Your voice recording and your chat as a whole are not sent to the server.</li>
+<li><strong>What goes to the language model.</strong> While a service is connected to a chat, the names, descriptions and parameters of its tools and the results of its calls (for example the text of a call transcript, at most 12,000 characters per result) are sent to the language model you selected (Qwen or DeepSeek) as part of your request, like any other tool result. When you ask which services you have, the names and short descriptions of the services you added are sent there too. The names of the servers you added are also sent to Qwen speech recognition as a vocabulary hint, so that they are written as you set them up. A service works only in the chat you connected it to.</li>
+<li><strong>What stays on the phone.</strong> The chat keeps your questions and the assistant&#39;s answers, which may quote or summarize what the service returned; the raw results of the calls are not saved as separate messages. Later requests in the same chat send those earlier messages to the language model, as for any chat. The fact that a service is connected to a chat (its name and the time) is stored with the chat, and deleting the chat deletes it.</li>
+<li><strong>The log.</strong> The brief event log records counts and a plain word such as &quot;connected&quot; or &quot;key refused&quot;, never the address, the key, the tool arguments or the results. The detailed level, which you switch on yourself, also shows the server name and the first part of the arguments and results, but still never the address or the key.</li>
+<li><strong>The server&#39;s operator is a separate party.</strong> What a server does with your requests and with the key is governed by its operator and that operator&#39;s own terms and privacy policy, not by this one. Add only servers you trust.</li>
+</ul>
 <h3>Report an answer</h3>
 <p>The long-press menu of an assistant answer has &quot;Report this answer&quot;. It builds a text from that answer (and, if you tick the box, your question before it), the app version and the model name, and shows it to you. Only when you press Send does it go to your mail app or the Android share sheet, and you choose the recipient. The app sends nothing by itself.</p>
 <h2>The accessibility service</h2>
@@ -79,7 +104,7 @@
 <table>
 <thead><tr><th scope="col">Permission</th><th scope="col">Why</th></tr></thead><tbody>
 <tr><td>Microphone</td><td>Recording your request, only while you record. A notification shows that the app is ready; the microphone is used only during a recording.</td></tr>
-<tr><td>Internet</td><td>Reaching the providers listed above.</td></tr>
+<tr><td>Internet</td><td>Reaching the providers listed above and the remote tool servers you add.</td></tr>
 <tr><td>Notifications</td><td>The notification of the running service, reminders and the player.</td></tr>
 <tr><td>Calendar, Contacts, Location</td><td>The optional features above, only when you ask.</td></tr>
 <tr><td>Music and audio files</td><td>Playing your music.</td></tr>
@@ -89,15 +114,16 @@
 <h2>How long data is kept and how to delete it</h2>
 <ul>
 <li>The developer holds none of your data, so there is nothing to delete on a server. The providers keep data under their own rules; see their policies and your accounts with them.</li>
-<li>Delete chats, notes, reminders, playlists and saved places inside the app.</li>
+<li>Delete chats, notes, reminders, playlists, saved places and memory lines inside the app (Settings &gt; Memory, or by voice).</li>
 <li>Delete everything the app stores: Android Settings &gt; Apps &gt; Audio Agent &gt; Storage &gt; Clear data, or uninstall the app. Files you saved to Music/AudioAgent are separate; delete them in your file manager.</li>
 <li>Revoke a permission at any time in Android Settings &gt; Apps &gt; Audio Agent &gt; Permissions.</li>
 <li>To stop using a provider, delete its key in the app and revoke the key in the provider&#39;s console.</li>
+<li>To stop using a remote tool server, switch it off or press &quot;Delete server&quot; in Settings &gt; Keys &gt; &quot;MCP servers&quot; and revoke its key with the server&#39;s operator. The server&#39;s own copy of your requests is deleted by its operator, not by the app.</li>
 </ul>
 <h2>Children</h2>
 <p>The app is not directed at children under 13 and is not meant to be used by them. It does not knowingly collect their data. The app has no accounts and the developer has no server, so there is nothing for a parent to request from the developer; a parent can delete the data on the phone as described above.</p>
 <h2>Security</h2>
-<p>All traffic to the providers uses HTTPS. Your keys stay in the app&#39;s private storage and are not written to the event log. Nothing is sold or shared with advertisers.</p>
+<p>All traffic to the providers uses HTTPS. For remote tool servers the Settings screen asks for an https address (plain http is accepted only for a server on your own network). Your keys, including the keys of remote tool servers, stay in the app&#39;s private storage and are not written to the event log; the app does not additionally encrypt the keys of remote tool servers. Nothing is sold or shared with advertisers.</p>
 <h2>Changes to this policy</h2>
 <p>When the app changes what it handles, this policy is updated and the &quot;Last updated&quot; date changes. The current version is the one at the address linked from the app (Settings &gt; Help and feedback &gt; Privacy policy).</p>
 <h2>Contact</h2>

@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "0.2.0-alpha.6",
+      "tag": "v0.2.0-alpha.6",
+      "date": "2026-12-04",
+      "channel": "alpha",
+      "file": "audio-agent-0.2.0-alpha.6.apk",
+      "sha256": "6bd9981e06aba614e736fe0133ac8288b563e9c3db60cefad305a242181f1aea",
+      "size": 7166595,
+      "notes": "German added (screens, voice commands, spoken answers and help; not yet proofread); Ukrainian screens (voice does not work in Ukrainian); you choose the command languages; replay earlier answers and jump 15 seconds back or forward; memory grouped by topic; new voice and answer settings."
+    },
+    {
       "version": "0.2.0-alpha.5",
       "tag": "v0.2.0-alpha.5",
       "date": "2026-11-27",
@@ -19,16 +29,6 @@
       "sha256": "f0f3fd11b4c297b4ef92b54a0cb4d0c88fa21c2285d0bcc06ef569150b2de0c2",
       "size": 5006944,
       "notes": "Stop keeps the music queue and place (\u0027resume\u0027 plays on), new \u0027clear the queue\u0027 command; \u0027stop the playback, please\u0027 and other polite words anywhere in a short command; the assistant no longer says it will remember without saving; links to the program site, the guide and all voice commands in Settings."
-    },
-    {
-      "version": "0.2.0-alpha.3",
-      "tag": "v0.2.0-alpha.3",
-      "date": "2026-11-25",
-      "channel": "alpha",
-      "file": "audio-agent-0.2.0-alpha.3.apk",
-      "sha256": "e6ce010e304787692d18bbe5037c4720fb67faefdee96d404349eb0745f111c8",
-      "size": 4989832,
-      "notes": "Timer through the model and short phrases up to 8 words; fast phrases after a past-chat search (more, previous results, open the second one); weather, time, timer and similar exchanges are marked as commands unless you say \u0027keep this in the chat\u0027."
     }
   ]
 }
