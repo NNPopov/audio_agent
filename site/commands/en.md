@@ -14,7 +14,7 @@ There are two paths. Every group below says which one its phrases take.
 
 Phrases that run at once work only in your command languages: Settings, Language and look, "Voice commands: primary language" (by default "Same as the screen"; Russian when the screen is Ukrainian) and, if you choose one, "Voice commands: second language". Commands exist in English, Russian and German. German is new and has not yet been proofread by a native-level reader; Ukrainian is an interface language only and has no voice commands. A phrase in another language goes to the model, and the answer comes in the language of your phrase (English, Russian or German). A phrase that mixes two languages ("play next трек") also goes to the model. The examples below are in English.
 
-**Service exchanges.** Short requests such as the weather, the time, a timer, reminders, music and chat control are marked as commands. They are not kept in the brief summary and the memory of the chat, and they are deleted after a day. To keep such an exchange in the chat, add "and put this in the chat" to the phrase.
+**Service exchanges.** Short requests such as the weather, the time, a timer, reminders, music and chat control are marked as commands. They are not kept in the brief summary and the memory of the chat, and they are deleted after a day. To keep such an exchange in the chat, add "and put this in the chat" to the phrase. In the chat on the screen, a command or music exchange is shown as one line; tap it to open it.
 
 ## Chats and memory {#chats}
 
@@ -68,6 +68,9 @@ Phrases that run at once work only in your command languages: Settings, Language
 
 **Through the model.**
 - When a document is attached to the chat: "Which section covers the double charge?" "What is in chapter five?"
+- "Which documents are in this chat?" Names them with numbers and sizes.
+- "Remove document 2 from this chat." The app names the document and waits for "yes" or "no" (here a plain "yes" is enough). It leaves only this chat and stays on the phone; no voice command deletes a document for good (use Settings, Documents).
+- After a split the app may ask whether to attach the earlier documents to the new chat: answer "yes" or "no".
 - MCP services that you added in Settings: "Which services are connected?" "Connect the transcriber." "Disconnect the transcriber." "Disconnect all."
 
 ## The answer {#answer}

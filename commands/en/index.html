@@ -40,7 +40,7 @@
 <p><strong>Runs at once, without the model.</strong> The phone recognises short phrases itself and runs them in a fraction of a second. The whole phrase must match. The recording must be no longer than about 4.5 seconds, or no longer than 8 words. &quot;Please&quot; and filler words such as &quot;okay&quot; or &quot;well&quot; are not counted, wherever they are in the phrase. If the phone does not recognise a phrase as a command (it is longer, worded differently or has a correction), nothing is lost: it goes to the AI model (LLM) on its own, which carries out the request.</p>
 <p><strong>Through the model.</strong> The AI model understands everything else. It accepts free wording, long sentences and corrections on the way, for example: &quot;set a timer for ten, no, better for fifteen minutes&quot;. The answer takes a few seconds.</p>
 <p>Phrases that run at once work only in your command languages: Settings, Language and look, &quot;Voice commands: primary language&quot; (by default &quot;Same as the screen&quot;; Russian when the screen is Ukrainian) and, if you choose one, &quot;Voice commands: second language&quot;. Commands exist in English, Russian and German. German is new and has not yet been proofread by a native-level reader; Ukrainian is an interface language only and has no voice commands. A phrase in another language goes to the model, and the answer comes in the language of your phrase (English, Russian or German). A phrase that mixes two languages (&quot;play next трек&quot;) also goes to the model. The examples below are in English.</p>
-<p><strong>Service exchanges.</strong> Short requests such as the weather, the time, a timer, reminders, music and chat control are marked as commands. They are not kept in the brief summary and the memory of the chat, and they are deleted after a day. To keep such an exchange in the chat, add &quot;and put this in the chat&quot; to the phrase.</p>
+<p><strong>Service exchanges.</strong> Short requests such as the weather, the time, a timer, reminders, music and chat control are marked as commands. They are not kept in the brief summary and the memory of the chat, and they are deleted after a day. To keep such an exchange in the chat, add &quot;and put this in the chat&quot; to the phrase. In the chat on the screen, a command or music exchange is shown as one line; tap it to open it.</p>
 <h2 id="chats">Chats and memory</h2>
 <h3>New and previous chat</h3>
 <p><strong>Runs at once, without the model.</strong></p>
@@ -92,6 +92,9 @@
 <p><strong>Through the model.</strong></p>
 <ul>
 <li>When a document is attached to the chat: &quot;Which section covers the double charge?&quot; &quot;What is in chapter five?&quot;</li>
+<li>&quot;Which documents are in this chat?&quot; Names them with numbers and sizes.</li>
+<li>&quot;Remove document 2 from this chat.&quot; The app names the document and waits for &quot;yes&quot; or &quot;no&quot; (here a plain &quot;yes&quot; is enough). It leaves only this chat and stays on the phone; no voice command deletes a document for good (use Settings, Documents).</li>
+<li>After a split the app may ask whether to attach the earlier documents to the new chat: answer &quot;yes&quot; or &quot;no&quot;.</li>
 <li>MCP services that you added in Settings: &quot;Which services are connected?&quot; &quot;Connect the transcriber.&quot; &quot;Disconnect the transcriber.&quot; &quot;Disconnect all.&quot;</li>
 </ul>
 <h2 id="answer">The answer</h2>

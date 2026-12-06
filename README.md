@@ -8,7 +8,7 @@ What it can do, all by voice:
 
 - One button is enough: you can talk to the assistant with a single button on a remote, a switch or a key (start a recording, stop, replay the answer). With more buttons you can give each one a function, and every button can do up to six different things (short or long press, once, twice or three times).
 - Long conversations that keep their context.
-- Documents: attach a text or Markdown document from the clipboard or with Share, then ask about it.
+- Documents: add a text or Markdown document to a chat with the paperclip (clipboard, file or a stored one) or with Share, then ask about it. Documents are stored once, shared by chats and managed in Settings.
 - Music: play by artist, album or track; pause, next, previous, rewind and forward, volume, playlists.
 - Chats: start a new chat, go back to the previous one, hear the topics of recent chats, find and open a chat by topic, split a chat. On the screen: delete a chat, copy its brief summary, branch a new chat from a message.
 - Timers and reminders (by time or by place), notes and lists.

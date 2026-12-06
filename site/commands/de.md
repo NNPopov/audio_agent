@@ -14,7 +14,7 @@ Es gibt zwei Wege. Bei jeder Gruppe unten steht, welchen ihre Sätze nehmen.
 
 Sätze, die sofort laufen, funktionieren nur in deinen Befehlssprachen: Einstellungen, Sprache und Aussehen, „Sprachbefehle: Hauptsprache“ (voreingestellt „Wie der Bildschirm“; Russisch bei ukrainischem Bildschirm) und, wenn du eine wählst, „Sprachbefehle: zweite Sprache“. Befehle gibt es auf Englisch, Russisch und Deutsch. Deutsch ist neu und noch nicht von einer muttersprachlichen Person Korrektur gelesen; Ukrainisch ist nur eine Oberflächensprache und hat keine Sprachbefehle. Ein Satz in einer anderen Sprache geht an das Modell, und die Antwort kommt in der Sprache deines Satzes (Englisch, Russisch oder Deutsch). Ein Satz, der zwei Sprachen mischt, geht ebenfalls an das Modell.
 
-**Dienstaustausch.** Kurze Bitten wie Wetter, Uhrzeit, Timer, Erinnerungen, Musik und Chatsteuerung werden als Befehle markiert. Sie werden nicht in die Zusammenfassung und das Gedächtnis des Chats übernommen und nach einem Tag gelöscht. Um einen solchen Austausch im Chat zu behalten, füge dem Satz „und speichere das im Chat“ hinzu.
+**Dienstaustausch.** Kurze Bitten wie Wetter, Uhrzeit, Timer, Erinnerungen, Musik und Chatsteuerung werden als Befehle markiert. Sie werden nicht in die Zusammenfassung und das Gedächtnis des Chats übernommen und nach einem Tag gelöscht. Um einen solchen Austausch im Chat zu behalten, füge dem Satz „und speichere das im Chat“ hinzu. Im Chat auf dem Bildschirm steht ein Befehls- oder Musik-Austausch in einer Zeile; tippe darauf, um ihn aufzuklappen.
 
 ## Chats und Gedächtnis {#chats}
 
@@ -68,6 +68,9 @@ Sätze, die sofort laufen, funktionieren nur in deinen Befehlssprachen: Einstell
 
 **Über das Modell.**
 - Wenn ein Dokument an den Chat angehängt ist: „In welchem Abschnitt geht es um die doppelte Abbuchung?“ „Was steht im fünften Kapitel?“
+- „Welche Dokumente hat dieser Chat?“ Nennt sie mit Nummern und Größen.
+- „Entferne das Dokument 2 aus dem Chat.“ Die App nennt das Dokument und wartet auf „Ja“ oder „Nein“ (hier genügt ein einfaches „Ja“). Es wird nur aus diesem Chat entfernt und bleibt auf dem Telefon; per Sprache lässt es sich nicht endgültig löschen (das geht unter Einstellungen, Dokumente).
+- Nach dem Trennen eines Chats fragt die App eventuell, ob die früheren Dokumente an den neuen Chat angehängt werden sollen: Antworte „Ja“ oder „Nein“.
 - MCP-Dienste, die du in den Einstellungen hinzugefügt hast: „Welche Dienste sind verbunden?“ „Verbinde den Dienst Transkription.“ „Trenne den Dienst Transkription.“ „Trenne alle Dienste.“
 
 ## Die Antwort {#answer}

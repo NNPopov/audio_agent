@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "0.2.0-alpha.7",
+      "tag": "v0.2.0-alpha.7",
+      "date": "2026-12-07",
+      "channel": "alpha",
+      "file": "audio-agent-0.2.0-alpha.7.apk",
+      "sha256": "468007e05cd4f6f76b56244e01f7b941a0d5c5bef3921d424c952d6c4c6a5015",
+      "size": 7385779,
+      "notes": "Documents: stored once and shared by chats; add them with the paperclip (clipboard, existing documents, .txt or .md file) and give them a name; list, rename and delete in Settings \u003e Documents; by voice list and remove. A long document that fits goes whole to the model. Command exchanges are one line in the chat. The floating record button has its own accessibility service, so removing it no longer switches off the remote: enable it once again if you use it. The play button of a message plays that message."
+    },
+    {
       "version": "0.2.0-alpha.6",
       "tag": "v0.2.0-alpha.6",
       "date": "2026-12-04",
@@ -19,16 +29,6 @@
       "sha256": "1c0ac7a893ddb35f7cf3e7847476f14e16c3522aee42ffc17da0fdcf657c01bc",
       "size": 5023072,
       "notes": "Chat search finds a chat by its title first and answers in a numbered, structured way; open a result by number (go to the first / second result, also after opening a wrong chat); long press a chat to rename it."
-    },
-    {
-      "version": "0.2.0-alpha.4",
-      "tag": "v0.2.0-alpha.4",
-      "date": "2026-11-25",
-      "channel": "alpha",
-      "file": "audio-agent-0.2.0-alpha.4.apk",
-      "sha256": "f0f3fd11b4c297b4ef92b54a0cb4d0c88fa21c2285d0bcc06ef569150b2de0c2",
-      "size": 5006944,
-      "notes": "Stop keeps the music queue and place (\u0027resume\u0027 plays on), new \u0027clear the queue\u0027 command; \u0027stop the playback, please\u0027 and other polite words anywhere in a short command; the assistant no longer says it will remember without saving; links to the program site, the guide and all voice commands in Settings."
     }
   ]
 }

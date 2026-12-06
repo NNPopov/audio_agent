@@ -163,7 +163,7 @@
 <li><span class="badge al">Alpha</span> Memory: it remembers what you told it about yourself.</li>
 </ul></li><li>The line keeps going.</li></ul>
 </details>
-<details class="tv"><summary>Details</summary><p>Add a document from the clipboard or with Share. Hear the topics of your recent chats. Memory: you can see, edit and delete everything it remembers, or switch it off.</p></details>
+<details class="tv"><summary>Details</summary><p>Add a document with the paperclip (clipboard, file, or one already stored) or with Share. Hear the topics of your recent chats. Memory: you can see, edit and delete everything it remembers, or switch it off.</p></details>
 </section>
 
 <section class="scr" aria-labelledby="s4">
@@ -244,10 +244,10 @@
 <p>There is no guarantee of support or updates.</p>
 </div>
 <h3>Latest alpha build</h3>
-<div id="latest-alpha"><p><strong>0.2.0-alpha.6</strong>, 2026-12-04</p>
-<p><a class="btn pri" href="https://github.com/NNPopov/audio_agent/releases/download/v0.2.0-alpha.6/audio-agent-0.2.0-alpha.6.apk">Download audio-agent-0.2.0-alpha.6.apk (6.8 MB)</a></p>
-<p class="lbl">SHA-256: <span class="sha">6bd9981e06aba614e736fe0133ac8288b563e9c3db60cefad305a242181f1aea</span></p>
-<p><a href="https://github.com/NNPopov/audio_agent/releases/tag/v0.2.0-alpha.6">Release page and notes</a> | <a href="../terms/en/">Terms</a></p></div>
+<div id="latest-alpha"><p><strong>0.2.0-alpha.7</strong>, 2026-12-07</p>
+<p><a class="btn pri" href="https://github.com/NNPopov/audio_agent/releases/download/v0.2.0-alpha.7/audio-agent-0.2.0-alpha.7.apk">Download audio-agent-0.2.0-alpha.7.apk (7.0 MB)</a></p>
+<p class="lbl">SHA-256: <span class="sha">468007e05cd4f6f76b56244e01f7b941a0d5c5bef3921d424c952d6c4c6a5015</span></p>
+<p><a href="https://github.com/NNPopov/audio_agent/releases/tag/v0.2.0-alpha.7">Release page and notes</a> | <a href="../terms/en/">Terms</a></p></div>
 <p><a class="btn" href="../guide/en/">Setup guide</a></p>
 <h3>Latest stable build</h3>
 <div id="latest-stable"><p>There is no stable build yet. Everything is alpha.</p></div>
@@ -278,7 +278,7 @@
 <ul>
 <li>One button is enough. You can talk to the assistant with a single button on a remote (a fob), a switch, or a key: start a recording, stop, replay the answer. If the remote has more buttons, you can give each one a function. On any one button you can set up to six different actions: a short press and a long press, each as a single, a double or a triple press. You set this up on the screen, button by button, and the app can learn which button you pressed.</li>
 <li>Long conversations. A chat continues over many turns and keeps its context, so you can ask a follow-up question without repeating yourself.</li>
-<li>Documents. Attach a text document (plain text or Markdown) from the clipboard, or with Share from another app. Then ask about it by voice, for example which section covers a topic. A long document is read section by section.</li>
+<li>Documents. Add a text or Markdown document to a chat with the paperclip (from the clipboard, a file or the documents already on the phone), or with Share from another app. Then ask about it by voice. A document is stored once and can serve several chats. Answers are most accurate when it fits into the request whole (up to about 25,000 tokens); a larger one is read in parts.</li>
 <li>Music. Play by artist, album or track. Pause, resume, next, previous, rewind and forward, louder and quieter. Save and play playlists. Ask what you listened to.</li>
 <li>Chats. Start a new chat, go back to the previous one, hear the topics of recent chats, find a chat by its topic and open it, and split a chat in two. On the screen you can also delete a chat, copy its brief summary, and start a new chat from any message.</li>
 <li>Timers and reminders, by time or by place. A reminder by place needs location permission.</li>
@@ -307,7 +307,7 @@
 <li>A large button on the screen and the Android accessibility button</li>
 <li>Your voice: hold or tap to record, then release to send</li>
 </ul>
-<p>The app uses the Android accessibility service only to receive the presses of the remote control and keyboard that you set up. It does not read the screen or other apps.</p>
+<p>The app uses the Android accessibility service only to receive the presses of the remote control and keyboard that you set up. It does not read the screen or other apps. The optional floating record button is a separate service that does not receive key presses.</p>
 </details>
 
 <h3 id="use-h">How to use it</h3>
@@ -326,9 +326,9 @@
 <div id="builds">
 <div class="tablewrap" role="region" tabindex="0" aria-label="Table, scroll sideways if needed"><table><thead><tr>
 <th scope="col">Version</th><th scope="col">Date</th><th scope="col">Channel</th><th scope="col">Size</th><th scope="col">SHA-256</th><th scope="col">Notes</th><th scope="col">Download</th></tr></thead><tbody>
+<tr><td>0.2.0-alpha.7</td><td>2026-12-07</td><td>alpha</td><td>7.0 MB</td><td><span class="sha">468007e05cd4f6f76b56244e01f7b941a0d5c5bef3921d424c952d6c4c6a5015</span></td><td>Documents: stored once and shared by chats; add them with the paperclip (clipboard, existing documents, .txt or .md file) and give them a name; list, rename and delete in Settings &gt; Documents; by voice list and remove. A long document that fits goes whole to the model. Command exchanges are one line in the chat. The floating record button has its own accessibility service, so removing it no longer switches off the remote: enable it once again if you use it. The play button of a message plays that message.</td><td><a href="https://github.com/NNPopov/audio_agent/releases/download/v0.2.0-alpha.7/audio-agent-0.2.0-alpha.7.apk">audio-agent-0.2.0-alpha.7.apk</a> (<a href="../terms/en/">Terms</a>)</td></tr>
 <tr><td>0.2.0-alpha.6</td><td>2026-12-04</td><td>alpha</td><td>6.8 MB</td><td><span class="sha">6bd9981e06aba614e736fe0133ac8288b563e9c3db60cefad305a242181f1aea</span></td><td>German added (screens, voice commands, spoken answers and help; not yet proofread); Ukrainian screens (voice does not work in Ukrainian); you choose the command languages; replay earlier answers and jump 15 seconds back or forward; memory grouped by topic; new voice and answer settings.</td><td><a href="https://github.com/NNPopov/audio_agent/releases/download/v0.2.0-alpha.6/audio-agent-0.2.0-alpha.6.apk">audio-agent-0.2.0-alpha.6.apk</a> (<a href="../terms/en/">Terms</a>)</td></tr>
 <tr><td>0.2.0-alpha.5</td><td>2026-11-27</td><td>alpha</td><td>4.8 MB</td><td><span class="sha">1c0ac7a893ddb35f7cf3e7847476f14e16c3522aee42ffc17da0fdcf657c01bc</span></td><td>Chat search finds a chat by its title first and answers in a numbered, structured way; open a result by number (go to the first / second result, also after opening a wrong chat); long press a chat to rename it.</td><td><a href="https://github.com/NNPopov/audio_agent/releases/download/v0.2.0-alpha.5/audio-agent-0.2.0-alpha.5.apk">audio-agent-0.2.0-alpha.5.apk</a> (<a href="../terms/en/">Terms</a>)</td></tr>
-<tr><td>0.2.0-alpha.4</td><td>2026-11-25</td><td>alpha</td><td>4.8 MB</td><td><span class="sha">f0f3fd11b4c297b4ef92b54a0cb4d0c88fa21c2285d0bcc06ef569150b2de0c2</span></td><td>Stop keeps the music queue and place (&#39;resume&#39; plays on), new &#39;clear the queue&#39; command; &#39;stop the playback, please&#39; and other polite words anywhere in a short command; the assistant no longer says it will remember without saving; links to the program site, the guide and all voice commands in Settings.</td><td><a href="https://github.com/NNPopov/audio_agent/releases/download/v0.2.0-alpha.4/audio-agent-0.2.0-alpha.4.apk">audio-agent-0.2.0-alpha.4.apk</a> (<a href="../terms/en/">Terms</a>)</td></tr>
 </tbody></table></div>
 
 </div>

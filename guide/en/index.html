@@ -80,7 +80,7 @@
 <ol>
 <li>Open Settings, then Ways to talk, then Remote (fob). Tap &quot;Allow button access&quot;.</li>
 <li>A full screen explains what the permission is for and what it does not do. Read it. Choose &quot;Agree and continue&quot;, or &quot;Not now&quot; to leave it off. If you choose &quot;Not now&quot;, the app still works with the on-screen button and the notification.</li>
-<li>Android opens its accessibility settings. Find the app in the list (&quot;Audio Agent&quot; or &quot;Audio Agent POC&quot;) and switch it on. Confirm if Android asks.</li>
+<li>Android opens its accessibility settings. The app has two services there; switch on &quot;Remote and keys&quot;. Confirm if Android asks.</li>
 <li>Go back to the app. The page says &quot;Allowed&quot;.</li>
 </ol>
 <p>You can switch it off at any time in Android&#39;s accessibility settings. After an app update Android sometimes switches it off: see Troubleshooting.</p>
@@ -117,7 +117,9 @@
 <li>Rephrase: deletes your last question and its answer from the chat, so you can record the question again.</li>
 <li>Model: switches the AI model. Normally you do not need it.</li>
 </ul>
-<p>A message of the assistant also has a small play button, as long as its sound is still on the phone.</p>
+<p>A message of the assistant also has a small play button, as long as its sound is still on the phone. It plays that message at once.</p>
+<p>To keep the chat short to read, an exchange that was a command or about music is shown as one line, for example &quot;Command&quot; or &quot;Music&quot; and the start of your phrase. Tap it to open it, and tap an opened message to close it again. The latest exchange stays open until something follows it.</p>
+<p>At the top of the Agent tab are icon buttons (a screen reader reads their names): &quot;Chats&quot; and &quot;New&quot;, and in an open chat also the paperclip &quot;Add document&quot; and the button of MCP services.</p>
 <p>To start a fresh conversation, say &quot;new chat&quot;.</p>
 <h3>Languages</h3>
 <ul>
@@ -159,7 +161,7 @@
 <h3>The screen button and the notification</h3>
 <ul>
 <li>The notification has buttons Record, Stop and New chat. One tap on Record starts a recording, the next tap sends it.</li>
-<li>The floating accessibility button: in Android Settings, Accessibility, find the app, open Shortcut, and choose the accessibility button. Then a tap on the floating button works like the Record button: tap to start, tap to send, tap while it speaks to stop. The app has a link to Android&#39;s shortcut settings in Settings, Ways to talk, Screen and notification button.</li>
+<li>The floating record button: in Android Settings, Accessibility, find &quot;Floating record button&quot;, and switch it and its shortcut on. Then a tap on the floating button works like the Record button: tap to start, tap to send, tap while it speaks to stop. It is a service of its own, apart from &quot;Remote and keys&quot;: removing the button switches off only the button, and the remote keeps working. If you used the floating button before version 0.2.0-alpha.7, switch this new service on once. Settings, Ways to talk, Screen and notification button shows whether it is on and has a link to Android&#39;s shortcut settings.</li>
 </ul>
 <h3>The power button</h3>
 <p>See &quot;Optional: the power button&quot; above.</p>
@@ -178,7 +180,8 @@
 <li>&quot;Previous chat.&quot; &quot;Read the topics of recent chats.&quot;</li>
 <li>&quot;Find the chat about Kafka.&quot; Then &quot;open chat&quot; and its name.</li>
 <li>&quot;Split the chat, the last three questions into a new chat.&quot;</li>
-<li>With a document attached: &quot;Which section covers the double charge?&quot; &quot;What is in chapter five?&quot;</li></ul>
+<li>With a document attached: &quot;Which section covers the double charge?&quot; &quot;What is in chapter five?&quot;</li>
+<li>&quot;Which documents are in this chat?&quot; &quot;Remove document 2 from this chat.&quot;</li></ul>
 </li>
 <li>The answer<ul>
 <li>&quot;More detail.&quot; &quot;Shorter.&quot; &quot;Repeat.&quot;</li>
@@ -246,12 +249,19 @@
 <h3>Attach a document and ask about it</h3>
 <p>You can attach a text document to a chat and discuss it by voice. Plain text and Markdown (.txt and .md files) work. A document can be very long: the app keeps up to about 200,000 characters of it, and the rest is cut off.</p>
 <ol>
-<li>Copy the text, then open the Agent tab and tap &quot;Document from clipboard&quot;. Or, in the list of chats, press and hold a chat and choose &quot;Paste document from clipboard&quot;.</li>
-<li>Or, in another app, use Share and choose Audio Agent. This works for text and for .txt and .md files.</li>
+<li>In an open chat, tap the paperclip &quot;Add document&quot; and choose &quot;From the clipboard&quot; (copy the text first), &quot;From existing documents&quot; (one that is already on the phone) or &quot;From a file&quot; (.txt or .md). When you paste or pick a file you can give the document a name; leave it empty for an automatic one. You can also press and hold a chat in the list and choose &quot;Paste document from clipboard&quot;.</li>
+<li>Or, in another app, use Share and choose Audio Agent. This works for text and for .txt and .md files. The app asks for a name, and whether to add it to the current chat or a new one.</li>
 <li>Ask about it with your voice: &quot;which section covers the double charge&quot;, &quot;what is in chapter five&quot;.</li>
-<li>A long document is read section by section. The assistant sees the table of contents with a short summary of each section and reads the part it needs. Commands written inside a document are not carried out.</li>
+<li>A document of up to about 25,000 tokens (roughly 70,000 characters) goes to the model whole, and answers about it are the most accurate; several documents of one chat share this room. A larger one is given as an outline with a short summary of each section, and the assistant reads the parts it needs, so answers are less precise. Commands written inside a document are not carried out.</li>
 </ol>
-<p>A chat with a document has a paperclip mark in the list of chats. When you delete the chat, its documents are deleted too.</p>
+<h3>Your documents</h3>
+<p>A document is stored once on the phone, and several chats can share it. A chat with documents has a paperclip mark with their number in the list of chats.</p>
+<ul>
+<li>A new chat branched from a message takes the documents attached up to that message. A split takes the documents attached at the split point or later, and asks once whether to attach the earlier ones to the new chat too: answer &quot;yes&quot; or &quot;no&quot;.</li>
+<li>Deleting a chat does not delete its documents.</li>
+<li>To remove a document from one chat: press and hold the chat, choose &quot;Documents&quot;, then &quot;Remove from this chat&quot;. By voice, in the open chat: &quot;which documents are in this chat&quot;, &quot;remove document 2 from this chat&quot; (the app names it and waits for your &quot;yes&quot; or &quot;no&quot;).</li>
+<li>Settings, Documents lists all documents, with &quot;Rename&quot; and &quot;Delete document&quot;. Only there is a document deleted for good.</li>
+</ul>
 <h3>Find an old chat and start another</h3>
 <ul>
 <li>&quot;Previous chat&quot; goes back to the chat you had before.</li>
@@ -278,7 +288,7 @@
 <p><strong>Themes.</strong> In Settings, then Language and look, you can choose the screen language (English, Russian, German, Ukrainian, or &quot;System default&quot;; see &quot;Languages&quot;), the voice command languages and the theme: Light, Dark, or Like the system.</p>
 <p><strong>Black screen.</strong> In the same section, the button &quot;Black screen&quot; shows a fully black, dim screen that ignores touches and stays on. It is meant for driving, so the screen does not light up. To leave it, press Back or Esc on a connected keyboard, or press the power button.</p>
 <h2 id="update">Updating, uninstalling and your data</h2>
-<p><strong>Updating.</strong> The home page lists the builds. Versions are numbered like 0.2.0-alpha.1, then 0.2.0-alpha.2, and so on. The site keeps only the newest builds. To update, download the newest APK and install it over the old one, the same way as the first time. Your chats, settings and remote profiles stay. Android does not accept an older build over a newer one. The version of your app is in Settings, then Help and feedback.</p>
+<p><strong>Updating.</strong> The home page lists the builds. Versions are numbered like 0.2.0-alpha.1, then 0.2.0-alpha.2, and so on. The site keeps only the newest builds. To update, download the newest APK and install it over the old one, the same way as the first time. Your chats, settings and remote profiles stay. Android does not accept an older build over a newer one. The version of your app is in Settings, then Help and feedback. If you used the floating record button before 0.2.0-alpha.7, switch on &quot;Floating record button&quot; once in Android&#39;s accessibility settings.</p>
 <p><strong>Where your data lives.</strong> Chats, notes, reminders, playlists, settings and keys are stored on your phone only. The project has no server and no account. Your voice and your requests are sent to Qwen and DeepSeek with your own keys, so that they can answer. Read the <a href="../../privacy/en/">privacy policy</a> for details.</p>
 <p><strong>Uninstalling.</strong> Open Android Settings, then Apps, choose the app and tap Uninstall. This erases everything on the phone: chats, settings, keys and remote profiles. If you want to keep your remote profiles, use &quot;Export all&quot; first and save the file somewhere safe.</p>
 <h2 id="trouble">When something does not work</h2>
@@ -290,6 +300,7 @@
 <li>Open the Remote page and press the button. If the screen shows &quot;not assigned&quot;, the button has no action: use &quot;Learn a button&quot;.</li>
 <li>Direction pads and sticks cannot be used. Face buttons and keyboard keys can.</li>
 </ul>
+<p><strong>The floating button is gone or does nothing.</strong> Switch on &quot;Floating record button&quot; in Android&#39;s accessibility settings (see &quot;Hands-free control&quot;).</p>
 <p><strong>There is no answer, or an error.</strong></p>
 <ul>
 <li>Check your internet connection.</li>

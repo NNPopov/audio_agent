@@ -62,7 +62,7 @@ Was die App damit nicht tut:
 So schaltest du ihn ein:
 1. Öffne Einstellungen, dann Sprechen und Tasten, dann Fernbedienung. Tippe auf „Tastenzugriff erlauben“.
 2. Ein Vollbildschirm erklärt, wofür die Berechtigung dient und was sie nicht tut. Lies ihn. Wähl „Zustimmen und fortfahren“ oder „Jetzt nicht“, um sie ausgeschaltet zu lassen. Wählst du „Jetzt nicht“, funktioniert die App trotzdem mit der Taste auf dem Bildschirm und der Benachrichtigung.
-3. Android öffnet die Einstellungen der Bedienungshilfen. Such die App in der Liste („Audio Agent“ oder „Audio Agent POC“) und schalte sie ein. Bestätige, falls Android fragt.
+3. Android öffnet die Einstellungen der Bedienungshilfen. Die App hat dort zwei Dienste: Schalte „Fernbedienung und Tasten“ ein. Bestätige, falls Android fragt.
 4. Geh zurück zur App. Die Seite zeigt „Erlaubt“.
 
 Du kannst den Dienst jederzeit in den Android-Einstellungen der Bedienungshilfen ausschalten. Nach einem App-Update schaltet Android ihn manchmal aus: siehe „Wenn etwas nicht funktioniert“.
@@ -102,7 +102,11 @@ Tasten unter dem Chat:
 - Umformulieren: löscht deine letzte Frage samt Antwort aus dem Chat, damit du die Frage neu aufnehmen kannst.
 - Modell: wechselt das KI-Modell. Normalerweise brauchst du das nicht.
 
-Eine Nachricht des Assistenten hat auch eine kleine Abspieltaste, solange ihr Ton noch auf dem Telefon ist.
+Eine Nachricht des Assistenten hat auch eine kleine Abspieltaste, solange ihr Ton noch auf dem Telefon ist. Sie spielt sofort diese Nachricht ab.
+
+Damit der Chat übersichtlich bleibt, steht ein Austausch mit einem Befehl oder über Musik in einer Zeile, zum Beispiel „Befehl“ oder „Musik“ und der Anfang deines Satzes. Tippe darauf, um ihn aufzuklappen; tippe auf eine aufgeklappte Nachricht, um ihn wieder einzuklappen. Der neueste Austausch bleibt offen, solange nichts danach kommt.
+
+Oben im Tab Agent sind Symboltasten (ein Screenreader liest ihre Namen vor): „Chats“ und „Neu“, und im geöffneten Chat auch die Büroklammer „Dokument hinzufügen“ und die Taste für MCP-Dienste.
 
 Um ein neues Gespräch zu beginnen, sag „neuer Chat“.
 
@@ -158,7 +162,7 @@ Wenn du nur eine Taste oder einen Schalter drücken kannst, mach ihn zu deiner A
 ### Die Taste auf dem Bildschirm und die Benachrichtigung
 
 - Die Benachrichtigung hat die Tasten Aufnehmen, Stopp und Neuer Chat. Ein Tippen auf Aufnehmen startet die Aufnahme, das nächste sendet sie.
-- Die schwebende Taste der Bedienungshilfen: Such in den Android-Einstellungen unter Bedienungshilfen die App, öffne Kurzbefehl und wähl die Taste der Bedienungshilfen. Dann funktioniert ein Tippen auf die schwebende Taste wie die Aufnahmetaste: tippen zum Starten, tippen zum Senden, tippen während des Sprechens zum Stoppen. In der App gibt es unter Einstellungen, Sprechen und Tasten, Taste auf dem Bildschirm und in der Benachrichtigung einen Link zu den Kurzbefehl-Einstellungen von Android.
+- Die schwebende Aufnahmetaste: Such in den Android-Einstellungen unter Bedienungshilfen „Schwebende Aufnahmetaste“ und schalte sie und ihren Kurzbefehl ein. Dann funktioniert ein Tippen auf die schwebende Taste wie die Aufnahmetaste: tippen zum Starten, tippen zum Senden, tippen während des Sprechens zum Stoppen. Es ist ein eigener Dienst, getrennt von „Fernbedienung und Tasten“: Wenn du die Taste entfernst, geht nur sie aus, die Fernbedienung funktioniert weiter. Wenn du die schwebende Taste vor Version 0.2.0-alpha.7 genutzt hast, schalte den neuen Dienst einmal ein. Unter Einstellungen, Sprechen und Tasten, Taste auf dem Bildschirm und in der Benachrichtigung steht, ob sie an ist, und dort gibt es einen Link zu den Kurzbefehl-Einstellungen von Android.
 
 ### Die Ein/Aus-Taste
 
@@ -181,6 +185,7 @@ Die Seite [Sprachbefehle](../../commands/de/) listet jede Befehlsgruppe auf und 
     - „Finde den Chat über Kafka.“ Dann „öffne den Chat“ und seinen Namen.
     - „Trenne den Chat, die letzten drei Fragen in einen neuen.“
     - Mit angehängtem Dokument: „In welchem Abschnitt geht es um die doppelte Abbuchung?“ „Was steht im fünften Kapitel?“
+    - „Welche Dokumente hat dieser Chat?“ „Entferne das Dokument 2 aus dem Chat.“
   - Die Antwort
     - „Ausführlicher.“ „Kürzer.“ „Wiederhole.“
     - „Lies die vorherige Antwort vor.“ „Geh zwei Antworten zurück.“
@@ -243,12 +248,19 @@ Was du mit langen Chats tun kannst:
 
 Du kannst ein Textdokument an einen Chat anhängen und per Stimme darüber sprechen. Reiner Text und Markdown (.txt- und .md-Dateien) funktionieren. Ein Dokument kann sehr lang sein: Die App behält bis zu etwa 200.000 Zeichen, der Rest wird abgeschnitten.
 
-1. Kopiere den Text, öffne den Tab Agent und tippe auf „Dokument aus der Zwischenablage“. Oder halte in der Chatliste einen Chat gedrückt und wähle „Dokument aus der Zwischenablage einfügen“.
-2. Oder nutze in einer anderen App Teilen und wähle Audio Agent. Das geht mit Text und mit .txt- und .md-Dateien.
+1. Tippe im geöffneten Chat auf die Büroklammer „Dokument hinzufügen“ und wähle „Aus der Zwischenablage“ (vorher den Text kopieren), „Aus vorhandenen Dokumenten“ (schon auf dem Telefon) oder „Aus einer Datei“ (.txt oder .md). Beim Einfügen und beim Wählen einer Datei kannst du dem Dokument einen Namen geben; leer heißt automatisch. Du kannst auch in der Chatliste einen Chat gedrückt halten und „Dokument aus der Zwischenablage einfügen“ wählen.
+2. Oder nutze in einer anderen App Teilen und wähle Audio Agent. Das geht mit Text und mit .txt- und .md-Dateien. Die App fragt nach einem Namen und ob es in den aktuellen oder einen neuen Chat soll.
 3. Frag per Stimme danach: „in welchem Abschnitt geht es um die doppelte Abbuchung“, „was steht im fünften Kapitel“.
-4. Ein langes Dokument wird abschnittsweise gelesen. Der Assistent sieht das Inhaltsverzeichnis mit einer kurzen Zusammenfassung jedes Abschnitts und liest den Teil, den er braucht. Befehle, die in einem Dokument stehen, werden nicht ausgeführt.
+4. Ein Dokument bis etwa 25.000 Token (ungefähr 70.000 Zeichen) geht ganz an das Modell, und die Antworten dazu sind am genauesten; mehrere Dokumente eines Chats teilen sich diesen Platz. Ein größeres bekommt das Modell als Gliederung mit einer kurzen Zusammenfassung jedes Abschnitts, und der Assistent liest die nötigen Teile nach, daher sind die Antworten weniger genau. Befehle, die in einem Dokument stehen, werden nicht ausgeführt.
 
-Ein Chat mit Dokument hat in der Chatliste ein Büroklammer-Symbol. Wenn du den Chat löschst, werden auch seine Dokumente gelöscht.
+### Deine Dokumente
+
+Ein Dokument wird einmal auf dem Telefon gespeichert, und mehrere Chats können es nutzen. Ein Chat mit Dokumenten hat in der Chatliste ein Büroklammer-Symbol mit ihrer Anzahl.
+
+- Ein neuer Chat, der von einer Nachricht abzweigt, bekommt die Dokumente, die bis zu dieser Nachricht angehängt wurden. Beim Trennen gehen die ab der Trennstelle angehängten Dokumente mit, und die App fragt einmal, ob auch die früheren an den neuen Chat angehängt werden sollen: Antworte „Ja“ oder „Nein“.
+- Das Löschen eines Chats löscht seine Dokumente nicht.
+- Um ein Dokument aus einem Chat zu entfernen: Halte den Chat gedrückt, wähle „Dokumente“, dann „Aus diesem Chat entfernen“. Per Sprache im offenen Chat: „welche Dokumente hat dieser Chat“, „entferne das Dokument 2 aus dem Chat“ (die App nennt das Dokument und wartet auf „Ja“ oder „Nein“).
+- Einstellungen, Dokumente zeigt alle Dokumente, mit „Umbenennen“ und „Dokument löschen“. Nur dort wird ein Dokument endgültig gelöscht.
 
 ### Einen alten Chat finden und einen anderen beginnen
 
@@ -285,7 +297,7 @@ Unter Einstellungen, Stimme und Antworten findest du außerdem:
 
 ## Aktualisieren, Deinstallieren und deine Daten {#update}
 
-**Aktualisieren.** Die Startseite listet die Builds. Die Versionen sind wie 0.2.0-alpha.1, dann 0.2.0-alpha.2 und so weiter nummeriert. Die Website behält nur die neuesten Builds. Zum Aktualisieren lädst du die neueste APK herunter und installierst sie über die alte, so wie beim ersten Mal. Deine Chats, Einstellungen und Fernbedienungsprofile bleiben. Android akzeptiert keinen älteren Build über einem neueren. Die Version deiner App steht in Einstellungen, dann Hilfe und Feedback.
+**Aktualisieren.** Die Startseite listet die Builds. Die Versionen sind wie 0.2.0-alpha.1, dann 0.2.0-alpha.2 und so weiter nummeriert. Die Website behält nur die neuesten Builds. Zum Aktualisieren lädst du die neueste APK herunter und installierst sie über die alte, so wie beim ersten Mal. Deine Chats, Einstellungen und Fernbedienungsprofile bleiben. Android akzeptiert keinen älteren Build über einem neueren. Die Version deiner App steht in Einstellungen, dann Hilfe und Feedback. Wenn du die schwebende Aufnahmetaste vor 0.2.0-alpha.7 genutzt hast, schalte einmal „Schwebende Aufnahmetaste“ in den Android-Einstellungen für Bedienungshilfen ein.
 
 **Wo deine Daten liegen.** Chats, Notizen, Erinnerungen, Playlists, Einstellungen und Schlüssel werden nur auf deinem Telefon gespeichert. Das Projekt hat keinen Server und kein Konto. Deine Stimme und deine Anfragen werden mit deinen eigenen Schlüsseln an Qwen und DeepSeek gesendet, damit sie antworten können. Details stehen in der [Datenschutzerklärung](../../privacy/de/).
 
@@ -299,6 +311,8 @@ Unter Einstellungen, Stimme und Antworten findest du außerdem:
 - Die Fernbedienung ist vielleicht gesperrt. Drück die Entsperrtaste (R1 beim Beispielprofil 8BitDo Micro). Ist der Bildschirm aus, drück sie zweimal.
 - Öffne die Seite Fernbedienung und drück die Taste. Zeigt der Bildschirm „nicht belegt“, hat die Taste keine Aktion: Nutze „Taste anlernen“.
 - Steuerkreuze und Sticks können nicht verwendet werden. Aktionstasten und Tastaturtasten schon.
+
+**Die schwebende Taste ist weg oder tut nichts.** Schalte „Schwebende Aufnahmetaste“ in den Android-Einstellungen für Bedienungshilfen ein (siehe den Abschnitt zur Steuerung ohne Hände).
 
 **Es kommt keine Antwort oder ein Fehler.**
 - Prüfe deine Internetverbindung.

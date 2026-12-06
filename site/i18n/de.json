@@ -25,7 +25,7 @@
     "can": [
       "Eine Taste genügt. Du kannst mit einer einzigen Taste an einer Fernbedienung, einem Schalter oder einer Tastatur mit dem Assistenten sprechen: Aufnahme starten, stoppen, die Antwort noch einmal abspielen. Hat die Fernbedienung mehr Tasten, kannst du jeder eine Funktion geben. Auf jeder Taste lassen sich bis zu sechs verschiedene Aktionen belegen: kurzer und langer Druck, jeweils einfach, doppelt oder dreifach. Du richtest das auf dem Bildschirm ein, Taste für Taste, und die App kann lernen, welche Taste du gedrückt hast.",
       "Lange Gespräche. Ein Chat geht über viele Runden und behält seinen Zusammenhang, sodass du nachfragen kannst, ohne dich zu wiederholen.",
-      "Dokumente. Hänge ein Textdokument (reiner Text oder Markdown) aus der Zwischenablage an, oder mit Teilen aus einer anderen App. Dann frag per Stimme danach, zum Beispiel, welcher Abschnitt ein Thema behandelt. Ein langes Dokument wird abschnittsweise gelesen.",
+      "Dokumente. Füge einem Chat mit der Büroklammer ein Text- oder Markdown-Dokument hinzu (aus der Zwischenablage, einer Datei oder den schon gespeicherten) oder mit Teilen aus einer anderen App. Dann frag per Stimme danach. Ein Dokument wird einmal gespeichert und kann mehreren Chats dienen. Am genauesten sind die Antworten, wenn es ganz in die Anfrage passt (bis etwa 25.000 Token); ein größeres wird in Teilen gelesen.",
       "Musik. Abspielen nach Interpret, Album oder Titel. Anhalten, fortsetzen, nächster, voriger, zurück- und vorspulen, lauter und leiser. Playlists speichern und abspielen. Fragen, was du gehört hast.",
       "Chats. Einen neuen Chat beginnen, zum vorherigen zurückkehren, die Themen der letzten Chats hören, einen Chat nach seinem Thema finden und öffnen und einen Chat in zwei teilen. Auf dem Bildschirm kannst du außerdem einen Chat löschen, seine kurze Zusammenfassung kopieren und von jeder Nachricht aus einen neuen Chat beginnen.",
       "Timer und Erinnerungen, nach Zeit oder nach Ort. Eine ortsbezogene Erinnerung braucht die Standortberechtigung.",
@@ -53,7 +53,7 @@
       "Eine große Taste auf dem Bildschirm und die Android-Taste der Bedienungshilfen",
       "Deine Stimme: zum Aufnehmen halten oder tippen, dann loslassen, um zu senden"
     ],
-    "howText": "Die App nutzt den Android-Bedienungshilfedienst nur, um die Tastendrücke der von dir eingerichteten Fernbedienung und Tastatur zu empfangen. Sie liest weder den Bildschirm noch andere Apps.",
+    "howText": "Die App nutzt den Android-Bedienungshilfedienst nur, um die Tastendrücke der von dir eingerichteten Fernbedienung und Tastatur zu empfangen. Sie liest weder den Bildschirm noch andere Apps. Die optionale schwebende Aufnahmetaste ist ein eigener Dienst und empfängt keine Tastendrücke.",
     "downloadHeading": "Herunterladen",
     "downloadIntro": "Erfordert Android %ANDROID% oder neuer. Die App ist nicht bei Google Play. Du installierst eine APK-Datei, die du von GitHub Releases herunterlädst.",
     "latestAlpha": "Neuester Alpha-Build",
@@ -203,7 +203,7 @@
     "s3TextHead": "Dein Chat, eine lange Linie. Entlang dieser Linie kannst du:",
     "s3TextMem": "Gedächtnis: Er merkt sich, was du ihm über dich erzählt hast.",
     "s3TextEnd": "Die Linie geht weiter.",
-    "s3Det": "Füge ein Dokument aus der Zwischenablage oder mit Teilen hinzu. Hör die Themen deiner letzten Chats. Gedächtnis: Du kannst alles sehen, ändern und löschen, was er sich merkt, oder es ausschalten.",
+    "s3Det": "Füge ein Dokument mit der Büroklammer (Zwischenablage, Datei oder schon gespeichert) oder mit Teilen hinzu. Hör die Themen deiner letzten Chats. Gedächtnis: Du kannst alles sehen, ändern und löschen, was er sich merkt, oder es ausschalten.",
     "s4Label": "4 · Alltag",
     "s4H": "Alltägliches, im selben Chat.",
     "s4Lead": "Du wechselst weder Apps noch Modi. Sag es einfach.",

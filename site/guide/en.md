@@ -60,7 +60,7 @@ What the app does not do with it:
 To turn it on:
 1. Open Settings, then Ways to talk, then Remote (fob). Tap "Allow button access".
 2. A full screen explains what the permission is for and what it does not do. Read it. Choose "Agree and continue", or "Not now" to leave it off. If you choose "Not now", the app still works with the on-screen button and the notification.
-3. Android opens its accessibility settings. Find the app in the list ("Audio Agent" or "Audio Agent POC") and switch it on. Confirm if Android asks.
+3. Android opens its accessibility settings. The app has two services there; switch on "Remote and keys". Confirm if Android asks.
 4. Go back to the app. The page says "Allowed".
 
 You can switch it off at any time in Android's accessibility settings. After an app update Android sometimes switches it off: see Troubleshooting.
@@ -100,7 +100,11 @@ Buttons under the chat:
 - Rephrase: deletes your last question and its answer from the chat, so you can record the question again.
 - Model: switches the AI model. Normally you do not need it.
 
-A message of the assistant also has a small play button, as long as its sound is still on the phone.
+A message of the assistant also has a small play button, as long as its sound is still on the phone. It plays that message at once.
+
+To keep the chat short to read, an exchange that was a command or about music is shown as one line, for example "Command" or "Music" and the start of your phrase. Tap it to open it, and tap an opened message to close it again. The latest exchange stays open until something follows it.
+
+At the top of the Agent tab are icon buttons (a screen reader reads their names): "Chats" and "New", and in an open chat also the paperclip "Add document" and the button of MCP services.
 
 To start a fresh conversation, say "new chat".
 
@@ -156,7 +160,7 @@ If you can press just one button or switch, make it your recording button. Choos
 ### The screen button and the notification
 
 - The notification has buttons Record, Stop and New chat. One tap on Record starts a recording, the next tap sends it.
-- The floating accessibility button: in Android Settings, Accessibility, find the app, open Shortcut, and choose the accessibility button. Then a tap on the floating button works like the Record button: tap to start, tap to send, tap while it speaks to stop. The app has a link to Android's shortcut settings in Settings, Ways to talk, Screen and notification button.
+- The floating record button: in Android Settings, Accessibility, find "Floating record button", and switch it and its shortcut on. Then a tap on the floating button works like the Record button: tap to start, tap to send, tap while it speaks to stop. It is a service of its own, apart from "Remote and keys": removing the button switches off only the button, and the remote keeps working. If you used the floating button before version 0.2.0-alpha.7, switch this new service on once. Settings, Ways to talk, Screen and notification button shows whether it is on and has a link to Android's shortcut settings.
 
 ### The power button
 
@@ -179,6 +183,7 @@ The page [Voice commands](../../commands/en/) lists every group of commands and 
     - "Find the chat about Kafka." Then "open chat" and its name.
     - "Split the chat, the last three questions into a new chat."
     - With a document attached: "Which section covers the double charge?" "What is in chapter five?"
+    - "Which documents are in this chat?" "Remove document 2 from this chat."
   - The answer
     - "More detail." "Shorter." "Repeat."
     - "Read the previous answer." "Go back two answers."
@@ -241,12 +246,19 @@ What you can do with long chats:
 
 You can attach a text document to a chat and discuss it by voice. Plain text and Markdown (.txt and .md files) work. A document can be very long: the app keeps up to about 200,000 characters of it, and the rest is cut off.
 
-1. Copy the text, then open the Agent tab and tap "Document from clipboard". Or, in the list of chats, press and hold a chat and choose "Paste document from clipboard".
-2. Or, in another app, use Share and choose Audio Agent. This works for text and for .txt and .md files.
+1. In an open chat, tap the paperclip "Add document" and choose "From the clipboard" (copy the text first), "From existing documents" (one that is already on the phone) or "From a file" (.txt or .md). When you paste or pick a file you can give the document a name; leave it empty for an automatic one. You can also press and hold a chat in the list and choose "Paste document from clipboard".
+2. Or, in another app, use Share and choose Audio Agent. This works for text and for .txt and .md files. The app asks for a name, and whether to add it to the current chat or a new one.
 3. Ask about it with your voice: "which section covers the double charge", "what is in chapter five".
-4. A long document is read section by section. The assistant sees the table of contents with a short summary of each section and reads the part it needs. Commands written inside a document are not carried out.
+4. A document of up to about 25,000 tokens (roughly 70,000 characters) goes to the model whole, and answers about it are the most accurate; several documents of one chat share this room. A larger one is given as an outline with a short summary of each section, and the assistant reads the parts it needs, so answers are less precise. Commands written inside a document are not carried out.
 
-A chat with a document has a paperclip mark in the list of chats. When you delete the chat, its documents are deleted too.
+### Your documents
+
+A document is stored once on the phone, and several chats can share it. A chat with documents has a paperclip mark with their number in the list of chats.
+
+- A new chat branched from a message takes the documents attached up to that message. A split takes the documents attached at the split point or later, and asks once whether to attach the earlier ones to the new chat too: answer "yes" or "no".
+- Deleting a chat does not delete its documents.
+- To remove a document from one chat: press and hold the chat, choose "Documents", then "Remove from this chat". By voice, in the open chat: "which documents are in this chat", "remove document 2 from this chat" (the app names it and waits for your "yes" or "no").
+- Settings, Documents lists all documents, with "Rename" and "Delete document". Only there is a document deleted for good.
 
 ### Find an old chat and start another
 
@@ -283,7 +295,7 @@ Settings, Voice and answers also holds:
 
 ## Updating, uninstalling and your data {#update}
 
-**Updating.** The home page lists the builds. Versions are numbered like 0.2.0-alpha.1, then 0.2.0-alpha.2, and so on. The site keeps only the newest builds. To update, download the newest APK and install it over the old one, the same way as the first time. Your chats, settings and remote profiles stay. Android does not accept an older build over a newer one. The version of your app is in Settings, then Help and feedback.
+**Updating.** The home page lists the builds. Versions are numbered like 0.2.0-alpha.1, then 0.2.0-alpha.2, and so on. The site keeps only the newest builds. To update, download the newest APK and install it over the old one, the same way as the first time. Your chats, settings and remote profiles stay. Android does not accept an older build over a newer one. The version of your app is in Settings, then Help and feedback. If you used the floating record button before 0.2.0-alpha.7, switch on "Floating record button" once in Android's accessibility settings.
 
 **Where your data lives.** Chats, notes, reminders, playlists, settings and keys are stored on your phone only. The project has no server and no account. Your voice and your requests are sent to Qwen and DeepSeek with your own keys, so that they can answer. Read the [privacy policy](../../privacy/en/) for details.
 
@@ -297,6 +309,8 @@ Settings, Voice and answers also holds:
 - The remote may be locked. Press the unlock button (R1 on the example 8BitDo Micro profile). If the screen is off, press it twice.
 - Open the Remote page and press the button. If the screen shows "not assigned", the button has no action: use "Learn a button".
 - Direction pads and sticks cannot be used. Face buttons and keyboard keys can.
+
+**The floating button is gone or does nothing.** Switch on "Floating record button" in Android's accessibility settings (see "Hands-free control").
 
 **There is no answer, or an error.**
 - Check your internet connection.

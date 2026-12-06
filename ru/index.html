@@ -163,7 +163,7 @@
 <li><span class="badge al">Альфа</span> Память: помнит то, что вы рассказали о себе.</li>
 </ul></li><li>Линия продолжается.</li></ul>
 </details>
-<details class="tv"><summary>Подробности</summary><p>Документ можно добавить из буфера обмена или через &#171;Поделиться&#187;. Можно услышать темы последних чатов. Память: всё, что он помнит, можно посмотреть, изменить и удалить, а саму память выключить.</p></details>
+<details class="tv"><summary>Подробности</summary><p>Документ можно добавить скрепкой (из буфера, из файла или из уже сохранённых) или через &#171;Поделиться&#187;. Можно услышать темы последних чатов. Память: всё, что он помнит, можно посмотреть, изменить и удалить, а саму память выключить.</p></details>
 </section>
 
 <section class="scr" aria-labelledby="s4">
@@ -244,10 +244,10 @@
 <p>Поддержка и обновления не гарантируются.</p>
 </div>
 <h3>Последняя альфа-сборка</h3>
-<div id="latest-alpha"><p><strong>0.2.0-alpha.6</strong>, 2026-12-04</p>
-<p><a class="btn pri" href="https://github.com/NNPopov/audio_agent/releases/download/v0.2.0-alpha.6/audio-agent-0.2.0-alpha.6.apk">Скачать audio-agent-0.2.0-alpha.6.apk (6.8 MB)</a></p>
-<p class="lbl">SHA-256: <span class="sha">6bd9981e06aba614e736fe0133ac8288b563e9c3db60cefad305a242181f1aea</span></p>
-<p><a href="https://github.com/NNPopov/audio_agent/releases/tag/v0.2.0-alpha.6">Страница выпуска и заметки</a> | <a href="../terms/ru/">Условия</a></p></div>
+<div id="latest-alpha"><p><strong>0.2.0-alpha.7</strong>, 2026-12-07</p>
+<p><a class="btn pri" href="https://github.com/NNPopov/audio_agent/releases/download/v0.2.0-alpha.7/audio-agent-0.2.0-alpha.7.apk">Скачать audio-agent-0.2.0-alpha.7.apk (7.0 MB)</a></p>
+<p class="lbl">SHA-256: <span class="sha">468007e05cd4f6f76b56244e01f7b941a0d5c5bef3921d424c952d6c4c6a5015</span></p>
+<p><a href="https://github.com/NNPopov/audio_agent/releases/tag/v0.2.0-alpha.7">Страница выпуска и заметки</a> | <a href="../terms/ru/">Условия</a></p></div>
 <p><a class="btn" href="../guide/ru/">Руководство по настройке</a></p>
 <h3>Последняя стабильная сборка</h3>
 <div id="latest-stable"><p>Стабильной сборки пока нет. Всё пока в альфа-версии.</p></div>
@@ -278,7 +278,7 @@
 <ul>
 <li>Достаточно одной кнопки. С помощником можно говорить одной кнопкой на пульте (брелке), выключателе или клавише: начать запись, остановить, повторить ответ. Если на пульте больше кнопок, каждой можно назначить свою функцию. На любую одну кнопку можно назначить до шести разных действий: короткое и длинное нажатие, каждое как одиночное, двойное или тройное. Это настраивается на экране, кнопка за кнопкой, и приложение может само определить, какую кнопку вы нажали.</li>
 <li>Долгие разговоры. Чат продолжается много реплик и помнит контекст, поэтому можно задать уточняющий вопрос, не повторяя сказанное.</li>
-<li>Документы. Прикрепите текстовый документ (обычный текст или Markdown) из буфера обмена или через &#171;Поделиться&#187; из другого приложения. Потом спрашивайте о нём голосом, например в каком разделе говорится о нужной теме. Длинный документ помощник читает по разделам.</li>
+<li>Документы. Добавьте к чату текстовый документ или Markdown скрепкой (из буфера, из файла или из уже сохранённых на телефоне) либо через &#171;Поделиться&#187; из другого приложения. Потом спрашивайте о нём голосом. Документ хранится один раз и может служить нескольким чатам. Ответы точнее всего, когда он целиком помещается в запрос (примерно до 25 000 токенов); больший читается по частям.</li>
 <li>Музыка. Включить по исполнителю, альбому или треку. Пауза, продолжить, следующий, предыдущий, перемотка вперёд и назад, громче и тише. Сохранять плейлисты и включать их. Спросить, что вы слушали.</li>
 <li>Чаты. Начать новый чат, вернуться к предыдущему, услышать темы последних чатов, найти чат по теме и открыть его, разделить чат на два. На экране можно ещё удалить чат, скопировать его краткое содержание и начать новый чат от любой реплики.</li>
 <li>Таймеры и напоминания: по времени или по месту. Напоминание по месту требует разрешения на определение местоположения.</li>
@@ -307,7 +307,7 @@
 <li>Крупная кнопка на экране и кнопка специальных возможностей Android</li>
 <li>Голос: удерживайте или нажмите для записи, затем отпустите для отправки</li>
 </ul>
-<p>Приложение использует службу специальных возможностей Android только для приёма нажатий пульта и клавиатуры, которые вы настроили. Оно не читает экран и другие приложения.</p>
+<p>Приложение использует службу специальных возможностей Android только для приёма нажатий пульта и клавиатуры, которые вы настроили. Оно не читает экран и другие приложения. Необязательная плавающая кнопка записи — отдельная служба, нажатий клавиш она не получает.</p>
 </details>
 
 <h3 id="use-h">Как пользоваться</h3>
@@ -326,9 +326,9 @@
 <div id="builds">
 <div class="tablewrap" role="region" tabindex="0" aria-label="Таблица, при необходимости прокрутите вбок"><table><thead><tr>
 <th scope="col">Версия</th><th scope="col">Дата</th><th scope="col">Канал</th><th scope="col">Размер</th><th scope="col">SHA-256</th><th scope="col">Заметки</th><th scope="col">Скачать</th></tr></thead><tbody>
+<tr><td>0.2.0-alpha.7</td><td>2026-12-07</td><td>альфа</td><td>7.0 MB</td><td><span class="sha">468007e05cd4f6f76b56244e01f7b941a0d5c5bef3921d424c952d6c4c6a5015</span></td><td>Documents: stored once and shared by chats; add them with the paperclip (clipboard, existing documents, .txt or .md file) and give them a name; list, rename and delete in Settings &gt; Documents; by voice list and remove. A long document that fits goes whole to the model. Command exchanges are one line in the chat. The floating record button has its own accessibility service, so removing it no longer switches off the remote: enable it once again if you use it. The play button of a message plays that message.</td><td><a href="https://github.com/NNPopov/audio_agent/releases/download/v0.2.0-alpha.7/audio-agent-0.2.0-alpha.7.apk">audio-agent-0.2.0-alpha.7.apk</a> (<a href="../terms/ru/">Условия</a>)</td></tr>
 <tr><td>0.2.0-alpha.6</td><td>2026-12-04</td><td>альфа</td><td>6.8 MB</td><td><span class="sha">6bd9981e06aba614e736fe0133ac8288b563e9c3db60cefad305a242181f1aea</span></td><td>German added (screens, voice commands, spoken answers and help; not yet proofread); Ukrainian screens (voice does not work in Ukrainian); you choose the command languages; replay earlier answers and jump 15 seconds back or forward; memory grouped by topic; new voice and answer settings.</td><td><a href="https://github.com/NNPopov/audio_agent/releases/download/v0.2.0-alpha.6/audio-agent-0.2.0-alpha.6.apk">audio-agent-0.2.0-alpha.6.apk</a> (<a href="../terms/ru/">Условия</a>)</td></tr>
 <tr><td>0.2.0-alpha.5</td><td>2026-11-27</td><td>альфа</td><td>4.8 MB</td><td><span class="sha">1c0ac7a893ddb35f7cf3e7847476f14e16c3522aee42ffc17da0fdcf657c01bc</span></td><td>Chat search finds a chat by its title first and answers in a numbered, structured way; open a result by number (go to the first / second result, also after opening a wrong chat); long press a chat to rename it.</td><td><a href="https://github.com/NNPopov/audio_agent/releases/download/v0.2.0-alpha.5/audio-agent-0.2.0-alpha.5.apk">audio-agent-0.2.0-alpha.5.apk</a> (<a href="../terms/ru/">Условия</a>)</td></tr>
-<tr><td>0.2.0-alpha.4</td><td>2026-11-25</td><td>альфа</td><td>4.8 MB</td><td><span class="sha">f0f3fd11b4c297b4ef92b54a0cb4d0c88fa21c2285d0bcc06ef569150b2de0c2</span></td><td>Stop keeps the music queue and place (&#39;resume&#39; plays on), new &#39;clear the queue&#39; command; &#39;stop the playback, please&#39; and other polite words anywhere in a short command; the assistant no longer says it will remember without saving; links to the program site, the guide and all voice commands in Settings.</td><td><a href="https://github.com/NNPopov/audio_agent/releases/download/v0.2.0-alpha.4/audio-agent-0.2.0-alpha.4.apk">audio-agent-0.2.0-alpha.4.apk</a> (<a href="../terms/ru/">Условия</a>)</td></tr>
 </tbody></table></div>
 
 </div>
