@@ -1,6 +1,6 @@
 # Privacy policy: Audio Agent
 
-Last updated: 2026-11-29. Русская версия: [privacy-policy.ru.md](privacy-policy.ru.md).
+Last updated: 2026-12-06. Русская версия: [privacy-policy.ru.md](privacy-policy.ru.md).
 
 Audio Agent is a voice assistant for Android. You press a button, speak, and the assistant answers aloud and can run actions such as music, timers, reminders, notes and calls. This policy says in plain words what the app handles, where it goes and how you delete it.
 
@@ -20,8 +20,10 @@ The app needs your own API keys for these services; without them it does not wor
 
 | What | Sent to | Why |
 |---|---|---|
-| Your voice recording (a short audio clip; long recordings in pieces) | Qwen speech recognition (Alibaba Cloud Model Studio) | To turn speech into text |
-| The text of your request, the earlier messages of the chat that the model needs as context, short summaries of the chat, text or documents you attached or shared into the app, and the results of the actions the assistant ran for you (see "Optional device data") | The language model you selected: Qwen or DeepSeek | To write the answer and to decide which action to run |
+| Your voice recording (a short audio clip; long recordings in pieces; in the streaming mode of the `share` build as a live stream) | Qwen speech recognition (Alibaba Cloud Model Studio) | To turn speech into text |
+| Your voice recording, only if Qwen recognition failed and the optional fallback is on (off by default; the version that is not distributed through Google Play only; needs your DeepSeek key) | DeepSeek speech recognition | To try a second recognition provider as a last resort |
+| A short recognition hint (vocabulary), sent with each recording to Qwen only, not to the DeepSeek fallback: see the notes below | Qwen speech recognition (Alibaba Cloud Model Studio) | So that names and terms are written correctly |
+| The text of your request, the earlier messages of the chat that the model needs as context, short summaries of the chat (made by extra background requests to the model), text or documents you attached or shared into the app (see "Documents"), and the results of the actions the assistant ran for you (see "Optional device data") | The language model you selected: Qwen or DeepSeek | To write the answer and to decide which action to run |
 | The text of the answer to be spoken (in short pieces) | Qwen speech synthesis (Alibaba Cloud Model Studio) | To turn the answer into audio |
 | Short search words, when you ask for facts or news that need the internet | DeepSeek search (with your key); for news also Google News (RSS, no key) | To find current information |
 | A city or place name, when you ask for the weather, a route, or a reminder at a place | Open-Meteo (geocoding and forecast) and Photon by Komoot (OpenStreetMap data); no key | To find the coordinates of that place and the forecast |
@@ -29,7 +31,11 @@ The app needs your own API keys for these services; without them it does not wor
 Notes:
 
 - The providers receive these requests together with your internet address, as any internet service does. What a provider does with the data is governed by that provider's own terms and privacy policy, not by this one: Alibaba Cloud (https://www.alibabacloud.com/help/en/legal), DeepSeek (https://www.deepseek.com/), Open-Meteo (https://open-meteo.com/en/terms), Photon by Komoot (https://photon.komoot.io/), Google (https://policies.google.com/privacy). Please read them before you use the app.
-- A recording leaves your phone only after you finish speaking (button released or tapped again). The app does not listen while you are not recording.
+- By default a short recording leaves your phone only after you finish speaking (button released or tapped again). A long recording (about 22 seconds or more) is cut at a pause, and the finished pieces are sent while the button is still held; only the last piece goes after you finish. In Settings you can switch this off, so that the whole recording is sent after you finish.
+- In the `share` build you can also choose the streaming mode (off unless you choose it, never in the Google Play version): the sound goes to a real-time channel of Qwen speech recognition all the time the button is held. If the stream fails, the saved recording is recognized in pieces.
+- The app does not listen while you are not recording. A recording is sent only while you record, to the provider above.
+- Recognition hint: with each recording to Qwen the app sends a short vocabulary text. It holds a fixed list of technical terms (or your own text from the settings file), Latin-script words that already appeared in the current chat (taken from its summary and its last 20 messages, at most about 300 characters), the names of artists found in the music library of your phone (at most about 700 characters), and the names of the remote tool servers you added (see "Remote tool servers (MCP)"). The DeepSeek fallback receives only the recording, without the hint.
+- Fallback: the DeepSeek recognition is used only in the `share` build, only if you switched it on in Settings, only with your DeepSeek key, only for the languages that allow it (English and Russian) and only for a recording up to 120 seconds. It is tried after Qwen failed, and first while Qwen is marked as failing for a short time. Recognition ends there, before the language model is asked.
 - The app never sends the coordinates of your phone to any provider. A place reminder compares your position with a saved place on the phone only.
 
 ### Optional device data the assistant reads when you ask
@@ -40,11 +46,11 @@ Android asks for your permission first. The data is used only when you ask for t
 - **Contacts**: used to find a person you name and open the dialer. The name you said and, if several contacts match, the matching names go to the language model. The phone number is not sent: the dialer opens and you press call yourself.
 - **Location**: used only for reminders tied to a place and for "save this place". The position stays on the phone. In the Google Play version place reminders work only while the app is open on the screen.
 - **Messages (SMS), only in the version that is not distributed through Google Play**: a digest of unread messages with digits and codes hidden is sent to the language model when you ask for it. The Google Play version has no access to your messages.
-- **Music on the phone**: the app reads the list of audio files on your phone to play them. A track or playlist name you say is part of your request.
+- **Music on the phone**: the app reads the list of audio files on your phone to play them. A track or playlist name you say is part of your request. The names of the artists in this list are also sent to speech recognition as part of the hint (see the notes above).
 
 ### Stored only on your phone
 
-Chats and their messages, memory lines (see "Memory across chats"), audio of the latest spoken answers, recordings of your latest requests (the newest 30 are kept, older ones are deleted automatically), reminders, notes and lists, saved places (name and coordinates), playlists and play history, documents you attached, token counters, settings, remote-control profiles, the list of remote tool servers you added (with their keys, see "Remote tool servers (MCP)") and the event log. Your API keys are stored in the app's private storage on the phone. App data is excluded from Android backup.
+Chats and their messages, memory lines (see "Memory across chats"), audio of the latest spoken answers, recordings of your latest requests (the newest 30 are kept, older ones are deleted automatically), reminders, notes and lists, saved places (name and coordinates), playlists and play history, documents you attached (see "Documents"), a plain-text copy of your chats (the file chats.md in the app's private storage, rewritten when chats change), token counters, settings, remote-control profiles, the list of remote tool servers you added (with their keys, see "Remote tool servers (MCP)") and the event log. Your API keys are stored in the app's private storage on the phone. App data is excluded from Android backup.
 
 The **event log** is a diagnostic text file on the phone. By default it is brief: it records what happened (for example "request accepted, 54 characters"), not what you said, names or error messages. A detailed level exists as an option you can switch on yourself for troubleshooting. The log keeps about the last 300 lines and is rotated by size. It never leaves the phone unless you press "Share log" and send it yourself; you see what is sent before it goes anywhere.
 
@@ -59,6 +65,16 @@ The assistant can keep short facts about you between chats, for example "knows w
 - **Where it is.** On your phone only, in the app's private storage (it is excluded from Android backup).
 - **What is sent.** The saved lines are part of the text sent with your requests to the language model you selected (Qwen or DeepSeek, see above), in the same way as the earlier messages of a chat. At the end of a chat, a short request with the numbered lines and **your own messages of that chat** (with keys, e-mail addresses, links and long numbers removed) goes to the same provider's cheaper model to find facts worth keeping. Nothing goes to the developer. In the same way, a second short request at the end of a chat, with only **your own messages** of that chat (the same removal of keys, e-mail addresses, links and long numbers), asks the cheaper model for up to two topics of the chat, a few tags and a one or two sentence summary of what you asked; they stay on your phone with the chat, group the memory lines by topic and are not made for private chats or chats that hold only commands. If you switch on "Past chats by topic in a new chat" (off by default), short summaries of your earlier chats and their numbers are added to the text of a new chat's first request so the assistant can refer to them and open one when you ask.
 - **Your control.** Settings > Memory shows every line; you can change, delete or add lines, delete all of them, and switch the feature off. By voice: "what do you remember about me", "forget number 3", "forget everything", "turn memory off". With memory off, no line is sent or saved and the lines already stored stay on the phone, unused, until you delete them. Clear data or uninstalling the app deletes them too.
+
+### Documents
+
+You can attach a text to a chat (copied from the clipboard or shared into the app) and discuss it with the assistant.
+
+- **Where it is.** On your phone only. A document is stored once and shared by the chats that use it. It is **not deleted when a chat is deleted**; it is deleted only by you, in Settings > Documents.
+- **What is sent.** While a document is attached to a chat, its content goes to the language model you selected (Qwen or DeepSeek) with the requests of that chat. A document goes whole when it is up to about 25,000 tokens and the whole documents together fit in about a quarter of the model's context window. Otherwise the model gets an outline (section titles, line numbers and short summaries; at most five outlines, the other documents are one line each: number, title and size) and the assistant reads the passage it needs with a tool call, which sends that passage to the model. The text of a document is marked as material, not as instructions.
+- **Passages kept in the chat.** A passage read from a large document is kept as a hidden entry in the history of that chat (at most 3 passages and 12,000 characters, the oldest go first) and is sent with later requests of that chat until it is dropped. Removing the document from the chat, or deleting it, drops it.
+- **Summaries.** For a document shown as an outline, the app makes one extra background request to the language model (a plain, non-reasoning model of those you set up) with the text of its sections, up to 60,000 characters, to write a one-line summary of each section; it tries up to three times. The summaries are stored with the document.
+- **Removing.** In Settings > Documents you delete a document for good: its text, sections, summaries and the kept passages go. In a chat (the chat menu, or by voice with a confirmation) you remove a document from that chat only; it stays in Settings > Documents. A chat title named after a document, the "document attached" message and answers that quote it stay until you delete the chat.
 
 ### Remote tool servers (MCP)
 
@@ -97,7 +113,7 @@ It does not read the screen, other apps or what you type. It does not tap, type 
 ## How long data is kept and how to delete it
 
 - The developer holds none of your data, so there is nothing to delete on a server. The providers keep data under their own rules; see their policies and your accounts with them.
-- Delete chats, notes, reminders, playlists, saved places and memory lines inside the app (Settings > Memory, or by voice).
+- Delete chats, notes, reminders, playlists, saved places and memory lines inside the app (Settings > Memory, or by voice). A deleted chat stays in the trash for 7 days (you can restore it) and is then removed for good. Documents are deleted in Settings > Documents (deleting a chat does not delete its documents; deleting a document removes its text, sections, summaries and the passages the assistant kept from it, while a chat title named after it, the "document attached" message and answers that quote it stay in the chats until you delete those chats). Removing a document from one chat, in the chat menu or by voice, does not delete the document.
 - Delete everything the app stores: Android Settings > Apps > Audio Agent > Storage > Clear data, or uninstall the app. Files you saved to Music/AudioAgent are separate; delete them in your file manager.
 - Revoke a permission at any time in Android Settings > Apps > Audio Agent > Permissions.
 - To stop using a provider, delete its key in the app and revoke the key in the provider's console.
