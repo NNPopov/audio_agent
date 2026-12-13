@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "0.2.0-alpha.8",
+      "tag": "v0.2.0-alpha.8",
+      "date": "2026-12-13",
+      "channel": "alpha",
+      "file": "audio-agent-0.2.0-alpha.8.apk",
+      "sha256": "0e5f7d9f4add2cb365bfdb24f7fb35d30338ba52a3a67e54c83e2949bc8b3c18",
+      "size": 9176033,
+      "notes": "Alpha 8 adds chat templates: ready-made lesson chats with their own rules, topics, parameters and a memory of your mistakes (an English phrases template and a Castilian Spanish course are built in; more load from a zip file). Answers are spoken by a newer Qwen voice model with a voice per language and a speech speed, and a streamed answer can start sounding within seconds (optional). Settings are rebuilt into a clear home with pages, a Readiness card and Faster / Balanced / Cheaper. Music works from SD cards and USB drives. Waiting beeps stop after 30 seconds and a late answer comes as a notification. A weak mobile uplink now gets the voice compressed. Castilian Spanish is a full language, written by a model and not proofread by a person. Plus fixes. Still an alpha: some phone checks are open."
+    },
+    {
       "version": "0.2.0-alpha.7",
       "tag": "v0.2.0-alpha.7",
       "date": "2026-12-07",
@@ -19,16 +29,6 @@
       "sha256": "6bd9981e06aba614e736fe0133ac8288b563e9c3db60cefad305a242181f1aea",
       "size": 7166595,
       "notes": "German added (screens, voice commands, spoken answers and help; not yet proofread); Ukrainian screens (voice does not work in Ukrainian); you choose the command languages; replay earlier answers and jump 15 seconds back or forward; memory grouped by topic; new voice and answer settings."
-    },
-    {
-      "version": "0.2.0-alpha.5",
-      "tag": "v0.2.0-alpha.5",
-      "date": "2026-11-27",
-      "channel": "alpha",
-      "file": "audio-agent-0.2.0-alpha.5.apk",
-      "sha256": "1c0ac7a893ddb35f7cf3e7847476f14e16c3522aee42ffc17da0fdcf657c01bc",
-      "size": 5023072,
-      "notes": "Chat search finds a chat by its title first and answers in a numbered, structured way; open a result by number (go to the first / second result, also after opening a wrong chat); long press a chat to rename it."
     }
   ]
 }
