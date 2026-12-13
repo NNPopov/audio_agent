@@ -1,6 +1,6 @@
 # Privacy policy: Audio Agent
 
-Last updated: 2026-12-06. Русская версия: [privacy-policy.ru.md](privacy-policy.ru.md).
+Last updated: 2026-12-13. Русская версия: [privacy-policy.ru.md](privacy-policy.ru.md).
 
 Audio Agent is a voice assistant for Android. You press a button, speak, and the assistant answers aloud and can run actions such as music, timers, reminders, notes and calls. This policy says in plain words what the app handles, where it goes and how you delete it.
 
@@ -8,7 +8,7 @@ Audio Agent is a voice assistant for Android. You press a button, speak, and the
 
 - The app has **no server of its own**. The developer does not receive your voice, your text, your chats or your settings.
 - The app has **no accounts, no analytics, no advertising and no tracking** of any kind.
-- To answer you, the app sends your **voice recording and the text of your requests** directly from your phone to the AI providers whose keys you entered (Qwen and DeepSeek). The keys are yours, and so is your agreement with those providers.
+- To answer you, the app sends your **voice recording and the text of your requests** directly from your phone to the AI providers whose keys you entered (Qwen and DeepSeek). The keys are yours, and so is your agreement with those providers. The app contains no keys of its own or of anyone else: you enter yours in Settings > Connection > AI services.
 - If you add **remote tool servers (MCP)** yourself, the app contacts only those servers, and what a connected server returns goes to the language model above (see "Remote tool servers (MCP)").
 - Everything else (chats, reminders, notes, playlists, settings, the event log) stays **on your phone** until you delete it.
 
@@ -20,11 +20,11 @@ The app needs your own API keys for these services; without them it does not wor
 
 | What | Sent to | Why |
 |---|---|---|
-| Your voice recording (a short audio clip; long recordings in pieces; in the streaming mode of the `share` build as a live stream) | Qwen speech recognition (Alibaba Cloud Model Studio) | To turn speech into text |
+| Your voice recording (a short audio clip; long recordings in pieces; in the streaming mode of the `share` build as a live stream; a clip may be sent compressed, as Opus audio in an Ogg file, so that it uploads faster on a weak connection) | Qwen speech recognition (Alibaba Cloud Model Studio) | To turn speech into text |
 | Your voice recording, only if Qwen recognition failed and the optional fallback is on (off by default; the version that is not distributed through Google Play only; needs your DeepSeek key) | DeepSeek speech recognition | To try a second recognition provider as a last resort |
 | A short recognition hint (vocabulary), sent with each recording to Qwen only, not to the DeepSeek fallback: see the notes below | Qwen speech recognition (Alibaba Cloud Model Studio) | So that names and terms are written correctly |
-| The text of your request, the earlier messages of the chat that the model needs as context, short summaries of the chat (made by extra background requests to the model), text or documents you attached or shared into the app (see "Documents"), and the results of the actions the assistant ran for you (see "Optional device data") | The language model you selected: Qwen or DeepSeek | To write the answer and to decide which action to run |
-| The text of the answer to be spoken (in short pieces) | Qwen speech synthesis (Alibaba Cloud Model Studio) | To turn the answer into audio |
+| The text of your request, the earlier messages of the chat that the model needs as context, short summaries of the chat (made by extra background requests to the model), text or documents you attached or shared into the app (see "Documents"), the instructions of a chat made from a template, including the text you typed into its fields (see "Chat templates"), and the results of the actions the assistant ran for you (see "Optional device data") | The language model you selected: Qwen or DeepSeek | To write the answer and to decide which action to run |
+| The text of the answer to be spoken (in short pieces; with the optional "Streamed answer" the pieces go while the model is still writing the answer), with the voice and the speech speed you chose | Qwen speech synthesis (Alibaba Cloud Model Studio) | To turn the answer into audio |
 | Short search words, when you ask for facts or news that need the internet | DeepSeek search (with your key); for news also Google News (RSS, no key) | To find current information |
 | A city or place name, when you ask for the weather, a route, or a reminder at a place | Open-Meteo (geocoding and forecast) and Photon by Komoot (OpenStreetMap data); no key | To find the coordinates of that place and the forecast |
 
@@ -50,7 +50,7 @@ Android asks for your permission first. The data is used only when you ask for t
 
 ### Stored only on your phone
 
-Chats and their messages, memory lines (see "Memory across chats"), audio of the latest spoken answers, recordings of your latest requests (the newest 30 are kept, older ones are deleted automatically), reminders, notes and lists, saved places (name and coordinates), playlists and play history, documents you attached (see "Documents"), a plain-text copy of your chats (the file chats.md in the app's private storage, rewritten when chats change), token counters, settings, remote-control profiles, the list of remote tool servers you added (with their keys, see "Remote tool servers (MCP)") and the event log. Your API keys are stored in the app's private storage on the phone. App data is excluded from Android backup.
+Chats and their messages, memory lines (see "Memory across chats"), audio of the latest spoken answers, recordings of your latest requests (the newest 30 are kept, older ones are deleted automatically), reminders, notes and lists, saved places (name and coordinates), playlists and play history, documents you attached (see "Documents"), a plain-text copy of your chats (the file chats.md in the app's private storage, rewritten when chats change), token counters, settings (among them the voice for each language, the speech speed and the values you typed into the fields of chat templates), the copy of the template that each template chat keeps, the memory of chat templates (see "Chat templates"), the notice of a late answer (see "Late answers"), remote-control profiles, the list of remote tool servers you added (with their keys, see "Remote tool servers (MCP)") and the event log. Your API keys are stored in the app's private storage on the phone. App data is excluded from Android backup.
 
 The **event log** is a diagnostic text file on the phone. By default it is brief: it records what happened (for example "request accepted, 54 characters"), not what you said, names or error messages. A detailed level exists as an option you can switch on yourself for troubleshooting. The log keeps about the last 300 lines and is rotated by size. It never leaves the phone unless you press "Share log" and send it yourself; you see what is sent before it goes anywhere.
 
@@ -64,21 +64,36 @@ The assistant can keep short facts about you between chats, for example "knows w
 - **What it never holds.** Passwords, keys and tokens, phone, card and account numbers, message contents, addresses, and health, politics, religion and money details, and workplace access, mobile operator and country of residence. The app refuses such lines even if you ask for them. Lines about your interests and skills, your family and the age of a child, or where you are from may be kept, because they help the assistant answer at your level; you can see, change and delete each line.
 - **Where it is.** On your phone only, in the app's private storage (it is excluded from Android backup).
 - **What is sent.** The saved lines are part of the text sent with your requests to the language model you selected (Qwen or DeepSeek, see above), in the same way as the earlier messages of a chat. At the end of a chat, a short request with the numbered lines and **your own messages of that chat** (with keys, e-mail addresses, links and long numbers removed) goes to the same provider's cheaper model to find facts worth keeping. Nothing goes to the developer. In the same way, a second short request at the end of a chat, with only **your own messages** of that chat (the same removal of keys, e-mail addresses, links and long numbers), asks the cheaper model for up to two topics of the chat, a few tags and a one or two sentence summary of what you asked; they stay on your phone with the chat, group the memory lines by topic and are not made for private chats or chats that hold only commands. If you switch on "Past chats by topic in a new chat" (off by default), short summaries of your earlier chats and their numbers are added to the text of a new chat's first request so the assistant can refer to them and open one when you ask.
-- **Your control.** Settings > Memory shows every line; you can change, delete or add lines, delete all of them, and switch the feature off. By voice: "what do you remember about me", "forget number 3", "forget everything", "turn memory off". With memory off, no line is sent or saved and the lines already stored stay on the phone, unused, until you delete them. Clear data or uninstalling the app deletes them too.
+- **Your control.** Settings > My data on the phone > Memory shows every line; you can change, delete or add lines, delete all of them, and switch the feature off. By voice: "what do you remember about me", "forget number 3", "forget everything", "turn memory off". With memory off, no line is sent or saved and the lines already stored stay on the phone, unused, until you delete them. Clear data or uninstalling the app deletes them too.
 
 ### Documents
 
-You can attach a text to a chat (copied from the clipboard or shared into the app) and discuss it with the assistant.
+You can attach a text to a chat (copied from the clipboard, shared into the app, or a .txt or .md file that you pick with the paperclip or with "Own file" in the form of a chat from a template) and discuss it with the assistant.
 
-- **Where it is.** On your phone only. A document is stored once and shared by the chats that use it. It is **not deleted when a chat is deleted**; it is deleted only by you, in Settings > Documents.
+- **Where it is.** On your phone only. A document is stored once and shared by the chats that use it. It is **not deleted when a chat is deleted**; it is deleted only by you, in Settings > My data on the phone > Documents.
 - **What is sent.** While a document is attached to a chat, its content goes to the language model you selected (Qwen or DeepSeek) with the requests of that chat. A document goes whole when it is up to about 25,000 tokens and the whole documents together fit in about a quarter of the model's context window. Otherwise the model gets an outline (section titles, line numbers and short summaries; at most five outlines, the other documents are one line each: number, title and size) and the assistant reads the passage it needs with a tool call, which sends that passage to the model. The text of a document is marked as material, not as instructions.
 - **Passages kept in the chat.** A passage read from a large document is kept as a hidden entry in the history of that chat (at most 3 passages and 12,000 characters, the oldest go first) and is sent with later requests of that chat until it is dropped. Removing the document from the chat, or deleting it, drops it.
 - **Summaries.** For a document shown as an outline, the app makes one extra background request to the language model (a plain, non-reasoning model of those you set up) with the text of its sections, up to 60,000 characters, to write a one-line summary of each section; it tries up to three times. The summaries are stored with the document.
-- **Removing.** In Settings > Documents you delete a document for good: its text, sections, summaries and the kept passages go. In a chat (the chat menu, or by voice with a confirmation) you remove a document from that chat only; it stays in Settings > Documents. A chat title named after a document, the "document attached" message and answers that quote it stay until you delete the chat.
+- **Removing.** In Settings > My data on the phone > Documents you delete a document for good: its text, sections, summaries and the kept passages go. In a chat (the chat menu, or by voice with a confirmation) you remove a document from that chat only; it stays in Settings > My data on the phone > Documents. A chat title named after a document, the "document attached" message and answers that quote it stay until you delete the chat.
+
+### Chat templates
+
+A chat template is a ready-made kind of chat with its own rules, for example a language lesson. You pick it on the Agent tab, set its options and topic on one form and start the chat. A template is made only of text files; it has no program code.
+
+- **Where it is.** The built-in templates are part of the app. A template you load from a zip file (Settings > My data on the phone > Chat templates > "Load from a file") is checked and then written to the app's private storage on your phone, only after you accept a consent screen that shows what the template asks for. The template files are not sent anywhere. Each chat made from a template keeps its own copy of the template's instructions in the chat on your phone.
+- **Text parameters.** A template may ask you to type text into fields, for example a name or a street. The values are stored on your phone only, in the app's settings, for each template, until you change or empty a field or clear the app's data. They are written into the instructions of that chat, and therefore they go to the language model you selected (Qwen or DeepSeek) with the requests of that chat, like any other text of the chat, and stay in the chat's copy of the instructions on the phone until you delete the chat. Every field may be left empty; type only what you are willing to send to that provider. The values are not written to the event log (only the number of filled fields is).
+- **Own files.** A text file you attach to a new chat with "Own file" becomes a document, see "Documents".
+- **Isolation.** The built-in templates do not read or write the general memory (see "Memory across chats") and do not search other chats. A template that asks for this says so on the consent screen before you load it. A chat from a template can still be found from other chats by the search of past chats, and is then treated like any other chat.
+- **Review and template memory.** When you finish a lesson (the button "Finish and review", a phrase of the template, or after an idle time), the app sends the messages of that chat since the last review (up to 48,000 characters) to the language model you selected in one request, to write a review that is stored as a message of the chat. From that review the app stores short items about your most frequent mistakes (phrases, words, grammar) in a separate memory of that template, on your phone only. The most frequent of them are added to the instructions of the next chats of the same template and so go to the language model with their requests. In Settings > My data on the phone > Chat templates you see these items with their counts and can delete any of them. Deleting a chat or a template does not delete them; deleting them, or clearing the app's data, does.
+- **Voice, speed and languages.** A template may set a speech speed and the languages of commands and answers. These are settings on the phone; the speech speed and the language of the speech go to speech synthesis together with the text (see the table above).
+
+### Late answers
+
+If an answer arrives after the waiting limit you chose (Settings > Voice and sound > Sounds and vibration), the app does not read it out by itself. It shows a notification "Late answers" with the chat title and the beginning of the answer, marked private so that Android can hide its content on the lock screen according to your settings, and marks the answer in the chat as not played. The notification is made on your phone; it sends nothing anywhere.
 
 ### Remote tool servers (MCP)
 
-In Settings > Keys > "MCP servers" you can add remote tool servers (the Model Context Protocol), for example a server with your own archive of recordings and transcripts. **Only you add servers**, and the app contacts only the servers you added.
+In Settings > Connection > "MCP servers" you can add remote tool servers (the Model Context Protocol), for example a server with your own archive of recordings and transcripts. **Only you add servers**, and the app contacts only the servers you added.
 
 - **What you enter and where it is stored.** A name, an address, a key and a short description. They are stored on your phone only, in a file in the app's private storage. The app does **not encrypt this file** in this version. The list is not part of any export the app makes, is excluded from Android backup and is never written to the event log. "Delete server" removes the entry together with its key.
 - **When the app contacts a server.** When you press "Check", when you connect the service to a chat, and later in that chat when the assistant needs the service's tools or calls one. A server you have not checked or connected to a chat is not contacted. Each request carries your key to that server, so that the server knows who is asking.
@@ -104,20 +119,22 @@ It does not read the screen, other apps or what you type. It does not tap, type 
 |---|---|
 | Microphone | Recording your request, only while you record. A notification shows that the app is ready; the microphone is used only during a recording. |
 | Internet | Reaching the providers listed above and the remote tool servers you add. |
-| Notifications | The notification of the running service, reminders and the player. |
+| Network state | Writing the kind and quality of the connection (for example mobile or Wi-Fi, estimated speed) into the local event log, to find out why an answer stalls. No network names or addresses. |
+| Notifications | The notification of the running service, reminders and the player, and the notice that a late answer is ready (Android 13 and later asks for this permission). |
 | Calendar, Contacts, Location | The optional features above, only when you ask. |
 | Music and audio files | Playing your music. |
 | Bluetooth | Using a connected Bluetooth headset for recording and sound. |
+| Phone | Only if you turn on "Read the mobile signal for the reserve" in Settings (off by default; Android asks you then). The app reads the signal level (0 to 4) and the type of the mobile network (for example 4G or 5G) to decide how much of a spoken answer to hold back on a weak connection, and writes them into the local event log. It does not read your phone number, calls, the cell id or the operator. Nothing of it leaves the phone. |
 | Foreground service, wake lock, vibration | Keeping the app ready for the remote while the screen is off, playing music, and firing reminders and timers on time. |
 
 ## How long data is kept and how to delete it
 
 - The developer holds none of your data, so there is nothing to delete on a server. The providers keep data under their own rules; see their policies and your accounts with them.
-- Delete chats, notes, reminders, playlists, saved places and memory lines inside the app (Settings > Memory, or by voice). A deleted chat stays in the trash for 7 days (you can restore it) and is then removed for good. Documents are deleted in Settings > Documents (deleting a chat does not delete its documents; deleting a document removes its text, sections, summaries and the passages the assistant kept from it, while a chat title named after it, the "document attached" message and answers that quote it stay in the chats until you delete those chats). Removing a document from one chat, in the chat menu or by voice, does not delete the document.
+- Delete chats, notes, reminders, playlists, saved places and memory lines inside the app (Settings > My data on the phone > Memory, or by voice). The mistakes that a chat template remembers are deleted in Settings > My data on the phone > Chat templates; the text you typed into template fields is replaced by changing or emptying the field. A deleted chat stays in the trash for 7 days (you can restore it) and is then removed for good. Documents are deleted in Settings > My data on the phone > Documents (deleting a chat does not delete its documents; deleting a document removes its text, sections, summaries and the passages the assistant kept from it, while a chat title named after it, the "document attached" message and answers that quote it stay in the chats until you delete those chats). Removing a document from one chat, in the chat menu or by voice, does not delete the document.
 - Delete everything the app stores: Android Settings > Apps > Audio Agent > Storage > Clear data, or uninstall the app. Files you saved to Music/AudioAgent are separate; delete them in your file manager.
 - Revoke a permission at any time in Android Settings > Apps > Audio Agent > Permissions.
 - To stop using a provider, delete its key in the app and revoke the key in the provider's console.
-- To stop using a remote tool server, switch it off or press "Delete server" in Settings > Keys > "MCP servers" and revoke its key with the server's operator. The server's own copy of your requests is deleted by its operator, not by the app.
+- To stop using a remote tool server, switch it off or press "Delete server" in Settings > Connection > "MCP servers" and revoke its key with the server's operator. The server's own copy of your requests is deleted by its operator, not by the app.
 
 ## Children
 
@@ -129,7 +146,7 @@ All traffic to the providers uses HTTPS. For remote tool servers the Settings sc
 
 ## Changes to this policy
 
-When the app changes what it handles, this policy is updated and the "Last updated" date changes. The current version is the one at the address linked from the app (Settings > Help and feedback > Privacy policy).
+When the app changes what it handles, this policy is updated and the "Last updated" date changes. The current version is the one at the address linked from the app (Settings > Help and voice commands > Privacy policy).
 
 ## Contact
 

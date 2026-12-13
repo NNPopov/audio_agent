@@ -40,7 +40,7 @@
       "Die gerade gesprochene Antwort überspringen oder die letzte Frage umformulieren.",
       "Frühere Antworten noch einmal hören: Sag „lies die vorherige Antwort vor“ oder „geh zwei Antworten zurück“, oder tippe auf die Abspieltaste einer Nachricht. Innerhalb einer gesprochenen Antwort 15 Sekunden zurück oder vor springen.",
       "Ein helles oder dunkles Design und ein schwarzer Bildschirm fürs Autofahren.",
-      "Stimme auf Englisch, Russisch und Deutsch (Deutsch ist neu und noch nicht von einer muttersprachlichen Person Korrektur gelesen). Bildschirme auf Englisch, Russisch, Deutsch und Ukrainisch. Ukrainisch ist nur die Oberfläche: Die App versteht und spricht kein Ukrainisch."
+      "Stimme auf Englisch, Russisch, Deutsch und Spanisch (Deutsch und Spanisch sind neu und noch nicht von einer muttersprachlichen Person Korrektur gelesen; der spanische Text dieser Website ist maschinell geschrieben). Bildschirme auf Englisch, Russisch, Deutsch, Spanisch und Ukrainisch. Ukrainisch ist nur die Oberfläche: Die App versteht und spricht kein Ukrainisch."
     ],
     "whatText2": "Die App hat keinen eigenen Server und kein Konto. Sie spricht direkt mit KI-Diensten (Qwen und DeepSeek), mit API-Schlüsseln, die du selbst eingibst. Du brauchst also eigene Schlüssel und eine Vereinbarung mit diesen Anbietern.",
     "whoHeading": "Für wen es ist",
@@ -156,7 +156,7 @@
       "Hör die vorgelesene Antwort.",
       "Frag weiter. Du bist wieder bei Schritt 2, im selben Chat, und er behält, was gesagt wurde."
     ],
-    "s1Det": "Du kannst eine Antwort stoppen, wiederholen oder überspringen, zu früheren Antworten zurückgehen oder deine Frage umformulieren. Die Sprachbedienung funktioniert auf Englisch, Russisch und Deutsch (Deutsch ist neu und noch nicht Korrektur gelesen); Bildschirme auch auf Ukrainisch, nur Oberfläche. Helles und dunkles Design, vier Textgrößen und ein schwarzer Bildschirm fürs Autofahren.",
+    "s1Det": "Du kannst eine Antwort stoppen, wiederholen oder überspringen, zu früheren Antworten zurückgehen oder deine Frage umformulieren. Die Sprachbedienung funktioniert auf Englisch, Russisch, Deutsch und Spanisch (Deutsch und Spanisch sind neu und noch nicht Korrektur gelesen); Bildschirme auch auf Ukrainisch, nur Oberfläche. Helles und dunkles Design, vier Textgrößen und ein schwarzer Bildschirm fürs Autofahren.",
     "s2Label": "2 · Bedienung",
     "s2H": "Eine Taste kann sechs Dinge.",
     "s2Lead": "Drück sie so, wie du kannst. Jede Art zu drücken kann etwas anderes tun, und du entscheidest, was.",
