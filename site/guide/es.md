@@ -322,7 +322,20 @@ Una plantilla de chat es una clase de chat ya preparada, con sus propias reglas.
 
 ### Qué trae esta compilación alfa
 
-Esta compilación trae dos plantillas de prueba, «Test lesson» y «Test plain», que sirven para probar la función, y una plantilla en inglés de frases y palabras de uso diario. También trae un ejemplo para practicar español, «Spanish: deliveries and returns» (estará disponible como descarga próximamente). Los títulos de las plantillas son datos de cada una y por ahora están en inglés. Las compilaciones hechas para las tiendas de aplicaciones no traen ninguna plantilla incorporada: allí cargas una desde un archivo (consulta más abajo).
+Esta compilación trae dos plantillas de prueba, «Test lesson» y «Test plain», que sirven para probar la función, y una plantilla en inglés de frases y palabras de uso diario. También trae un ejemplo para practicar español, «Spanish: deliveries and returns» (esta misma plantilla es la descarga que se explica más abajo). Los títulos de las plantillas son datos de cada una y por ahora están en inglés. Las compilaciones hechas para las tiendas de aplicaciones no traen ninguna plantilla incorporada: allí cargas una desde un archivo (consulta más abajo).
+
+### Español para entregas y devoluciones {#spanish-delivery}
+
+Una plantilla para practicar español en situaciones reales: repartidores, entrega, tu dirección, documento de identidad y firma, atención al cliente por teléfono y devolución de productos en correos. Tú haces de ti mismo (vecino, cliente) y el asistente hace de la otra parte. Hay dos niveles, A1 (por defecto) y A2, y cinco modos: conversación guiada, comprensión auditiva, conversación espontánea, conversación con dificultades y simulación completa. Puedes elegir entre nueve temas: llamada del repartidor y llegada, la dirección, dirección equivocada y vecinos, dejar el paquete, nombre, documento, firma y código, no entender, atención al cliente por teléfono, cerrar una conversación y devolver productos en correos. Los textos se han escrito con ayuda de un modelo de lenguaje y no los ha revisado ninguna persona.
+
+Descarga: [spanish-delivery-1.zip](../../templates/spanish-delivery-1.zip), 25 KB. SHA-256: ed71ce299eb3136af5849cb8fefb170130aa82b0b68a266b5f8b18051d4dcec8
+
+1. Descarga el archivo en el móvil y fíjate en dónde se guarda (por ejemplo, la carpeta Descargas). Si quieres, compara su SHA-256 con el número de arriba.
+2. Abre Ajustes, Plantillas de chat, y toca «Cargar desde un archivo». Elige el archivo.
+3. Lee la pantalla «¿Cargar esta plantilla?». Esta plantilla no lee ni escribe en la memoria general, no consulta tus otros chats y no pide grupos de comandos adicionales. Toca «Cargar».
+4. Toca «Chat a partir de una plantilla» y elige «Spanish: deliveries and returns» (por ahora los títulos de las plantillas están en inglés). Elige el nivel, el modo y, si quieres, un tema.
+5. Escribe tú mismo tu nombre, apellido, calle y número: el archivo no contiene datos personales. Un campo vacío no es problema: el asistente se inventa un valor neutro y nunca dice que sea real. Lo que escribes se incluye en las instrucciones de ese chat, así que viaja al servicio de IA con tus peticiones.
+6. Toca «Empezar» y habla en español. Los comandos de la clase funcionan en español (y en ruso, como indica la pantalla de carga). Para terminar y recibir el repaso, di «terminar la lección» o toca «Terminar y revisar».
 
 ### Empezar un chat a partir de una plantilla
 

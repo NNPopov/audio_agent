@@ -320,7 +320,20 @@ A chat template is a ready-made kind of chat with its own rules. A good example 
 
 ### What this alpha build has
 
-This build has two test templates, "Test lesson" and "Test plain", which are for trying the feature, and an English template of everyday phrases and words. It also has an example for Spanish practice (it will be available as a download soon). Builds made for stores come with no template built in: there you load one from a file (see below).
+This build has two test templates, "Test lesson" and "Test plain", which are for trying the feature, and an English template of everyday phrases and words. It also has an example for Spanish practice (the same template is the download described below). Builds made for stores come with no template built in: there you load one from a file (see below).
+
+### Spanish for deliveries and returns {#spanish-delivery}
+
+A template for practising Spanish in real situations: couriers, delivery, your address, ID and signature, customer service by phone and returning goods at the post office. You play yourself (a resident, a customer) and the assistant plays the other side. Two levels, A1 (the default) and A2, and five modes: guided conversation, listening comprehension, spontaneous conversation, conversation with difficulties and full simulation. There are nine topics to choose from: courier calls and arrival, the address, wrong address and neighbours, leaving the parcel, name, ID, signature and code, not understanding, customer service by phone, closing a conversation, and returning goods at the post office. The texts were written with the help of an AI model and have not been proofread by a person.
+
+Download: [spanish-delivery-1.zip](../../templates/spanish-delivery-1.zip), 25 KB. SHA-256: ed71ce299eb3136af5849cb8fefb170130aa82b0b68a266b5f8b18051d4dcec8
+
+1. Download the file to your phone and remember where it is saved (for example the Downloads folder). If you like, compare its SHA-256 with the number above.
+2. Open Settings, Chat templates, and tap "Load from a file". Choose the file.
+3. Read the screen "Load this template?". This template does not read or write the general memory, does not search your other chats and asks for no extra command groups. Tap "Load".
+4. Tap "Chat from a template" and choose "Spanish: deliveries and returns". Pick the level, the mode and, if you want, a topic.
+5. Fill in your name, surname, street and building number yourself. The file contains no personal data. An empty field is fine: the assistant then invents a neutral value and never says it is real. What you type is written into the instructions of that chat, so it goes to the AI service with your requests.
+6. Tap "Start" and speak Spanish. The lesson commands work in Spanish (and in Russian, as the loading screen tells you). To finish and get the review, say "terminar la lección" or tap "Finish and review".
 
 ### Start a chat from a template
 

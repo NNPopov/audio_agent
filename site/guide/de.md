@@ -322,7 +322,20 @@ Eine Chat-Vorlage ist eine fertige Art von Chat mit eigenen Regeln. Ein gutes Be
 
 ### Was dieser Alpha-Build hat
 
-Dieser Build hat zwei Testvorlagen, „Test lesson“ und „Test plain“, die zum Ausprobieren der Funktion da sind, und eine englische Vorlage mit Alltagssätzen und Wörtern. Außerdem gibt es ein Beispiel zum Üben von Spanisch (es soll bald als Download verfügbar sein). Builds für App-Stores haben keine Vorlage eingebaut: Dort lädst du eine aus einer Datei (siehe unten).
+Dieser Build hat zwei Testvorlagen, „Test lesson“ und „Test plain“, die zum Ausprobieren der Funktion da sind, und eine englische Vorlage mit Alltagssätzen und Wörtern. Außerdem gibt es ein Beispiel zum Üben von Spanisch (dieselbe Vorlage gibt es unten als Download). Builds für App-Stores haben keine Vorlage eingebaut: Dort lädst du eine aus einer Datei (siehe unten).
+
+### Spanisch für Lieferungen und Rücksendungen {#spanish-delivery}
+
+Eine Vorlage zum Üben von Spanisch in echten Situationen: Zusteller, Lieferung, deine Adresse, Ausweis und Unterschrift, Kundendienst am Telefon und Waren auf der Post zurückgeben. Du spielst dich selbst (Bewohner, Kunde), der Assistent spielt die Gegenseite. Es gibt zwei Stufen, A1 (Standard) und A2, und fünf Modi: geführtes Gespräch, Hörverstehen, freies Gespräch, Gespräch mit Schwierigkeiten und volle Simulation. Neun Themen stehen zur Wahl: Anruf des Zustellers und Ankunft, die Adresse, falsche Adresse und Nachbarn, das Paket ablegen, Name, Ausweis, Unterschrift und Code, nicht verstehen, Kundendienst am Telefon, ein Gespräch beenden und Waren auf der Post zurückgeben. Die Texte wurden mit Hilfe eines KI-Modells geschrieben und von keiner Person gegengelesen.
+
+Download: [spanish-delivery-1.zip](../../templates/spanish-delivery-1.zip), 25 KB. SHA-256: ed71ce299eb3136af5849cb8fefb170130aa82b0b68a266b5f8b18051d4dcec8
+
+1. Lade die Datei auf dein Telefon und merke dir, wo sie gespeichert wird (zum Beispiel im Ordner „Downloads“). Wenn du willst, vergleiche ihren SHA-256 mit der Zahl oben.
+2. Öffne Einstellungen, Chat-Vorlagen und tippe auf „Aus Datei laden“. Wähle die Datei.
+3. Lies den Bildschirm „Diese Vorlage laden?“. Diese Vorlage liest und ergänzt das allgemeine Gedächtnis nicht, durchsucht deine anderen Chats nicht und verlangt keine zusätzlichen Befehlsgruppen. Tippe auf „Laden“.
+4. Tippe auf „Chat aus einer Vorlage“ und wähle „Spanish: deliveries and returns“ (die Titel der Vorlagen sind vorerst englisch). Wähle Stufe, Modus und, wenn du willst, ein Thema.
+5. Trage Vorname, Nachname, Straße und Hausnummer selbst ein: Die Datei enthält keine persönlichen Daten. Ein leeres Feld ist in Ordnung: Der Assistent denkt sich dann einen neutralen Wert aus und sagt nie, dass er echt ist. Was du eintippst, wird in die Anweisungen dieses Chats geschrieben und geht deshalb mit deinen Anfragen an den KI-Dienst.
+6. Tippe auf „Starten“ und sprich Spanisch. Die Befehle der Stunde funktionieren auf Spanisch (und auf Russisch, wie der Ladebildschirm sagt). Zum Beenden mit Auswertung sag „terminar la lección“ oder tippe auf „Beenden und auswerten“.
 
 ### Einen Chat aus einer Vorlage beginnen
 

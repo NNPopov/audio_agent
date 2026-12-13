@@ -16,6 +16,7 @@ Notes for the person who runs this repository (not for users). Users: see [READM
 | `LICENSE`, `TERMS.md`, `TERMS.<code>.md` | Licensing notice (CC BY 4.0 for the site text and the policy) and the terms of the app builds. The `TERMS` files are also the source of the `terms/` pages (path in `termsFile` of the i18n json) |
 | `site/templates/` | HTML templates: `layout`, `home`, `policy`, `chooser` |
 | `site/assets/style.css` | The one stylesheet (light and dark, no external fonts) |
+| `templates/` | Downloadable chat templates (`<id>-<version>.zip`, made by `tools/pack-template.ps1` in the app repository). Committed on purpose: GitHub Pages serves them, unlike the APKs |
 | `releases.json` | The published builds, newest first |
 | `builds/` | Local APKs, not committed (see `.gitignore`) |
 | `tools/build-site.ps1` | Generates the site |
@@ -44,6 +45,12 @@ APK files are not committed to git. Each build is a GitHub Release of its own (f
 Home pages read `releases.json` in the browser to show the latest alpha and the table (progressive enhancement); without JavaScript they show the same table that the build script wrote into the page.
 
 Retention: the newest 3 alpha builds and every stable build are kept. The script removes older entries from `releases.json` and prints the `gh release delete <tag> --cleanup-tag` commands for them; it never deletes anything itself. Change the number in `site/config.json` (`alphaKeep`).
+
+## Publishing a chat template (zip)
+
+1. In the app repository run `powershell -File tools/pack-template.ps1 -Folder app/app/src/share/assets/templates/<id> -OutDir <this repository>/templates`. It refuses what the app would refuse (limits, names, files named like secrets) and prints the file name, size and sha256. The same folder always gives the same bytes.
+2. A new version has a new file name (`<id>-<version>.zip`); delete the old zip only when no page links it any more. In `site/guide/<code>.md` of every language (section `{#spanish-delivery}`) update the link, the size and the SHA-256 shown next to it.
+3. Run `tools/build-site.ps1` and `tools/check-site.ps1`: the check fails when a link points to a missing zip or the shown sha256 differs from the file. Commit the zip, the guides and the generated pages together.
 
 ## Adding a language
 

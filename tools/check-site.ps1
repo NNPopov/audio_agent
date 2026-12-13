@@ -2,7 +2,7 @@
 #   powershell -File tools/check-site.ps1 [-Root <dir>]
 # Checks per page: doctype, html lang, title, one h1, skip link target, main landmark, no third-party requests,
 # internal links resolve, every language page links all languages, every home page links its policy,
-# every policy page links its home page. Keep this file ASCII only.
+# every policy page links its home page, every .zip download link points to an existing file and shows its sha256. Keep this file ASCII only.
 param([string]$Root = '')
 $ErrorActionPreference = 'Stop'
 if (-not $Root) { $Root = Split-Path -Parent $PSScriptRoot }
@@ -37,6 +37,15 @@ foreach ($p in $pages) {
         $target = Join-Path $dir $u
         if ($u.EndsWith('/') -or (Test-Path $target -PathType Container)) { $target = Join-Path $target 'index.html' }
         if (-not (Test-Path $target)) { Fail $p "broken link: $u" }
+    }
+    # Downloads: a link to a .zip must point to a file in the repository, and the page must show that file's name and its sha256
+    foreach ($m in [regex]::Matches($hNoScript, 'href="([^"#]*\.zip)"')) {
+        $zipTarget = Join-Path $dir $m.Groups[1].Value
+        if (-not (Test-Path $zipTarget -PathType Leaf)) { Fail $p "download link to a missing file: $($m.Groups[1].Value)"; continue }
+        $zipName = Split-Path -Leaf $zipTarget
+        $zipSha = (Get-FileHash -LiteralPath $zipTarget -Algorithm SHA256).Hash.ToLowerInvariant()
+        if ($h -notmatch ('>' + [regex]::Escape($zipName) + '</a>')) { Fail $p "download link text is not the file name: $zipName" }
+        if ($h -notmatch $zipSha) { Fail $p "sha256 shown does not match $zipName (expected $zipSha)" }
     }
     # Every page links Terms (own language) and License
     $tl = 'en'; if ($p -match '^(?:privacy/|terms/|guide/|commands/)?([a-z]{2,3})/index\.html$') { $tl = $Matches[1] }
