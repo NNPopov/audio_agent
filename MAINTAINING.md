@@ -48,6 +48,8 @@ Retention: the newest 3 alpha builds and every stable build are kept. The script
 
 ## Publishing a chat template (zip)
 
+No template is offered at the moment (decision 2026-12-13: the Spanish template `spanish-delivery` is withdrawn until it is redone with two topics; the `templates/` folder and the guide section are gone). The steps below apply when one is offered again; then add a guide section (id `{#spanish-delivery}` or a new one) with the link, size and SHA-256 in every language.
+
 1. In the app repository run `powershell -File tools/pack-template.ps1 -Folder app/app/src/share/assets/templates/<id> -OutDir <this repository>/templates`. It refuses what the app would refuse (limits, names, files named like secrets) and prints the file name, size and sha256. The same folder always gives the same bytes.
 2. A new version has a new file name (`<id>-<version>.zip`); delete the old zip only when no page links it any more. In `site/guide/<code>.md` of every language (section `{#spanish-delivery}`) update the link, the size and the SHA-256 shown next to it.
 3. Run `tools/build-site.ps1` and `tools/check-site.ps1`: the check fails when a link points to a missing zip or the shown sha256 differs from the file. Commit the zip, the guides and the generated pages together.
