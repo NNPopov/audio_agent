@@ -12,7 +12,7 @@ Es gibt zwei Wege. Bei jeder Gruppe unten steht, welchen ihre Sätze nehmen.
 
 **Über das Modell.** Alles andere versteht das KI-Modell. Es akzeptiert freie Formulierungen, lange Sätze und Korrekturen unterwegs, zum Beispiel: „stell einen Timer auf zehn, nein, lieber auf fünfzehn Minuten“. Die Antwort dauert ein paar Sekunden.
 
-Sätze, die sofort laufen, funktionieren nur in deinen Befehlssprachen: Einstellungen, Sprache und Aussehen, „Sprachbefehle: Hauptsprache“ (voreingestellt „Wie der Bildschirm“; Russisch bei ukrainischem Bildschirm) und, wenn du eine wählst, „Sprachbefehle: zweite Sprache“. Befehle gibt es auf Englisch, Russisch und Deutsch. Deutsch ist neu und noch nicht von einer muttersprachlichen Person Korrektur gelesen; Ukrainisch ist nur eine Oberflächensprache und hat keine Sprachbefehle. Ein Satz in einer anderen Sprache geht an das Modell, und die Antwort kommt in der Sprache deines Satzes (Englisch, Russisch oder Deutsch). Ein Satz, der zwei Sprachen mischt, geht ebenfalls an das Modell.
+Sätze, die sofort laufen, funktionieren nur in deinen Befehlssprachen: Einstellungen, Sprachen, „Sprachbefehle: Hauptsprache“ (voreingestellt „Wie der Bildschirm“; Russisch bei ukrainischem Bildschirm) und, wenn du eine wählst, „Sprachbefehle: zweite Sprache“. Befehle gibt es auf Englisch, Russisch und Deutsch. Deutsch ist neu und noch nicht von einer muttersprachlichen Person Korrektur gelesen; Ukrainisch ist nur eine Oberflächensprache und hat keine Sprachbefehle. Ein Satz in einer anderen Sprache geht an das Modell, und die Antwort kommt in der Sprache deines Satzes (Englisch, Russisch oder Deutsch). Ein Satz, der zwei Sprachen mischt, geht ebenfalls an das Modell.
 
 **Dienstaustausch.** Kurze Bitten wie Wetter, Uhrzeit, Timer, Erinnerungen, Musik und Chatsteuerung werden als Befehle markiert. Sie werden nicht in die Zusammenfassung und das Gedächtnis des Chats übernommen und nach einem Tag gelöscht. Um einen solchen Austausch im Chat zu behalten, füge dem Satz „und speichere das im Chat“ hinzu. Im Chat auf dem Bildschirm steht ein Befehls- oder Musik-Austausch in einer Zeile; tippe darauf, um ihn aufzuklappen.
 
@@ -73,6 +73,19 @@ Sätze, die sofort laufen, funktionieren nur in deinen Befehlssprachen: Einstell
 - Nach dem Trennen eines Chats fragt die App eventuell, ob die früheren Dokumente an den neuen Chat angehängt werden sollen: Antworte „Ja“ oder „Nein“.
 - MCP-Dienste, die du in den Einstellungen hinzugefügt hast: „Welche Dienste sind verbunden?“ „Verbinde den Dienst Transkription.“ „Trenne den Dienst Transkription.“ „Trenne alle Dienste.“
 
+## Stunden und Chats aus einer Vorlage {#templates}
+
+In einem Chat, der aus einer Chat-Vorlage gemacht wurde (siehe die [Anleitung](../../guide/de/), „Chat-Vorlagen“), gibt es weniger Befehle als in einem gewöhnlichen Chat: nur die ständigen und die Gruppen, die die Vorlage erlaubt. Sätze einer Gruppe, die die Vorlage nicht erlaubt, werden nicht ausgeführt: Du hörst „Das ist hier nicht verfügbar.“
+
+Die Sätze gelten in den Befehlssprachen der Vorlage (der Ladebildschirm nennt sie). Die englischen Vorlagen dieses Builds nehmen englische Sätze; eine Vorlage ohne genannte Sprache behält deine Befehlssprachen, und dann passen die Sätze unten.
+
+**Läuft sofort, ohne das Modell.**
+- Immer in einer Stunde: „neuer Chat“, „vorheriger Chat“, „lies die Themen der letzten Chats vor“, „wiederhole“, „lies die vorherige Antwort vor“, „überspring die Antwort“, „Stopp“, „Pause“, „ich formuliere meine Frage um“, „lauter“, „leiser“, „sprich langsamer“, „sprich schneller“, „lies die nicht vorgelesene Nachricht“, außerdem Ja oder Nein auf eine Frage der App.
+- „Verlasse den Chat.“ Auch „schließe den Chat“ und „raus aus dem Chat“. Die Sprachausgabe stoppt, die Stunde bleibt erhalten, und ein neuer gewöhnlicher Chat öffnet sich. Nach einer Pause oder „und“ läuft die nächste Anfrage schon im neuen Chat: „verlasse den Chat und finde den Chat über Logging“. In einem gewöhnlichen Chat sind diese Sätze gewöhnliche Anfragen.
+- Die Stunde beenden (die Auswertung): „beende das Gespräch“, „Auswertung“, „werte das Gespräch aus“ in einer Vorlage, die eine Auswertung hat. Die Auswertung wird in den Chat geschrieben und vorgelesen, danach öffnet sich ein neuer gewöhnlicher Chat. Gibt es seit der letzten Auswertung nichts Neues, sagt die App es.
+
+**Über das Modell.** Alles andere, was die Vorlage erlaubt, zum Beispiel Musik in einer Vorlage mit der Gruppe Musik. Das Modell weiß, dass der Rest hier nicht verfügbar ist.
+
 ## Die Antwort {#answer}
 
 **Läuft sofort, ohne das Modell.**
@@ -84,10 +97,13 @@ Sätze, die sofort laufen, funktionieren nur in deinen Befehlssprachen: Einstell
 - „Stopp.“ „Stoppe die Wiedergabe.“ „Stoppe die Wiedergabe, bitte.“ Stoppt alles, was klingt: Antwort und Musik. Die Musikwarteschlange bleibt.
 - „Ich formuliere meine Frage um.“ Löscht die letzte Frage mit ihrer Antwort, damit du neu fragen kannst.
 - „Wechsle zu Qwen.“ „Wechsle zu DeepSeek.“ „Wechsle zum Denkmodell.“ Das Modell für diesen Chat.
+- „Sprich langsamer.“ „Sprich schneller.“ Ändert das Sprechtempo des offenen Chats um eine Stufe. Die einzelnen Wörter „langsamer“ und „schneller“ gehen an das Modell. Dasselbe Tempo stellen die Tachometer-Taste des Chats und Einstellungen, Stimme und Antworten ein.
+- „Lies die nicht vorgelesene Nachricht.“ Eine späte Antwort wird nicht von selbst vorgelesen: Eine Benachrichtigung meldet sie, und dieser Satz liest sie.
+- Eine Aufnahme, die mit einem Stoppwort und einer Pause beginnt, etwa „Stopp, erzähl mir vom Wetter“, bricht die gesprochene Antwort sofort ab, und der Rest des Satzes wird einmal ausgeführt.
 
 ## Musik {#music}
 
-Die Musikdateien müssen auf dem Telefon sein.
+Die Musikdateien müssen auf dem Telefon, auf einer SD-Karte oder einem USB-Laufwerk sein. Musik auf einer Karte oder einem Laufwerk wird wie der eigene Speicher des Telefons gefunden und gespielt, und der Name eines Ordners auf der Karte funktioniert bei der Suche („spiel“ und der Ordnername).
 
 ### Auswählen und eine Warteschlange bilden
 

@@ -26,7 +26,10 @@
       "Eine Taste genügt. Du kannst mit einer einzigen Taste an einer Fernbedienung, einem Schalter oder einer Tastatur mit dem Assistenten sprechen: Aufnahme starten, stoppen, die Antwort noch einmal abspielen. Hat die Fernbedienung mehr Tasten, kannst du jeder eine Funktion geben. Auf jeder Taste lassen sich bis zu sechs verschiedene Aktionen belegen: kurzer und langer Druck, jeweils einfach, doppelt oder dreifach. Du richtest das auf dem Bildschirm ein, Taste für Taste, und die App kann lernen, welche Taste du gedrückt hast.",
       "Lange Gespräche. Ein Chat geht über viele Runden und behält seinen Zusammenhang, sodass du nachfragen kannst, ohne dich zu wiederholen.",
       "Dokumente. Füge einem Chat mit der Büroklammer ein Text- oder Markdown-Dokument hinzu (aus der Zwischenablage, einer Datei oder den schon gespeicherten) oder mit Teilen aus einer anderen App. Dann frag per Stimme danach. Ein Dokument wird einmal gespeichert und kann mehreren Chats dienen. Am genauesten sind die Antworten, wenn es ganz in die Anfrage passt (bis etwa 25.000 Token); ein größeres wird in Teilen gelesen.",
-      "Musik. Abspielen nach Interpret, Album oder Titel. Anhalten, fortsetzen, nächster, voriger, zurück- und vorspulen, lauter und leiser. Playlists speichern und abspielen. Fragen, was du gehört hast.",
+      "Musik. Abspielen nach Interpret, Album oder Titel, aus dem Speicher des Telefons, von einer SD-Karte oder einem USB-Laufwerk. Anhalten, fortsetzen, nächster, voriger, zurück- und vorspulen, lauter und leiser. Playlists speichern und abspielen. Fragen, was du gehört hast.",
+      "Chat-Vorlagen. Eine Vorlage ist eine fertige Art von Chat mit eigenen Regeln, zum Beispiel eine Sprachstunde. Der Assistent führt die Sitzung, korrigiert deine Fehler, wertet sie aus, wenn du fertig bist, und merkt sich die häufigen für die nächste Stunde. Eine Vorlage besteht nur aus Textdateien, ohne Programmcode. In diesem Build sind einige eingebaut, und eine eigene kannst du aus einer Zip-Datei laden, nachdem ein Bildschirm gezeigt hat, was sie verlangt.",
+      "Stimme und Tempo. Eine Stimme für jede Sprache der Sprachausgabe und ein Sprechtempo von 0,7 bis 1,3, auch per Stimme („sprich langsamer“). Optional: Eine lange Antwort beginnt schon nach wenigen Sekunden zu klingen, während sie noch geschrieben wird. Die Einstellungen sind in klaren Gruppen geordnet, und die Wahl zwischen Schneller, Ausgewogen und Günstiger ist ein Fingertipp.",
+      "Warten. Die Wartesignale enden nach einem Limit, das du wählst, und eine späte Antwort kommt als Benachrichtigung und wartet darauf, abgespielt zu werden. Bei schwacher mobiler Verbindung wird deine Stimme komprimiert gesendet.",
       "Chats. Einen neuen Chat beginnen, zum vorherigen zurückkehren, die Themen der letzten Chats hören, einen Chat nach seinem Thema finden und öffnen und einen Chat in zwei teilen. Auf dem Bildschirm kannst du außerdem einen Chat löschen, seine kurze Zusammenfassung kopieren und von jeder Nachricht aus einen neuen Chat beginnen.",
       "Timer und Erinnerungen, nach Zeit oder nach Ort. Eine ortsbezogene Erinnerung braucht die Standortberechtigung.",
       "Notizen und Listen, zum Beispiel eine Einkaufsliste: hinzufügen, vorlesen, abstreichen, leeren.",
@@ -80,7 +83,7 @@
       "Öffne sie. Android fragt, ob Apps aus dieser Quelle (deinem Browser oder Dateimanager) installiert werden dürfen. Erlaube es für diese Installation.",
       "Android Play Protect warnt möglicherweise, dass die App unbekannt ist. Bei einer App außerhalb von Google Play ist das zu erwarten.",
       "Öffne Audio Agent. Wenn die App nach dem Mikrofon und nach Benachrichtigungen fragt, erlaube beides.",
-      "Gib deine eigenen Schlüssel ein: Einstellungen, Schlüssel. Die Schaltfläche „So bekommst du Schlüssel“ in der App erklärt es. Tippe dann auf „Prüfen“.",
+      "Gib deine eigenen Schlüssel ein: Einstellungen, KI-Dienste. Die Schaltfläche „So bekommst du Schlüssel“ in der App erklärt es. Tippe dann auf „Prüfen“.",
       "Optional: Vergleiche den SHA-256-Wert in der Tabelle mit der heruntergeladenen Datei."
     ],
     "installText": "Das sind die kurzen Schritte. Die vollständige Anleitung erklärt jeden Bildschirm in einfachen Worten: wie du deine Schlüssel bekommst und eingibst, wie du die Fernbedienung einschaltest und was du tun kannst, wenn etwas nicht funktioniert.",
@@ -190,7 +193,8 @@
       "Einen alten Chat nach seinem Thema finden",
       "Einen Chat in zwei teilen",
       "Eine kurze Zusammenfassung kopieren",
-      "Neuen Chat beginnen oder zurückgehen"
+      "Neuen Chat beginnen oder zurückgehen",
+      "Eine Stunde aus einer Vorlage durchführen"
     ],
     "s3Mem": "Gedächtnis: Er merkt sich, was du ihm erzählt hast",
     "s3Text": [
@@ -198,12 +202,14 @@
       "Finde einen alten Chat nach seinem Thema.",
       "Teile einen Chat in zwei.",
       "Kopiere eine kurze Zusammenfassung.",
-      "Beginne einen neuen Chat oder geh zum vorherigen zurück."
+      "Beginne einen neuen Chat oder geh zum vorherigen zurück.",
+      "Führe eine Stunde aus einer Chat-Vorlage durch, mit einer Auswertung deiner Fehler am Ende."
     ],
     "s3TextHead": "Dein Chat, eine lange Linie. Entlang dieser Linie kannst du:",
     "s3TextMem": "Gedächtnis: Er merkt sich, was du ihm über dich erzählt hast.",
     "s3TextEnd": "Die Linie geht weiter.",
-    "s3Det": "Füge ein Dokument mit der Büroklammer (Zwischenablage, Datei oder schon gespeichert) oder mit Teilen hinzu. Hör die Themen deiner letzten Chats. Gedächtnis: Du kannst alles sehen, ändern und löschen, was er sich merkt, oder es ausschalten.",
+    "s3Det": "Füge ein Dokument mit der Büroklammer (Zwischenablage, Datei oder schon gespeichert) oder mit Teilen hinzu. Hör die Themen deiner letzten Chats. Gedächtnis: Du kannst alles sehen, ändern und löschen, was er sich merkt, oder es ausschalten. Chat-Vorlagen sind fertige Arten von Chat mit eigenen Regeln, zum Beispiel eine Sprachstunde mit einer Auswertung deiner Fehler am Ende; es sind einfache Textdateien, und eigene kannst du aus einer Zip-Datei laden.",
+    "s3Link": "So funktionieren Chat-Vorlagen",
     "s4Label": "4 · Alltag",
     "s4H": "Alltägliches, im selben Chat.",
     "s4Lead": "Du wechselst weder Apps noch Modi. Sag es einfach.",

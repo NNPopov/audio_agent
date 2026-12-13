@@ -38,7 +38,7 @@
 <p>Audio Agent is a voice assistant for an Android phone, made first of all for blind and low-vision people and for people with limited use of their hands. You press a button, speak, and let go. It answers aloud.</p>
 <p>The main idea is the long conversation. A chat goes on for many turns, keeps the context of what was said before, and you can come back to it later, find it by topic, attach a document to it and discuss the document by voice. See &quot;Long conversations and documents&quot;. Short commands (music, timers, reminders, notes, calendar, weather, calls, routes) are a second, supporting part: they work at once, in the same chat.</p>
 <p>One button is enough for everything. A remote (fob) with several buttons only saves you words and makes routine actions faster: stop, replay, skip, a new chat each get their own button. Almost everything a button does can also be done with one button and your voice.</p>
-<nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">Contents</h2><ol><li><a href="#need">What you need</a></li><li><a href="#install">Install step by step</a></li><li><a href="#keys">Enter the keys</a></li><li><a href="#first">Your first conversation</a></li><li><a href="#hands-free">Hands-free control</a></li><li><a href="#say">What you can say and what you can press</a></li><li><a href="#chats">Long conversations and documents</a></li><li><a href="#places">Saved places, themes and the black screen</a></li><li><a href="#update">Updating, uninstalling and your data</a></li><li><a href="#trouble">When something does not work</a></li><li><a href="#report">Where to report problems</a></li></ol></nav>
+<nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">Contents</h2><ol><li><a href="#need">What you need</a></li><li><a href="#install">Install step by step</a></li><li><a href="#keys">Enter the keys</a></li><li><a href="#first">Your first conversation</a></li><li><a href="#hands-free">Hands-free control</a></li><li><a href="#say">What you can say and what you can press</a></li><li><a href="#chats">Long conversations and documents</a></li><li><a href="#templates">Chat templates</a></li><li><a href="#places">Saved places, themes and the black screen</a></li><li><a href="#update">Updating, uninstalling and your data</a></li><li><a href="#trouble">When something does not work</a></li><li><a href="#report">Where to report problems</a></li></ol></nav>
 <h2 id="need">What you need</h2>
 <p>You need four things.</p>
 <ol>
@@ -49,7 +49,7 @@
 </ol>
 <p><strong>What is a key?</strong> A key is a long secret text, like a password. It lets the app use an AI service in your name. You make a key yourself in your own account with the service. Nobody gives keys with the app. Keep your keys private: do not post them in chats or in screenshots.</p>
 <p><strong>Does it cost money?</strong> The services (Alibaba Cloud Model Studio for Qwen, and DeepSeek) are run by other companies. They may charge you for use. Prices and free offers change, and they depend on your account and region. The bill comes from the provider, not from this project. Look at the provider&#39;s current price page before heavy use, and set a spending limit if the provider offers one.</p>
-<p><strong>Where do I get the keys?</strong> The app has a button for this: Settings, then Keys, then &quot;How to get keys&quot;. It shows the steps and opens the provider&#39;s own pages. The address of a provider&#39;s service can differ by region, so follow the in-app guide instead of copying addresses from anywhere else.</p>
+<p><strong>Where do I get the keys?</strong> The app has a button for this: Settings, then AI services, then &quot;How to get keys&quot;. It shows the steps and opens the provider&#39;s own pages. The address of a provider&#39;s service can differ by region, so follow the in-app guide instead of copying addresses from anywhere else.</p>
 <h2 id="install">Install step by step</h2>
 <p>The app is not in Google Play. You install it from a file, an APK.</p>
 <ol>
@@ -65,8 +65,8 @@
 <li>The microphone, to hear you.</li>
 <li>Notifications, to show a notification with buttons while the app is ready.</li>
 </ul>
-<p>Other permissions (contacts, messages, calendar, location, music files) are asked only later, the first time a command needs them. Each time the app tells you why. You can refuse and allow them later. They can also be allowed together on the Settings tab, in the Setup status card, with the button &quot;Allow them now&quot;.</p>
-<p>The Setup status card on top of the Settings tab is a checklist. It says what is ready and what needs attention. Come back to it whenever something does not work.</p>
+<p>Other permissions (contacts, messages, calendar, location, music files) are asked only later, the first time a command needs them. Each time the app tells you why. You can refuse and allow them later. They can also be allowed together on the Settings tab, in the Readiness card, with the button &quot;Allow them now&quot;.</p>
+<p>The Readiness card on top of the Settings tab is a checklist (&quot;N of M ready&quot;, with the first fix to make). It says what is ready and what needs attention. When everything required is done it shrinks to one line, &quot;Readiness: all set&quot;. Come back to it whenever something does not work.</p>
 <h3>Button access for remote controls and keyboards</h3>
 <p>This permission is only needed if you want to use a remote control or a keyboard. You can skip it and use the on-screen button.</p>
 <p>Android calls it an accessibility service. In the app it is called &quot;Allow button access&quot;. Why it is needed: the app must be told when you press a button on your remote control or keyboard, also when the screen is off or another app is open.</p>
@@ -78,7 +78,7 @@
 </ul>
 <p>To turn it on:</p>
 <ol>
-<li>Open Settings, then Ways to talk, then Remote (fob). Tap &quot;Allow button access&quot;.</li>
+<li>Open Settings, then How to start recording, then Remote and keyboard. Tap &quot;Allow button access&quot;.</li>
 <li>A full screen explains what the permission is for and what it does not do. Read it. Choose &quot;Agree and continue&quot;, or &quot;Not now&quot; to leave it off. If you choose &quot;Not now&quot;, the app still works with the on-screen button and the notification.</li>
 <li>Android opens its accessibility settings. The app has two services there; switch on &quot;Remote and keys&quot;. Confirm if Android asks.</li>
 <li>Go back to the app. The page says &quot;Allowed&quot;.</li>
@@ -87,20 +87,22 @@
 <h3>Optional: the power button</h3>
 <p>You can start a recording with a long press of the power button. This replaces Gemini on that gesture. It has two steps.</p>
 <ol>
-<li>In the app: Settings, then Ways to talk, then Power button. Choose &quot;Make Audio Agent my assistant app&quot;.</li>
+<li>In the app: Settings, then How to start recording, then Power button. Choose &quot;Make Audio Agent my assistant app&quot;.</li>
 <li>In Android: set the long press of the power button to the digital assistant. On Pixel phones it is Settings, System, Gestures, Press and hold power button. On other phones the menu may be named differently. The app cannot check this step, so you mark &quot;I did it&quot; yourself.</li>
 </ol>
 <p>After that, a long press starts a recording and a second long press sends it. To get Gemini back, change the default digital assistant app in Android Settings.</p>
 <h2 id="keys">Enter the keys</h2>
 <ol>
-<li>Open the Settings tab, then Keys.</li>
+<li>Open the Settings tab, then AI services (the Qwen and DeepSeek pages).</li>
 <li>Get your keys with the in-app button &quot;How to get keys&quot; (see &quot;What you need&quot;).</li>
 <li>In the Qwen fields enter the address and the key. Both are needed. The app does not guess the address, because it depends on your region and account. The in-app guide tells you where to find it.</li>
 <li>DeepSeek is optional. If you use it, fill in all three DeepSeek fields (address, model, key) or leave all three empty.</li>
 <li>Tap &quot;Show keys&quot; to see what you pasted. Tap &quot;Save&quot;.</li>
-<li>Tap &quot;Check&quot;. The app sends one tiny test request to each service and says the result in words, for example &quot;works&quot;, &quot;key rejected (401)&quot;, &quot;payment or balance (402)&quot; or &quot;no internet&quot;. A service that you left empty is not checked.</li>
+<li>Tap &quot;Check&quot; (or &quot;Check all&quot; on the AI services page). The app sends one tiny test request to each service and says the result in words, for example &quot;works&quot;, &quot;key rejected (401)&quot;, &quot;payment or balance (402)&quot; or &quot;no internet&quot;. A service that you left empty is not checked.</li>
 </ol>
 <p>If the Qwen check says &quot;works&quot;, you are ready to talk.</p>
+<h3>Where things are in Settings</h3>
+<p>The Settings tab opens on a list of six groups: Connection (AI services, MCP servers, Token usage), How to start recording (the record button in the app, the floating button and notification, the power button, the remote and keyboard, the black screen for driving), Voice and sound (Voice and answers, Sounds and vibration), General (Languages, Screen, Saved places), My data on the phone (Memory, Documents, Chat templates) and Help (help and voice commands, Report a problem, About). Each row shows its current value. The top arrow and Back go one level up. If you leave a form with unsaved changes, the app asks &quot;Save changes?&quot;.</p>
 <h2 id="first">Your first conversation</h2>
 <ol>
 <li>Open the Agent tab.</li>
@@ -108,7 +110,7 @@
 <li>Say something short, for example &quot;what time is it&quot; or &quot;set a timer for one minute&quot;.</li>
 <li>Let go. The app sends your words, and the answer is spoken aloud. The text also appears in the chat.</li>
 </ol>
-<p><strong>Short or long answer.</strong> A short answer is quick. A long answer is more detailed. On the remote control there are two record buttons for this. For the on-screen button, the notification and the power button, you choose in Settings, Ways to talk. You can also say &quot;more detail&quot; or &quot;shorter&quot; at any time.</p>
+<p><strong>Short or long answer.</strong> A short answer is quick. A long answer is more detailed. On the remote control there are two record buttons for this. For the on-screen button, the notification and the power button, you choose it in Settings, How to start recording, on the page of that button (&quot;Answer length&quot;: Short or Detailed). You can also say &quot;more detail&quot; or &quot;shorter&quot; at any time.</p>
 <p>Buttons under the chat:</p>
 <ul>
 <li>Stop / play: pauses the spoken answer and resumes it from the same place. When nothing is paused, it plays the last answer.</li>
@@ -119,14 +121,14 @@
 </ul>
 <p>A message of the assistant also has a small play button, as long as its sound is still on the phone. It plays that message at once.</p>
 <p>To keep the chat short to read, an exchange that was a command or about music is shown as one line, for example &quot;Command&quot; or &quot;Music&quot; and the start of your phrase. Tap it to open it, and tap an opened message to close it again. The latest exchange stays open until something follows it.</p>
-<p>At the top of the Agent tab are icon buttons (a screen reader reads their names): &quot;Chats&quot; and &quot;New&quot;, and in an open chat also the paperclip &quot;Add document&quot; and the button of MCP services.</p>
+<p>At the top of the Agent tab are icon buttons (a screen reader reads their names): &quot;Chats&quot;, &quot;New&quot; and &quot;Chat from a template&quot; (see &quot;Chat templates&quot;), and in an open chat also the speedometer &quot;Speech speed&quot;, the paperclip &quot;Add document&quot;, the button of MCP services and, in a chat from a template, &quot;Finish and review&quot;. While a request has no answer yet, the line &quot;Working...&quot; stands under the last message.</p>
 <p>To start a fresh conversation, say &quot;new chat&quot;.</p>
 <h3>Languages</h3>
 <ul>
-<li>The screens are in English, Russian, German or Ukrainian: like the phone, or as chosen in Settings, Language and look.</li>
+<li>The screens are in English, Russian, German or Ukrainian: like the phone, or as chosen in Settings, Languages.</li>
 <li>Voice (commands, spoken phrases, help) works in English, Russian and German. German is new and has not yet been proofread by a native-level reader.</li>
 <li>Ukrainian is the interface only. The app does not understand or speak Ukrainian, because the speech provider does not support it. With a Ukrainian screen, spoken phrases and help are in Russian.</li>
-<li>In the same section you choose &quot;Voice commands: primary language&quot; (by default &quot;Same as the screen&quot;; Russian when the screen is Ukrainian) and, if you wish, &quot;Voice commands: second language&quot;. Short commands run at once only in these languages. A phrase in another language goes to the AI model.</li>
+<li>On the same page (Settings, Languages) you choose &quot;Voice commands: primary language&quot; (by default &quot;Same as the screen&quot;; Russian when the screen is Ukrainian) and, if you wish, &quot;Voice commands: second language&quot;. Short commands run at once only in these languages. A phrase in another language goes to the AI model.</li>
 </ul>
 <h2 id="hands-free">Hands-free control</h2>
 <p>You can use the assistant without touching the screen.</p>
@@ -147,7 +149,7 @@
 <p>The remote locks itself after 15 seconds without presses, to avoid stray presses in a pocket. Press R1 to unlock. If the phone screen is off, the first press of R1 only wakes the screen. Press R1 a second time. This is normal.</p>
 <p>There is also a ready profile for a keyboard (keys F7 to F12). For example, hold F9 to talk and press F8 to stop.</p>
 <h3>Set up your own buttons</h3>
-<p>Open Settings, then Ways to talk, then Remote (fob). While this page is open, pressing a button only shows what it does, so you can safely explore.</p>
+<p>Open Settings, then How to start recording, then Remote and keyboard. While this page is open, pressing a button only shows what it does, so you can safely explore.</p>
 <p>To add or change a button, use &quot;Learn a button&quot;. It has three steps.</p>
 <ol>
 <li>Press the button on the remote within 10 seconds. Volume, power and some other keys belong to Android and cannot be used.</li>
@@ -157,11 +159,11 @@
 <p>Gestures you can use: tap, hold, double tap, double tap and hold, triple tap, triple tap and hold. One button can do several things with different gestures. The app warns you when a combination makes a press wait a third of a second, so that it can tell a single tap from a double tap.</p>
 <p>The first change to a ready profile saves your own copy. You can also keep several remotes, each with its own profile. &quot;Export all&quot; saves a backup of your profiles to a file. Keep it: uninstalling the app erases them.</p>
 <h3>One button only</h3>
-<p>If you can press just one button or switch, make it your recording button. Choose the action &quot;Record, long answer&quot; (or &quot;Record, short answer&quot;) on the gesture Tap. Then the first tap starts the recording and the next tap sends it. You can add the gesture Double tap for Stop on the same button. In the same section you can set the fob lock to Off, so you do not need an unlock button.</p>
+<p>If you can press just one button or switch, make it your recording button. Choose the action &quot;Record, long answer&quot; (or &quot;Record, short answer&quot;) on the gesture Tap. Then the first tap starts the recording and the next tap sends it. You can add the gesture Double tap for Stop on the same button. On the same page you can set the fob lock to Off, so you do not need an unlock button.</p>
 <h3>The screen button and the notification</h3>
 <ul>
 <li>The notification has buttons Record, Stop and New chat. One tap on Record starts a recording, the next tap sends it.</li>
-<li>The floating record button: in Android Settings, Accessibility, find &quot;Floating record button&quot;, and switch it and its shortcut on. Then a tap on the floating button works like the Record button: tap to start, tap to send, tap while it speaks to stop. It is a service of its own, apart from &quot;Remote and keys&quot;: removing the button switches off only the button, and the remote keeps working. If you used the floating button before version 0.2.0-alpha.7, switch this new service on once. Settings, Ways to talk, Screen and notification button shows whether it is on and has a link to Android&#39;s shortcut settings.</li>
+<li>The floating record button: in Android Settings, Accessibility, find &quot;Floating record button&quot;, and switch it and its shortcut on. Then a tap on the floating button works like the Record button: tap to start, tap to send, tap while it speaks to stop. It is a service of its own, apart from &quot;Remote and keys&quot;: removing the button switches off only the button, and the remote keeps working. If you used the floating button before version 0.2.0-alpha.7, switch this new service on once. Settings, How to start recording, Floating button and notification shows whether it is on and has a link to Android&#39;s shortcut settings.</li>
 </ul>
 <h3>The power button</h3>
 <p>See &quot;Optional: the power button&quot; above.</p>
@@ -185,13 +187,15 @@
 </li>
 <li>The answer<ul>
 <li>&quot;More detail.&quot; &quot;Shorter.&quot; &quot;Repeat.&quot;</li>
+<li>&quot;Speak slower.&quot; &quot;Speak faster.&quot; (the speed of the open chat, one step)</li>
 <li>&quot;Read the previous answer.&quot; &quot;Go back two answers.&quot;</li>
 <li>&quot;Skip the answer.&quot; &quot;Rephrase my last question.&quot;</li></ul>
 </li>
-<li>Music (music files must be on the phone)<ul>
+<li>Music (music files must be on the phone, on an SD card or on a USB drive)<ul>
 <li>&quot;Play (artist name).&quot; &quot;Play the album ...&quot; &quot;Play the track ...&quot;</li>
 <li>&quot;Pause&quot;, &quot;next track&quot;, &quot;previous track&quot;, &quot;what&#39;s playing&quot;.</li>
 <li>&quot;Louder&quot;, &quot;quieter&quot;, &quot;volume 50 percent&quot;.</li>
+<li>Music on an SD card or a USB drive is found and played like the phone&#39;s own memory. On the Player tab, Folders starts with a list of storages when there is more than one. &quot;Update music library&quot; is in Settings, Help, About.</li>
 <li>On the Player tab, hold Previous or Next to go 10 seconds back or forward in the track.</li>
 <li>&quot;Save the playlist ...&quot; &quot;Play the playlist ...&quot;</li></ul>
 </li>
@@ -274,7 +278,16 @@
 <h3>Memory</h3>
 <p>The assistant can keep short facts about you between chats. In Settings, Memory they are listed by topic; you can change or delete them or switch memory off. By voice: &quot;what do you remember about me&quot;, &quot;forget everything about cars&quot;. Long press a chat and choose &quot;Topics…&quot; to see or set its topics. The option &quot;Past chats by topic in a new chat&quot; is off by default.</p>
 <h3>Voice and answer settings</h3>
-<p>Settings, Voice and answers also holds:</p>
+<p>Settings, then Voice and answers. It opens with one choice between speed and cost:</p>
+<ul>
+<li>Faster: recognition as a stream, a streamed answer and speech. The shortest wait, the highest cost.</li>
+<li>Balanced: recognition in parts, a streamed answer and speech.</li>
+<li>Cheaper: the whole recording is recognized after you let go, with no streamed answer. The lowest cost.</li>
+</ul>
+<p>If you change one setting on the page &quot;Detailed&quot;, the choice reads &quot;Custom settings&quot;. Nothing is switched on for you by an update.</p>
+<p>Under the heading &quot;Voice&quot; you choose a voice for each speech language (male voices too) and the &quot;Speech speed&quot; for chat answers, from 0.7 to 1.3. The app&#39;s own short phrases keep a normal speed. A change applies from the next answer. In an open chat the speedometer button in the top row sets the speed of that chat only, and by voice you can say &quot;speak slower&quot; or &quot;speak faster&quot; to move it one step. The former speech model has one voice and no speed: choose the newer model on &quot;Detailed&quot;.</p>
+<p>The streamed answer is on the page &quot;Detailed&quot;, under the heading &quot;Answer&quot;, the switch &quot;Streamed answer&quot;. It is off by default and works with the newer speech model. A long answer then starts to sound within a few seconds, while it is still being written. Stop, a new recording, Skip answer and Pause work as before, and Replay plays the saved answer. If the audio arrives slower than it plays, the player waits for a few seconds of reserve (&quot;Speech reserve when audio arrives slowly&quot;, on by default) and the chat shows &quot;Waiting for speech...&quot;.</p>
+<p>The page &quot;Detailed&quot; also holds:</p>
 <ul>
 <li>&quot;Recognition&quot;: streaming (shortest wait, costs about 2.6 times more), in parts (default) or whole recording;</li>
 <li>&quot;If Qwen recognition fails, use DeepSeek&quot; (off by default; needs the DeepSeek key; the recording then goes to DeepSeek);</li>
@@ -283,18 +296,71 @@
 <li>&quot;Qwen model&quot;: the model Qwen answers with;</li>
 <li>&quot;Spoken answers kept&quot;: how many of the latest spoken answers stay on the phone to be played again (50 by default).</li>
 </ul>
+<h3>Waiting, late answers and weak connections</h3>
+<ul>
+<li>While a request waits for its answer, soft signals sound. They stop after a limit, 30 seconds by default (Settings, Sounds and vibration, &quot;Stop the signals after&quot;: 15 seconds, 30 seconds, 1 minute, 2 minutes or no limit). No signals sound while music plays. After the limit the app says once that the answer is late.</li>
+<li>A late answer is not read out by itself. A notification &quot;Late answers&quot; with a vibration tells you, and the chat marks the message as not played. Tap the notification to open the chat and hear it, or say &quot;read the unvoiced message&quot;. On Android 13 and newer this needs the notification permission that the app asks for at the first start.</li>
+<li>&quot;Stop / play&quot;, Pause or &quot;Skip answer&quot;, pressed while nothing sounds and a request waits, silence the waiting signals. The request goes on.</li>
+<li>On a weak mobile connection the recording is sent compressed (about 12 times smaller). When the upload is slow, the chat shows one line, &quot;The voice is uploading slowly...&quot;.</li>
+</ul>
+<h2 id="templates">Chat templates</h2>
+<p>A chat template is a ready-made kind of chat with its own rules. A good example is a language lesson: the assistant leads the session, plays a role, asks you questions, corrects your mistakes and, at the end, reviews them. A template is only a set of text files, that is, data. It contains no program code and cannot run anything on your phone.</p>
+<h3>Where it is in the app</h3>
+<ul>
+<li>On the Agent tab, the icon button &quot;Chat from a template&quot; in the top row, next to &quot;Chats&quot; and &quot;New&quot;. With a template on the phone it opens the choice of a template. With none, it opens Settings, Chat templates.</li>
+<li>In Settings, in the group &quot;My data on the phone&quot;, the row &quot;Chat templates&quot;. There you see the templates, what each of them remembers, and you load a template from a file.</li>
+</ul>
+<h3>What this alpha build has</h3>
+<p>This build has two test templates, &quot;Test lesson&quot; and &quot;Test plain&quot;, which are for trying the feature, and an English template of everyday phrases and words. It also has an example for Spanish practice (it will be available as a download soon). Builds made for stores come with no template built in: there you load one from a file (see below).</p>
+<h3>Start a chat from a template</h3>
+<ol>
+<li>Tap &quot;Chat from a template&quot; and choose a template (&quot;Choose a template&quot;).</li>
+<li>One form opens. It is built from the template; its fields are listed below.</li>
+<li>Tap &quot;Start&quot;. The chat opens and is marked with the name of the template (&quot;Template: ...&quot;).</li>
+</ol>
+<p>The form may have:</p>
+<ul>
+<li>options, for example the level or the mode of the lesson;</li>
+<li>text fields that the template asks for, such as your first name or your street. What you type stays on the phone and is filled in again next time. It is also written into the instructions of that chat, so it goes to the AI service with your requests. Type only what you accept to send;</li>
+<li>&quot;Speech speed&quot;: &quot;As in Settings&quot; or a speed from 0.7 to 1.3. A template may suggest one;</li>
+<li>&quot;Choose a topic&quot;: one topic of the template, or &quot;No topic&quot;;</li>
+<li>&quot;Own file&quot;: your own .txt or .md files for the lesson, alone or with a topic.</li>
+</ul>
+<h3>Talk in the lesson</h3>
+<p>Press the record button and speak as in any chat. The template tells the assistant how to lead the lesson, for example to ask one question at a time and to correct one thing at a time. A template may also set its own language of voice commands and of answers; these then replace your choice in its chats, and the loading screen tells you so.</p>
+<p>Inside a lesson a few permanent commands always work, without the AI model. They work in the command languages of the template (the loading screen names them): the English templates of this build take English phrases, and a template that names no language keeps your own command languages. The permanent commands are: &quot;new chat&quot;, &quot;previous chat&quot;, &quot;repeat&quot;, &quot;skip the answer&quot;, &quot;louder&quot;, &quot;quieter&quot;, &quot;speak slower&quot;, &quot;speak faster&quot;, &quot;pause&quot; and &quot;stop&quot;. &quot;Exit chat&quot; (also &quot;close the chat&quot;, &quot;leave this chat&quot;) leaves the lesson at once and opens a new ordinary chat. Other commands (music, timers, notes and so on) work only if the template allows them. If not, you hear &quot;That is not available here.&quot; and the request is not carried out. Say &quot;exit chat&quot; to leave and ask there.</p>
+<h3>Finish the lesson and the review</h3>
+<p>A template that has a review can be finished in three ways:</p>
+<ul>
+<li>by voice. Say the phrase of the template (in the test lesson and the English template: &quot;finish the lesson&quot; or &quot;end the lesson&quot;) or one of the general phrases: &quot;finish&quot;, &quot;end this chat&quot;, &quot;wrap up&quot;, &quot;review my mistakes&quot;, &quot;let&#39;s finish&quot;;</li>
+<li>with the button &quot;Finish and review&quot; in the top row of the open chat;</li>
+<li>by itself: after an idle time (60 minutes by default) the app makes the review silently, while it is running.</li>
+</ul>
+<p>The review is written into the chat (&quot;Review: ...&quot;) and read aloud (the silent run after an idle time does not read it). It covers only what was said since the previous review. After the voice phrase a new empty ordinary chat opens and the lesson stays in the list. The button keeps the lesson open. When there is nothing new, the app says &quot;Nothing new to review since the last review.&quot;</p>
+<h3>The memory of mistakes</h3>
+<p>A template can keep its own memory of your mistakes. At the end of a review the app adds what it found, and it counts repeats. The next chat of the same template starts with the most frequent ones. To see them, open Settings, Chat templates and tap the template. You can delete an item (&quot;Delete item&quot;); this is the only edit. The items stay when you delete a chat or the template.</p>
+<p>This memory is the template&#39;s own. A chat from a template does not read the general memory of the assistant and does not write to it, and it does not search your other chats, unless the template asks for it and you agreed when you loaded it. The lesson itself is listed in the chat list like any chat, marked &quot;Template: ...&quot;. If you ask in another chat to find or open it, the assistant says it is a lesson, never opens it on its own, and asks you to choose.</p>
+<h3>Load a template from a zip file</h3>
+<ol>
+<li>Open Settings, Chat templates, and tap &quot;Load from a file&quot;. Choose a .zip file that holds the template: a file manifest.json and the text files (.md) that it names.</li>
+<li>The app checks the file and shows &quot;Load this template?&quot; with the title and the version and what the template asks for: general memory (not used, reads it, adds to it), your other chats (searched or not), the command groups it would get besides the permanent ones (stop, new chat, repeat, volume, help), and the voice command and answer languages it sets. If a template with the same name is already there, you are told that its files are replaced while its chats and what it remembers stay.</li>
+<li>Tap &quot;Load&quot; (or &quot;Replace&quot;), or leave. Nothing is written before you agree.</li>
+<li>A bad file is refused with the reason in &quot;Template not loaded&quot;: for example the file is over 1 MB, it is over 5 MB unpacked, a file inside is over 256 KB, it has more than 100 files, it is not a readable zip or has an unsafe path, it has files other than .json and .md, a file is not plain text, there is no manifest.json, or the template itself is wrong (the message names what).</li>
+<li>To remove a template you loaded, open it in Settings, Chat templates and tap &quot;Delete template&quot;. Its chats keep working, and what it remembers stays on the phone.</li>
+</ol>
+<p>Load only templates from people you trust. A template cannot run code, but its text steers the assistant.</p>
 <h2 id="places">Saved places, themes and the black screen</h2>
 <p><strong>Saved places.</strong> In Settings, then Saved places, tap &quot;Add place&quot;. Give it a name such as &quot;home&quot;, &quot;work&quot; or &quot;doctor&quot;. You can add other names for it, an address or coordinates, or tap &quot;My location now&quot;. Then say &quot;take me to the doctor&quot; and the maps app opens with the route. You can also say &quot;remember this place as cottage&quot; when you are there.</p>
-<p><strong>Themes.</strong> In Settings, then Language and look, you can choose the screen language (English, Russian, German, Ukrainian, or &quot;System default&quot;; see &quot;Languages&quot;), the voice command languages and the theme: Light, Dark, or Like the system.</p>
-<p><strong>Black screen.</strong> In the same section, the button &quot;Black screen&quot; shows a fully black, dim screen that ignores touches and stays on. It is meant for driving, so the screen does not light up. To leave it, press Back or Esc on a connected keyboard, or press the power button.</p>
+<p><strong>Themes.</strong> In Settings, then Languages, you can choose the screen language (English, Russian, German, Ukrainian, or &quot;System default&quot;; see &quot;Languages&quot;) and the voice command languages. In Settings, then Screen, you choose the theme (Light, Dark, or Like the system) and the text size.</p>
+<p><strong>Black screen.</strong> In Settings, How to start recording, the row &quot;Black screen for driving&quot; shows a fully black, dim screen that ignores touches and stays on. It is meant for driving, so the screen does not light up. To leave it, press Back or Esc on a connected keyboard, or press the power button.</p>
 <h2 id="update">Updating, uninstalling and your data</h2>
-<p><strong>Updating.</strong> The home page lists the builds. Versions are numbered like 0.2.0-alpha.1, then 0.2.0-alpha.2, and so on. The site keeps only the newest builds. To update, download the newest APK and install it over the old one, the same way as the first time. Your chats, settings and remote profiles stay. Android does not accept an older build over a newer one. The version of your app is in Settings, then Help and feedback. If you used the floating record button before 0.2.0-alpha.7, switch on &quot;Floating record button&quot; once in Android&#39;s accessibility settings.</p>
+<p><strong>Updating.</strong> The home page lists the builds. Versions are numbered like 0.2.0-alpha.1, then 0.2.0-alpha.2, and so on. The site keeps only the newest builds. To update, download the newest APK and install it over the old one, the same way as the first time. Your chats, settings and remote profiles stay. Android does not accept an older build over a newer one. The version of your app is in Settings, then Help, About. If you used the floating record button before 0.2.0-alpha.7, switch on &quot;Floating record button&quot; once in Android&#39;s accessibility settings.</p>
 <p><strong>Where your data lives.</strong> Chats, notes, reminders, playlists, settings and keys are stored on your phone only. The project has no server and no account. Your voice and your requests are sent to Qwen and DeepSeek with your own keys, so that they can answer. Read the <a href="../../privacy/en/">privacy policy</a> for details.</p>
 <p><strong>Uninstalling.</strong> Open Android Settings, then Apps, choose the app and tap Uninstall. This erases everything on the phone: chats, settings, keys and remote profiles. If you want to keep your remote profiles, use &quot;Export all&quot; first and save the file somewhere safe.</p>
 <h2 id="trouble">When something does not work</h2>
 <p><strong>The remote does not react.</strong></p>
 <ul>
-<li>Check Settings, Ways to talk, Remote (fob). If it says &quot;Not allowed yet&quot;, button access is off. After an app update Android sometimes turns it off. Turn it on again as described in &quot;Install step by step&quot;.</li>
+<li>Check Settings, How to start recording, Remote and keyboard. If it says &quot;Not allowed yet&quot;, button access is off. After an app update Android sometimes turns it off. Turn it on again as described in &quot;Install step by step&quot;.</li>
 <li>Check that the remote is connected in Android&#39;s Bluetooth settings.</li>
 <li>The remote may be locked. Press the unlock button (R1 on the example 8BitDo Micro profile). If the screen is off, press it twice.</li>
 <li>Open the Remote page and press the button. If the screen shows &quot;not assigned&quot;, the button has no action: use &quot;Learn a button&quot;.</li>
@@ -304,9 +370,9 @@
 <p><strong>There is no answer, or an error.</strong></p>
 <ul>
 <li>Check your internet connection.</li>
-<li>Open Settings, then Keys, and tap &quot;Check&quot;. The result tells you if a key is wrong (&quot;401&quot;), if the account has no money (&quot;402&quot;), or if the address does not match the key&#39;s region (&quot;401&quot; again). Keys and addresses must come from the same region.</li>
+<li>Open Settings, then AI services, and tap &quot;Check all&quot;. The result tells you if a key is wrong (&quot;401&quot;), if the account has no money (&quot;402&quot;), or if the address does not match the key&#39;s region (&quot;401&quot; again). Keys and addresses must come from the same region.</li>
 <li>Make sure the Qwen address and key are both filled in.</li>
-<li>Look at the Setup status card on the Settings tab.</li>
+<li>Look at the Readiness card on the Settings tab.</li>
 </ul>
 <p><strong>Sound problems.</strong></p>
 <ul>
@@ -321,7 +387,7 @@
 <li>Open an issue: &lt;<a href="https://github.com/NNPopov/audio_agent/issues&gt">https://github.com/NNPopov/audio_agent/issues&gt</a>;</li>
 <li>Or write to nn.popov@gmail.com.</li>
 </ul>
-<p>Please do not send API keys. Please do not post private recordings. To help us, you can send the log: Settings, Help and feedback, &quot;Share log&quot;. The brief log has no conversation text, names or numbers, and you see what is sent before it leaves the phone.</p>
+<p>Please do not send API keys. Please do not post private recordings. To help us, you can send the log: Settings, Help, Report a problem (&quot;Share log&quot;). The brief log has no conversation text, names or numbers, and you see what is sent before it leaves the phone.</p>
 <p>Thank you for trying the alpha version.</p>
 
 <p><a href="../../en/">Back to the home page</a></p>

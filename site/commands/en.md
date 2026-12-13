@@ -12,7 +12,7 @@ There are two paths. Every group below says which one its phrases take.
 
 **Through the model.** The AI model understands everything else. It accepts free wording, long sentences and corrections on the way, for example: "set a timer for ten, no, better for fifteen minutes". The answer takes a few seconds.
 
-Phrases that run at once work only in your command languages: Settings, Language and look, "Voice commands: primary language" (by default "Same as the screen"; Russian when the screen is Ukrainian) and, if you choose one, "Voice commands: second language". Commands exist in English, Russian and German. German is new and has not yet been proofread by a native-level reader; Ukrainian is an interface language only and has no voice commands. A phrase in another language goes to the model, and the answer comes in the language of your phrase (English, Russian or German). A phrase that mixes two languages ("play next трек") also goes to the model. The examples below are in English.
+Phrases that run at once work only in your command languages: Settings, Languages, "Voice commands: primary language" (by default "Same as the screen"; Russian when the screen is Ukrainian) and, if you choose one, "Voice commands: second language". Commands exist in English, Russian and German. German is new and has not yet been proofread by a native-level reader; Ukrainian is an interface language only and has no voice commands. A phrase in another language goes to the model, and the answer comes in the language of your phrase (English, Russian or German). A phrase that mixes two languages ("play next трек") also goes to the model. The examples below are in English.
 
 **Service exchanges.** Short requests such as the weather, the time, a timer, reminders, music and chat control are marked as commands. They are not kept in the brief summary and the memory of the chat, and they are deleted after a day. To keep such an exchange in the chat, add "and put this in the chat" to the phrase. In the chat on the screen, a command or music exchange is shown as one line; tap it to open it.
 
@@ -73,6 +73,17 @@ Phrases that run at once work only in your command languages: Settings, Language
 - After a split the app may ask whether to attach the earlier documents to the new chat: answer "yes" or "no".
 - MCP services that you added in Settings: "Which services are connected?" "Connect the transcriber." "Disconnect the transcriber." "Disconnect all."
 
+## Lessons and chats from a template {#templates}
+
+A chat made from a chat template (see the [user guide](../../guide/en/), "Chat templates") has fewer commands than an ordinary chat: only the permanent ones and the groups the template allows. Phrases of a group the template does not allow are not carried out: you hear "That is not available here."
+
+**Runs at once, without the model.**
+- Always, in a lesson: "new chat", "previous chat", "read the topics of recent chats", "repeat", "read the previous answer", "skip the answer", "stop", "pause", "rephrase my last question", "louder", "quieter", "speak slower", "speak faster", "read the unvoiced message", and yes or no to a question of the app.
+- "Exit chat." Also "close the chat" and "leave this chat". The speech stops, the lesson is kept, and a new ordinary chat opens. After a pause or "and" the next request runs in the new chat: "exit chat and find the chat about logging". In an ordinary chat these phrases are ordinary requests.
+- Finish the lesson (the review): "finish the lesson" or "end the lesson" in the test lesson and the English template, and the general phrases "finish", "end this chat", "wrap up", "review my mistakes", "let's finish" in a template that has a review. The review is written into the chat and read aloud, then a new ordinary chat opens. Nothing new since the last review: the app says so.
+
+**Through the model.** Everything else that the template allows, for example music in a template that has the music group. The model is told that the rest is not available here.
+
 ## The answer {#answer}
 
 **Runs at once, without the model.**
@@ -84,10 +95,13 @@ Phrases that run at once work only in your command languages: Settings, Language
 - "Stop." "Stop the playback." "Stop the playback, please." Stops everything that sounds: the answer and the music. The music queue is kept.
 - "Rephrase my last question." Deletes the last question with its answer so that you can ask it again.
 - "Switch to Qwen." "Switch to DeepSeek." "Switch to the thinking model." The model for this chat.
+- "Speak slower." "Speak faster." Changes the speech speed of the open chat by one step (also "talk more slowly", "read a bit faster"). The bare words "slower" and "faster" go to the model. The same speed is set with the speedometer button of the chat and in Settings, Voice and answers.
+- "Read the unvoiced message." A late answer is not read out by itself: a notification announces it, and this phrase reads it.
+- A recording that starts with a stop word and a pause, for example "Stop, tell me about the weather" or "Please stop. What time is it", cuts the spoken answer at once, and the rest of the phrase is carried out once.
 
 ## Music {#music}
 
-The music files must be on the phone.
+The music files must be on the phone, on an SD card or on a USB drive. Music on a card or a drive is found and played like the phone's own memory, and the name of a folder on a card works in a search ("play" and the folder name).
 
 ### Choose and build a queue
 

@@ -34,12 +34,12 @@
 
 <h1>Sprachbefehle f&#252;r Audio Agent</h1>
 <p>Diese Seite beantwortet eine Frage: Was kannst du sagen? Die S&#228;tze sind Beispiele, der Sinn z&#228;hlt mehr als der genaue Wortlaut. Steht ein Satz nicht auf der Liste, probier ihn trotzdem: Das KI-Modell versteht freie Sprache. Die Sprachbedienung auf Deutsch ist neu und noch nicht von einer muttersprachlichen Person Korrektur gelesen.</p>
-<nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">Inhalt</h2><ol><li><a href="#how">So funktionieren die Befehle</a></li><li><a href="#chats">Chats und Ged&#228;chtnis</a></li><li><a href="#answer">Die Antwort</a></li><li><a href="#music">Musik</a></li><li><a href="#time">Uhrzeit, Timer, Erinnerungen, Kalender</a></li><li><a href="#more">Nachrichten, Anrufe, Routen, Notizen, Wetter und Neuigkeiten</a></li><li><a href="#not">Was kein Befehl ist</a></li></ol></nav>
+<nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">Inhalt</h2><ol><li><a href="#how">So funktionieren die Befehle</a></li><li><a href="#chats">Chats und Ged&#228;chtnis</a></li><li><a href="#templates">Stunden und Chats aus einer Vorlage</a></li><li><a href="#answer">Die Antwort</a></li><li><a href="#music">Musik</a></li><li><a href="#time">Uhrzeit, Timer, Erinnerungen, Kalender</a></li><li><a href="#more">Nachrichten, Anrufe, Routen, Notizen, Wetter und Neuigkeiten</a></li><li><a href="#not">Was kein Befehl ist</a></li></ol></nav>
 <h2 id="how">So funktionieren die Befehle</h2>
 <p>Es gibt zwei Wege. Bei jeder Gruppe unten steht, welchen ihre S&#228;tze nehmen.</p>
 <p><strong>L&#228;uft sofort, ohne das Modell.</strong> Das Telefon erkennt kurze S&#228;tze selbst und f&#252;hrt sie im Bruchteil einer Sekunde aus. Der ganze Satz muss passen. Die Aufnahme darf h&#246;chstens etwa 4,5 Sekunden lang sein oder h&#246;chstens 8 W&#246;rter haben. „Bitte“ und F&#252;llw&#246;rter wie „okay“, „mal“ oder „&#228;h“ werden nicht mitgez&#228;hlt, egal wo sie im Satz stehen. Erkennt das Telefon einen Satz nicht als Befehl (er ist l&#228;nger, anders formuliert oder enth&#228;lt eine Korrektur), geht nichts verloren: Er geht von selbst an das KI-Modell (LLM), das die Bitte ausf&#252;hrt.</p>
 <p><strong>&#220;ber das Modell.</strong> Alles andere versteht das KI-Modell. Es akzeptiert freie Formulierungen, lange S&#228;tze und Korrekturen unterwegs, zum Beispiel: „stell einen Timer auf zehn, nein, lieber auf f&#252;nfzehn Minuten“. Die Antwort dauert ein paar Sekunden.</p>
-<p>S&#228;tze, die sofort laufen, funktionieren nur in deinen Befehlssprachen: Einstellungen, Sprache und Aussehen, „Sprachbefehle: Hauptsprache“ (voreingestellt „Wie der Bildschirm“; Russisch bei ukrainischem Bildschirm) und, wenn du eine w&#228;hlst, „Sprachbefehle: zweite Sprache“. Befehle gibt es auf Englisch, Russisch und Deutsch. Deutsch ist neu und noch nicht von einer muttersprachlichen Person Korrektur gelesen; Ukrainisch ist nur eine Oberfl&#228;chensprache und hat keine Sprachbefehle. Ein Satz in einer anderen Sprache geht an das Modell, und die Antwort kommt in der Sprache deines Satzes (Englisch, Russisch oder Deutsch). Ein Satz, der zwei Sprachen mischt, geht ebenfalls an das Modell.</p>
+<p>S&#228;tze, die sofort laufen, funktionieren nur in deinen Befehlssprachen: Einstellungen, Sprachen, „Sprachbefehle: Hauptsprache“ (voreingestellt „Wie der Bildschirm“; Russisch bei ukrainischem Bildschirm) und, wenn du eine w&#228;hlst, „Sprachbefehle: zweite Sprache“. Befehle gibt es auf Englisch, Russisch und Deutsch. Deutsch ist neu und noch nicht von einer muttersprachlichen Person Korrektur gelesen; Ukrainisch ist nur eine Oberfl&#228;chensprache und hat keine Sprachbefehle. Ein Satz in einer anderen Sprache geht an das Modell, und die Antwort kommt in der Sprache deines Satzes (Englisch, Russisch oder Deutsch). Ein Satz, der zwei Sprachen mischt, geht ebenfalls an das Modell.</p>
 <p><strong>Dienstaustausch.</strong> Kurze Bitten wie Wetter, Uhrzeit, Timer, Erinnerungen, Musik und Chatsteuerung werden als Befehle markiert. Sie werden nicht in die Zusammenfassung und das Ged&#228;chtnis des Chats &#252;bernommen und nach einem Tag gel&#246;scht. Um einen solchen Austausch im Chat zu behalten, f&#252;ge dem Satz „und speichere das im Chat“ hinzu. Im Chat auf dem Bildschirm steht ein Befehls- oder Musik-Austausch in einer Zeile; tippe darauf, um ihn aufzuklappen.</p>
 <h2 id="chats">Chats und Ged&#228;chtnis</h2>
 <h3>Neuer und vorheriger Chat</h3>
@@ -97,6 +97,16 @@
 <li>Nach dem Trennen eines Chats fragt die App eventuell, ob die fr&#252;heren Dokumente an den neuen Chat angeh&#228;ngt werden sollen: Antworte „Ja“ oder „Nein“.</li>
 <li>MCP-Dienste, die du in den Einstellungen hinzugef&#252;gt hast: „Welche Dienste sind verbunden?“ „Verbinde den Dienst Transkription.“ „Trenne den Dienst Transkription.“ „Trenne alle Dienste.“</li>
 </ul>
+<h2 id="templates">Stunden und Chats aus einer Vorlage</h2>
+<p>In einem Chat, der aus einer Chat-Vorlage gemacht wurde (siehe die <a href="../../guide/de/">Anleitung</a>, „Chat-Vorlagen“), gibt es weniger Befehle als in einem gew&#246;hnlichen Chat: nur die st&#228;ndigen und die Gruppen, die die Vorlage erlaubt. S&#228;tze einer Gruppe, die die Vorlage nicht erlaubt, werden nicht ausgef&#252;hrt: Du h&#246;rst „Das ist hier nicht verf&#252;gbar.“</p>
+<p>Die S&#228;tze gelten in den Befehlssprachen der Vorlage (der Ladebildschirm nennt sie). Die englischen Vorlagen dieses Builds nehmen englische S&#228;tze; eine Vorlage ohne genannte Sprache beh&#228;lt deine Befehlssprachen, und dann passen die S&#228;tze unten.</p>
+<p><strong>L&#228;uft sofort, ohne das Modell.</strong></p>
+<ul>
+<li>Immer in einer Stunde: „neuer Chat“, „vorheriger Chat“, „lies die Themen der letzten Chats vor“, „wiederhole“, „lies die vorherige Antwort vor“, „&#252;berspring die Antwort“, „Stopp“, „Pause“, „ich formuliere meine Frage um“, „lauter“, „leiser“, „sprich langsamer“, „sprich schneller“, „lies die nicht vorgelesene Nachricht“, au&#223;erdem Ja oder Nein auf eine Frage der App.</li>
+<li>„Verlasse den Chat.“ Auch „schlie&#223;e den Chat“ und „raus aus dem Chat“. Die Sprachausgabe stoppt, die Stunde bleibt erhalten, und ein neuer gew&#246;hnlicher Chat &#246;ffnet sich. Nach einer Pause oder „und“ l&#228;uft die n&#228;chste Anfrage schon im neuen Chat: „verlasse den Chat und finde den Chat &#252;ber Logging“. In einem gew&#246;hnlichen Chat sind diese S&#228;tze gew&#246;hnliche Anfragen.</li>
+<li>Die Stunde beenden (die Auswertung): „beende das Gespr&#228;ch“, „Auswertung“, „werte das Gespr&#228;ch aus“ in einer Vorlage, die eine Auswertung hat. Die Auswertung wird in den Chat geschrieben und vorgelesen, danach &#246;ffnet sich ein neuer gew&#246;hnlicher Chat. Gibt es seit der letzten Auswertung nichts Neues, sagt die App es.</li>
+</ul>
+<p><strong>&#220;ber das Modell.</strong> Alles andere, was die Vorlage erlaubt, zum Beispiel Musik in einer Vorlage mit der Gruppe Musik. Das Modell wei&#223;, dass der Rest hier nicht verf&#252;gbar ist.</p>
 <h2 id="answer">Die Antwort</h2>
 <p><strong>L&#228;uft sofort, ohne das Modell.</strong></p>
 <ul>
@@ -108,9 +118,12 @@
 <li>„Stopp.“ „Stoppe die Wiedergabe.“ „Stoppe die Wiedergabe, bitte.“ Stoppt alles, was klingt: Antwort und Musik. Die Musikwarteschlange bleibt.</li>
 <li>„Ich formuliere meine Frage um.“ L&#246;scht die letzte Frage mit ihrer Antwort, damit du neu fragen kannst.</li>
 <li>„Wechsle zu Qwen.“ „Wechsle zu DeepSeek.“ „Wechsle zum Denkmodell.“ Das Modell f&#252;r diesen Chat.</li>
+<li>„Sprich langsamer.“ „Sprich schneller.“ &#196;ndert das Sprechtempo des offenen Chats um eine Stufe. Die einzelnen W&#246;rter „langsamer“ und „schneller“ gehen an das Modell. Dasselbe Tempo stellen die Tachometer-Taste des Chats und Einstellungen, Stimme und Antworten ein.</li>
+<li>„Lies die nicht vorgelesene Nachricht.“ Eine sp&#228;te Antwort wird nicht von selbst vorgelesen: Eine Benachrichtigung meldet sie, und dieser Satz liest sie.</li>
+<li>Eine Aufnahme, die mit einem Stoppwort und einer Pause beginnt, etwa „Stopp, erz&#228;hl mir vom Wetter“, bricht die gesprochene Antwort sofort ab, und der Rest des Satzes wird einmal ausgef&#252;hrt.</li>
 </ul>
 <h2 id="music">Musik</h2>
-<p>Die Musikdateien m&#252;ssen auf dem Telefon sein.</p>
+<p>Die Musikdateien m&#252;ssen auf dem Telefon, auf einer SD-Karte oder einem USB-Laufwerk sein. Musik auf einer Karte oder einem Laufwerk wird wie der eigene Speicher des Telefons gefunden und gespielt, und der Name eines Ordners auf der Karte funktioniert bei der Suche („spiel“ und der Ordnername).</p>
 <h3>Ausw&#228;hlen und eine Warteschlange bilden</h3>
 <p><strong>&#220;ber das Modell.</strong></p>
 <ul>

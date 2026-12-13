@@ -34,12 +34,12 @@
 
 <h1>Voice commands for Audio Agent</h1>
 <p>This page answers one question: what can you say. The phrases are examples, the meaning matters more than the exact words. If a phrase is not on the list, try it anyway: the AI model understands free speech.</p>
-<nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">Contents</h2><ol><li><a href="#how">How commands work</a></li><li><a href="#chats">Chats and memory</a></li><li><a href="#answer">The answer</a></li><li><a href="#music">Music</a></li><li><a href="#time">Time, timer, reminders, calendar</a></li><li><a href="#more">Messages, calls, routes, notes, weather and news</a></li><li><a href="#not">What is not a command</a></li></ol></nav>
+<nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">Contents</h2><ol><li><a href="#how">How commands work</a></li><li><a href="#chats">Chats and memory</a></li><li><a href="#templates">Lessons and chats from a template</a></li><li><a href="#answer">The answer</a></li><li><a href="#music">Music</a></li><li><a href="#time">Time, timer, reminders, calendar</a></li><li><a href="#more">Messages, calls, routes, notes, weather and news</a></li><li><a href="#not">What is not a command</a></li></ol></nav>
 <h2 id="how">How commands work</h2>
 <p>There are two paths. Every group below says which one its phrases take.</p>
 <p><strong>Runs at once, without the model.</strong> The phone recognises short phrases itself and runs them in a fraction of a second. The whole phrase must match. The recording must be no longer than about 4.5 seconds, or no longer than 8 words. &quot;Please&quot; and filler words such as &quot;okay&quot; or &quot;well&quot; are not counted, wherever they are in the phrase. If the phone does not recognise a phrase as a command (it is longer, worded differently or has a correction), nothing is lost: it goes to the AI model (LLM) on its own, which carries out the request.</p>
 <p><strong>Through the model.</strong> The AI model understands everything else. It accepts free wording, long sentences and corrections on the way, for example: &quot;set a timer for ten, no, better for fifteen minutes&quot;. The answer takes a few seconds.</p>
-<p>Phrases that run at once work only in your command languages: Settings, Language and look, &quot;Voice commands: primary language&quot; (by default &quot;Same as the screen&quot;; Russian when the screen is Ukrainian) and, if you choose one, &quot;Voice commands: second language&quot;. Commands exist in English, Russian and German. German is new and has not yet been proofread by a native-level reader; Ukrainian is an interface language only and has no voice commands. A phrase in another language goes to the model, and the answer comes in the language of your phrase (English, Russian or German). A phrase that mixes two languages (&quot;play next трек&quot;) also goes to the model. The examples below are in English.</p>
+<p>Phrases that run at once work only in your command languages: Settings, Languages, &quot;Voice commands: primary language&quot; (by default &quot;Same as the screen&quot;; Russian when the screen is Ukrainian) and, if you choose one, &quot;Voice commands: second language&quot;. Commands exist in English, Russian and German. German is new and has not yet been proofread by a native-level reader; Ukrainian is an interface language only and has no voice commands. A phrase in another language goes to the model, and the answer comes in the language of your phrase (English, Russian or German). A phrase that mixes two languages (&quot;play next трек&quot;) also goes to the model. The examples below are in English.</p>
 <p><strong>Service exchanges.</strong> Short requests such as the weather, the time, a timer, reminders, music and chat control are marked as commands. They are not kept in the brief summary and the memory of the chat, and they are deleted after a day. To keep such an exchange in the chat, add &quot;and put this in the chat&quot; to the phrase. In the chat on the screen, a command or music exchange is shown as one line; tap it to open it.</p>
 <h2 id="chats">Chats and memory</h2>
 <h3>New and previous chat</h3>
@@ -97,6 +97,15 @@
 <li>After a split the app may ask whether to attach the earlier documents to the new chat: answer &quot;yes&quot; or &quot;no&quot;.</li>
 <li>MCP services that you added in Settings: &quot;Which services are connected?&quot; &quot;Connect the transcriber.&quot; &quot;Disconnect the transcriber.&quot; &quot;Disconnect all.&quot;</li>
 </ul>
+<h2 id="templates">Lessons and chats from a template</h2>
+<p>A chat made from a chat template (see the <a href="../../guide/en/">user guide</a>, &quot;Chat templates&quot;) has fewer commands than an ordinary chat: only the permanent ones and the groups the template allows. Phrases of a group the template does not allow are not carried out: you hear &quot;That is not available here.&quot;</p>
+<p><strong>Runs at once, without the model.</strong></p>
+<ul>
+<li>Always, in a lesson: &quot;new chat&quot;, &quot;previous chat&quot;, &quot;read the topics of recent chats&quot;, &quot;repeat&quot;, &quot;read the previous answer&quot;, &quot;skip the answer&quot;, &quot;stop&quot;, &quot;pause&quot;, &quot;rephrase my last question&quot;, &quot;louder&quot;, &quot;quieter&quot;, &quot;speak slower&quot;, &quot;speak faster&quot;, &quot;read the unvoiced message&quot;, and yes or no to a question of the app.</li>
+<li>&quot;Exit chat.&quot; Also &quot;close the chat&quot; and &quot;leave this chat&quot;. The speech stops, the lesson is kept, and a new ordinary chat opens. After a pause or &quot;and&quot; the next request runs in the new chat: &quot;exit chat and find the chat about logging&quot;. In an ordinary chat these phrases are ordinary requests.</li>
+<li>Finish the lesson (the review): &quot;finish the lesson&quot; or &quot;end the lesson&quot; in the test lesson and the English template, and the general phrases &quot;finish&quot;, &quot;end this chat&quot;, &quot;wrap up&quot;, &quot;review my mistakes&quot;, &quot;let&#39;s finish&quot; in a template that has a review. The review is written into the chat and read aloud, then a new ordinary chat opens. Nothing new since the last review: the app says so.</li>
+</ul>
+<p><strong>Through the model.</strong> Everything else that the template allows, for example music in a template that has the music group. The model is told that the rest is not available here.</p>
 <h2 id="answer">The answer</h2>
 <p><strong>Runs at once, without the model.</strong></p>
 <ul>
@@ -108,9 +117,12 @@
 <li>&quot;Stop.&quot; &quot;Stop the playback.&quot; &quot;Stop the playback, please.&quot; Stops everything that sounds: the answer and the music. The music queue is kept.</li>
 <li>&quot;Rephrase my last question.&quot; Deletes the last question with its answer so that you can ask it again.</li>
 <li>&quot;Switch to Qwen.&quot; &quot;Switch to DeepSeek.&quot; &quot;Switch to the thinking model.&quot; The model for this chat.</li>
+<li>&quot;Speak slower.&quot; &quot;Speak faster.&quot; Changes the speech speed of the open chat by one step (also &quot;talk more slowly&quot;, &quot;read a bit faster&quot;). The bare words &quot;slower&quot; and &quot;faster&quot; go to the model. The same speed is set with the speedometer button of the chat and in Settings, Voice and answers.</li>
+<li>&quot;Read the unvoiced message.&quot; A late answer is not read out by itself: a notification announces it, and this phrase reads it.</li>
+<li>A recording that starts with a stop word and a pause, for example &quot;Stop, tell me about the weather&quot; or &quot;Please stop. What time is it&quot;, cuts the spoken answer at once, and the rest of the phrase is carried out once.</li>
 </ul>
 <h2 id="music">Music</h2>
-<p>The music files must be on the phone.</p>
+<p>The music files must be on the phone, on an SD card or on a USB drive. Music on a card or a drive is found and played like the phone&#39;s own memory, and the name of a folder on a card works in a search (&quot;play&quot; and the folder name).</p>
 <h3>Choose and build a queue</h3>
 <p><strong>Through the model.</strong></p>
 <ul>

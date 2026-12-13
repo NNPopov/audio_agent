@@ -27,7 +27,7 @@ Du brauchst vier Dinge.
 
 **Kostet das Geld?** Die Dienste (Alibaba Cloud Model Studio für Qwen und DeepSeek) werden von anderen Unternehmen betrieben. Sie können die Nutzung berechnen. Preise und kostenlose Angebote ändern sich und hängen von deinem Konto und deiner Region ab. Die Rechnung kommt vom Anbieter, nicht von diesem Projekt. Sieh vor intensiver Nutzung auf der aktuellen Preisseite des Anbieters nach und setze ein Ausgabenlimit, wenn der Anbieter eines anbietet.
 
-**Woher bekomme ich die Schlüssel?** Die App hat dafür eine Schaltfläche: Einstellungen, dann Schlüssel, dann „So bekommst du Schlüssel“. Sie zeigt die Schritte und öffnet die Seiten des Anbieters. Die Adresse eines Anbieterdienstes kann je nach Region verschieden sein, folge also der Anleitung in der App, statt Adressen von woanders zu kopieren.
+**Woher bekomme ich die Schlüssel?** Die App hat dafür eine Schaltfläche: Einstellungen, dann KI-Dienste, dann „So bekommst du Schlüssel“. Sie zeigt die Schritte und öffnet die Seiten des Anbieters. Die Adresse eines Anbieterdienstes kann je nach Region verschieden sein, folge also der Anleitung in der App, statt Adressen von woanders zu kopieren.
 
 ## Schritt für Schritt installieren {#install}
 
@@ -44,9 +44,9 @@ Der erste Bildschirm erklärt zwei Berechtigungen. Erlaube sie.
 - Das Mikrofon, um dich zu hören.
 - Benachrichtigungen, um eine Benachrichtigung mit Tasten anzuzeigen, während die App bereit ist.
 
-Weitere Berechtigungen (Kontakte, Nachrichten, Kalender, Standort, Musikdateien) werden erst später erfragt, wenn ein Befehl sie zum ersten Mal braucht. Jedes Mal sagt dir die App, warum. Du kannst ablehnen und sie später erlauben. Sie lassen sich auch gemeinsam erlauben, auf dem Tab Einstellungen, in der Karte Einrichtungsstatus, mit der Schaltfläche „Jetzt erlauben“.
+Weitere Berechtigungen (Kontakte, Nachrichten, Kalender, Standort, Musikdateien) werden erst später erfragt, wenn ein Befehl sie zum ersten Mal braucht. Jedes Mal sagt dir die App, warum. Du kannst ablehnen und sie später erlauben. Sie lassen sich auch gemeinsam erlauben, auf dem Tab Einstellungen, in der Karte Einrichtung, mit der Schaltfläche „Jetzt erlauben“.
 
-Die Karte Einrichtungsstatus oben auf dem Tab Einstellungen ist eine Checkliste. Sie sagt, was bereit ist und was Aufmerksamkeit braucht. Schau dort nach, wenn etwas nicht funktioniert.
+Die Karte Einrichtung oben auf dem Tab Einstellungen ist eine Checkliste („N von M bereit“ und die erste Korrektur). Sie sagt, was bereit ist und was Aufmerksamkeit braucht. Ist alles Nötige erledigt, schrumpft sie zu einer Zeile: „Einrichtung: alles bereit“. Schau dort nach, wenn etwas nicht funktioniert.
 
 ### Tastenzugriff für Fernbedienungen und Tastaturen
 
@@ -60,7 +60,7 @@ Was die App damit nicht tut:
 - Sie sammelt und sendet deine Tastendrücke nicht. Nur die Tasten der von dir eingerichteten Geräte lösen Aktionen aus. Alle anderen Tasten werden ignoriert.
 
 So schaltest du ihn ein:
-1. Öffne Einstellungen, dann Sprechen und Tasten, dann Fernbedienung. Tippe auf „Tastenzugriff erlauben“.
+1. Öffne Einstellungen, dann Aufnahme starten, dann Fernbedienung und Tastatur. Tippe auf „Tastenzugriff erlauben“.
 2. Ein Vollbildschirm erklärt, wofür die Berechtigung dient und was sie nicht tut. Lies ihn. Wähl „Zustimmen und fortfahren“ oder „Jetzt nicht“, um sie ausgeschaltet zu lassen. Wählst du „Jetzt nicht“, funktioniert die App trotzdem mit der Taste auf dem Bildschirm und der Benachrichtigung.
 3. Android öffnet die Einstellungen der Bedienungshilfen. Die App hat dort zwei Dienste: Schalte „Fernbedienung und Tasten“ ein. Bestätige, falls Android fragt.
 4. Geh zurück zur App. Die Seite zeigt „Erlaubt“.
@@ -70,21 +70,25 @@ Du kannst den Dienst jederzeit in den Android-Einstellungen der Bedienungshilfen
 ### Optional: die Ein/Aus-Taste
 
 Du kannst eine Aufnahme durch langes Drücken der Ein/Aus-Taste starten. Das ersetzt Gemini bei dieser Geste. Es sind zwei Schritte.
-1. In der App: Einstellungen, dann Sprechen und Tasten, dann Ein/Aus-Taste. Wähl „Audio Agent zu meiner Assistenten-App machen“.
+1. In der App: Einstellungen, dann Aufnahme starten, dann Ein/Aus-Taste. Wähl „Audio Agent zu meiner Assistenten-App machen“.
 2. In Android: Stelle das lange Drücken der Ein/Aus-Taste auf den digitalen Assistenten ein. Auf Pixel-Telefonen unter Einstellungen, System, Gesten, Ein-/Aus-Taste gedrückt halten. Auf anderen Telefonen kann das Menü anders heißen. Diesen Schritt kann die App nicht prüfen, deshalb markierst du ihn selbst als erledigt.
 
 Danach startet ein langer Druck eine Aufnahme, ein zweiter langer Druck sendet sie. Um Gemini zurückzubekommen, ändere in den Android-Einstellungen die Standard-App für den digitalen Assistenten.
 
 ## Schlüssel eingeben {#keys}
 
-1. Öffne den Tab Einstellungen, dann Schlüssel.
+1. Öffne den Tab Einstellungen, dann KI-Dienste (die Seiten Qwen und DeepSeek).
 2. Hol dir deine Schlüssel mit der Schaltfläche „So bekommst du Schlüssel“ in der App (siehe „Was du brauchst“).
 3. Gib in den Qwen-Feldern die Adresse und den Schlüssel ein. Beides ist nötig. Die App rät die Adresse nicht, weil sie von deiner Region und deinem Konto abhängt. Die Anleitung in der App sagt dir, wo du sie findest.
 4. DeepSeek ist freiwillig. Wenn du es nutzt, fülle alle drei DeepSeek-Felder aus (Adresse, Modell, Schlüssel) oder lass alle drei leer.
 5. Tippe auf „Schlüssel anzeigen“, um zu sehen, was du eingefügt hast. Tippe auf „Speichern“.
-6. Tippe auf „Prüfen“. Die App sendet eine winzige Testanfrage an jeden Dienst und sagt das Ergebnis in Worten, zum Beispiel „funktioniert“, „Schlüssel abgelehnt (401)“, „Zahlung oder Guthaben (402)“ oder „Adresse nicht gefunden oder kein Internet“. Ein Dienst, den du leer gelassen hast, wird nicht geprüft.
+6. Tippe auf „Prüfen“ (oder „Alle prüfen“ auf der Seite KI-Dienste). Die App sendet eine winzige Testanfrage an jeden Dienst und sagt das Ergebnis in Worten, zum Beispiel „funktioniert“, „Schlüssel abgelehnt (401)“, „Zahlung oder Guthaben (402)“ oder „Adresse nicht gefunden oder kein Internet“. Ein Dienst, den du leer gelassen hast, wird nicht geprüft.
 
 Wenn die Qwen-Prüfung „funktioniert“ sagt, kannst du loslegen.
+
+### Wo was in den Einstellungen ist
+
+Der Tab Einstellungen öffnet sich mit einer Liste aus sechs Gruppen: Verbindung (KI-Dienste, MCP-Server, Token-Verbrauch), Aufnahme starten (Aufnahmetaste in der App, schwebende Taste und Benachrichtigung, Ein/Aus-Taste, Fernbedienung und Tastatur, schwarzer Bildschirm zum Fahren), Stimme und Ton (Stimme und Antworten, Töne und Vibration), Allgemein (Sprachen, Bildschirm, Gespeicherte Orte), Meine Daten auf dem Telefon (Gedächtnis, Dokumente, Chat-Vorlagen) und Hilfe (Hilfe und Sprachbefehle, Problem melden, Über die App). Jede Zeile zeigt ihren aktuellen Wert. Der Pfeil oben und Zurück gehen eine Ebene hoch. Verlässt du ein Formular mit nicht gespeicherten Änderungen, fragt die App „Änderungen speichern?“.
 
 ## Dein erstes Gespräch {#first}
 
@@ -93,7 +97,7 @@ Wenn die Qwen-Prüfung „funktioniert“ sagt, kannst du loslegen.
 3. Sag etwas Kurzes, zum Beispiel „wie spät ist es“ oder „stell einen Timer auf eine Minute“.
 4. Lass los. Die App sendet deine Worte, und die Antwort wird vorgelesen. Der Text erscheint auch im Chat.
 
-**Kurze oder lange Antwort.** Eine kurze Antwort ist schnell. Eine lange Antwort ist ausführlicher. Auf der Fernbedienung gibt es dafür zwei Aufnahmetasten. Für die Taste auf dem Bildschirm, die Benachrichtigung und die Ein/Aus-Taste wählst du das in Einstellungen, Sprechen und Tasten. Du kannst auch jederzeit „ausführlicher“ oder „kürzer“ sagen.
+**Kurze oder lange Antwort.** Eine kurze Antwort ist schnell. Eine lange Antwort ist ausführlicher. Auf der Fernbedienung gibt es dafür zwei Aufnahmetasten. Für die Taste auf dem Bildschirm, die Benachrichtigung und die Ein/Aus-Taste wählst du das in Einstellungen, Aufnahme starten, auf der Seite der jeweiligen Taste („Antwortlänge“: Kurz oder Ausführlich). Du kannst auch jederzeit „ausführlicher“ oder „kürzer“ sagen.
 
 Tasten unter dem Chat:
 - Stopp / Abspielen: hält die gesprochene Antwort an und setzt sie an derselben Stelle fort. Wenn nichts angehalten ist, spielt es die letzte Antwort ab.
@@ -106,16 +110,16 @@ Eine Nachricht des Assistenten hat auch eine kleine Abspieltaste, solange ihr To
 
 Damit der Chat übersichtlich bleibt, steht ein Austausch mit einem Befehl oder über Musik in einer Zeile, zum Beispiel „Befehl“ oder „Musik“ und der Anfang deines Satzes. Tippe darauf, um ihn aufzuklappen; tippe auf eine aufgeklappte Nachricht, um ihn wieder einzuklappen. Der neueste Austausch bleibt offen, solange nichts danach kommt.
 
-Oben im Tab Agent sind Symboltasten (ein Screenreader liest ihre Namen vor): „Chats“ und „Neu“, und im geöffneten Chat auch die Büroklammer „Dokument hinzufügen“ und die Taste für MCP-Dienste.
+Oben im Tab Agent sind Symboltasten (ein Screenreader liest ihre Namen vor): „Chats“, „Neu“ und „Chat aus einer Vorlage“ (siehe „Chat-Vorlagen“), und im geöffneten Chat auch der Tachometer „Sprechtempo“, die Büroklammer „Dokument hinzufügen“, die Taste für MCP-Dienste und, in einem Chat aus einer Vorlage, „Beenden und auswerten“. Solange eine Anfrage noch keine Antwort hat, steht unter der letzten Nachricht die Zeile „Ich arbeite…“.
 
 Um ein neues Gespräch zu beginnen, sag „neuer Chat“.
 
 ### Sprachen
 
-- Die Bildschirme gibt es auf Englisch, Russisch, Deutsch und Ukrainisch: wie das Telefon, oder wie in Einstellungen, Sprache und Aussehen gewählt.
+- Die Bildschirme gibt es auf Englisch, Russisch, Deutsch und Ukrainisch: wie das Telefon, oder wie in Einstellungen, Sprachen gewählt.
 - Die Sprachbedienung (Befehle, gesprochene Sätze, Hilfe) funktioniert auf Englisch, Russisch und Deutsch. Deutsch ist neu und noch nicht von einer muttersprachlichen Person Korrektur gelesen.
 - Ukrainisch ist nur die Oberfläche. Die App versteht und spricht kein Ukrainisch, weil der Sprachanbieter es nicht unterstützt. Bei ukrainischem Bildschirm sind gesprochene Sätze und Hilfe auf Russisch.
-- Im selben Abschnitt wählst du „Sprachbefehle: Hauptsprache“ (voreingestellt „Wie der Bildschirm“; Russisch bei ukrainischem Bildschirm) und, wenn du willst, „Sprachbefehle: zweite Sprache“. Kurze Befehle laufen nur in diesen Sprachen sofort. Ein Satz in einer anderen Sprache geht an das KI-Modell.
+- Auf derselben Seite (Einstellungen, Sprachen) wählst du „Sprachbefehle: Hauptsprache“ (voreingestellt „Wie der Bildschirm“; Russisch bei ukrainischem Bildschirm) und, wenn du willst, „Sprachbefehle: zweite Sprache“. Kurze Befehle laufen nur in diesen Sprachen sofort. Ein Satz in einer anderen Sprache geht an das KI-Modell.
 
 ## Freihändig steuern {#hands-free}
 
@@ -144,7 +148,7 @@ Es gibt auch ein fertiges Profil für eine Tastatur (Tasten F7 bis F12). Zum Bei
 
 ### Eigene Tasten einrichten
 
-Öffne Einstellungen, dann Sprechen und Tasten, dann Fernbedienung. Solange diese Seite offen ist, zeigt ein Tastendruck nur, was die Taste tut, du kannst also gefahrlos ausprobieren.
+Öffne Einstellungen, dann Aufnahme starten, dann Fernbedienung und Tastatur. Solange diese Seite offen ist, zeigt ein Tastendruck nur, was die Taste tut, du kannst also gefahrlos ausprobieren.
 
 Um eine Taste hinzuzufügen oder zu ändern, nutze „Taste anlernen“. Es sind drei Schritte.
 1. Drück innerhalb von 10 Sekunden die Taste an der Fernbedienung. Lautstärke, Ein/Aus und einige andere Tasten gehören Android und können nicht verwendet werden.
@@ -157,12 +161,12 @@ Die erste Änderung an einem fertigen Profil speichert deine eigene Kopie. Du ka
 
 ### Nur eine Taste
 
-Wenn du nur eine Taste oder einen Schalter drücken kannst, mach ihn zu deiner Aufnahmetaste. Wähl die Aktion „Aufnehmen, lange Antwort“ (oder „Aufnehmen, kurze Antwort“) für die Geste Tippen. Dann startet das erste Tippen die Aufnahme und das nächste sendet sie. Du kannst die Geste Doppeltippen für Stopp auf derselben Taste ergänzen. Im selben Abschnitt kannst du die Sperre der Fernbedienung auf Aus stellen, dann brauchst du keine Entsperrtaste.
+Wenn du nur eine Taste oder einen Schalter drücken kannst, mach ihn zu deiner Aufnahmetaste. Wähl die Aktion „Aufnehmen, lange Antwort“ (oder „Aufnehmen, kurze Antwort“) für die Geste Tippen. Dann startet das erste Tippen die Aufnahme und das nächste sendet sie. Du kannst die Geste Doppeltippen für Stopp auf derselben Taste ergänzen. Auf derselben Seite kannst du die Sperre der Fernbedienung auf Aus stellen, dann brauchst du keine Entsperrtaste.
 
 ### Die Taste auf dem Bildschirm und die Benachrichtigung
 
 - Die Benachrichtigung hat die Tasten Aufnehmen, Stopp und Neuer Chat. Ein Tippen auf Aufnehmen startet die Aufnahme, das nächste sendet sie.
-- Die schwebende Aufnahmetaste: Such in den Android-Einstellungen unter Bedienungshilfen „Schwebende Aufnahmetaste“ und schalte sie und ihren Kurzbefehl ein. Dann funktioniert ein Tippen auf die schwebende Taste wie die Aufnahmetaste: tippen zum Starten, tippen zum Senden, tippen während des Sprechens zum Stoppen. Es ist ein eigener Dienst, getrennt von „Fernbedienung und Tasten“: Wenn du die Taste entfernst, geht nur sie aus, die Fernbedienung funktioniert weiter. Wenn du die schwebende Taste vor Version 0.2.0-alpha.7 genutzt hast, schalte den neuen Dienst einmal ein. Unter Einstellungen, Sprechen und Tasten, Taste auf dem Bildschirm und in der Benachrichtigung steht, ob sie an ist, und dort gibt es einen Link zu den Kurzbefehl-Einstellungen von Android.
+- Die schwebende Aufnahmetaste: Such in den Android-Einstellungen unter Bedienungshilfen „Schwebende Aufnahmetaste“ und schalte sie und ihren Kurzbefehl ein. Dann funktioniert ein Tippen auf die schwebende Taste wie die Aufnahmetaste: tippen zum Starten, tippen zum Senden, tippen während des Sprechens zum Stoppen. Es ist ein eigener Dienst, getrennt von „Fernbedienung und Tasten“: Wenn du die Taste entfernst, geht nur sie aus, die Fernbedienung funktioniert weiter. Wenn du die schwebende Taste vor Version 0.2.0-alpha.7 genutzt hast, schalte den neuen Dienst einmal ein. Unter Einstellungen, Aufnahme starten, Schwebende Taste und Benachrichtigung steht, ob sie an ist, und dort gibt es einen Link zu den Kurzbefehl-Einstellungen von Android.
 
 ### Die Ein/Aus-Taste
 
@@ -188,12 +192,14 @@ Die Seite [Sprachbefehle](../../commands/de/) listet jede Befehlsgruppe auf und 
     - „Welche Dokumente hat dieser Chat?“ „Entferne das Dokument 2 aus dem Chat.“
   - Die Antwort
     - „Ausführlicher.“ „Kürzer.“ „Wiederhole.“
+    - „Sprich langsamer.“ „Sprich schneller.“ (das Tempo des offenen Chats, um eine Stufe)
     - „Lies die vorherige Antwort vor.“ „Geh zwei Antworten zurück.“
     - „Überspring die Antwort.“ „Ich formuliere meine Frage um.“
-  - Musik (die Musikdateien müssen auf dem Telefon sein)
+  - Musik (die Musikdateien müssen auf dem Telefon, auf einer SD-Karte oder einem USB-Laufwerk sein)
     - „Spiel (Name des Interpreten).“ „Spiel das Album ...“ „Spiel das Lied ...“
     - „Pause machen“, „nächstes Lied“, „voriger Titel“, „was läuft gerade“.
     - „Lauter“, „leiser“, „Lautstärke auf 50 Prozent“.
+    - Musik auf einer SD-Karte oder einem USB-Laufwerk wird wie der eigene Speicher des Telefons gefunden und gespielt. Auf dem Tab Player beginnt „Ordner“ mit einer Liste der Speicher, wenn es mehr als einen gibt. „Musikbibliothek aktualisieren“ steht unter Einstellungen, Hilfe, Über die App.
     - Auf dem Tab Player Zurück oder Weiter gedrückt halten, um im Titel 10 Sekunden zurück oder vor zu springen.
     - „Speichere das als Playlist ...“ „Spiel die Playlist ...“
   - Zeit und Erinnerungen
@@ -279,7 +285,18 @@ Der Assistent kann kurze Fakten über dich zwischen Chats behalten. Unter Einste
 
 ### Einstellungen für Stimme und Antworten
 
-Unter Einstellungen, Stimme und Antworten findest du außerdem:
+Unter Einstellungen, Stimme und Antworten. Die Seite beginnt mit einer Wahl zwischen Tempo und Kosten:
+- „Schneller“: Erkennung als Stream, gestreamte Antwort und Sprachausgabe. Die kürzeste Wartezeit, die höchsten Kosten.
+- „Ausgewogen“: Erkennung in Teilen, gestreamte Antwort und Sprachausgabe.
+- „Günstiger“: Die ganze Aufnahme wird erkannt, nachdem du losgelassen hast, ohne gestreamte Antwort. Die niedrigsten Kosten.
+
+Änderst du auf der Seite „Ausführlich“ eine einzelne Einstellung, steht bei der Wahl „Eigene Einstellungen“. Ein Update schaltet nichts von selbst ein.
+
+Unter der Überschrift „Stimme“ wählst du eine Stimme für jede Sprache der Sprachausgabe (auch männliche) und das „Sprechtempo“ für Chat-Antworten von 0,7 bis 1,3. Die kurzen eigenen Sätze der App behalten ein normales Tempo. Eine Änderung gilt ab der nächsten Antwort. Im offenen Chat stellt die Tachometer-Taste in der oberen Reihe das Tempo nur dieses Chats ein, und per Stimme kannst du „sprich langsamer“ oder „sprich schneller“ sagen, um es um eine Stufe zu verschieben. Das frühere Sprachmodell hat eine Stimme und kein Tempo: Wähl das neuere Modell auf der Seite „Ausführlich“.
+
+Die gestreamte Antwort steht auf der Seite „Ausführlich“, unter der Überschrift „Antwort“, der Schalter „Gestreamte Antwort“. Er ist standardmäßig aus und funktioniert mit dem neueren Sprachmodell. Eine lange Antwort beginnt dann nach wenigen Sekunden zu klingen, während sie noch geschrieben wird. Stopp, eine neue Aufnahme, „Antwort überspringen“ und Pause funktionieren wie bisher, und „Wiederholen“ spielt die gespeicherte Antwort. Kommt der Ton langsamer an, als er abgespielt wird, wartet der Player auf eine Reserve von einigen Sekunden („Sprachreserve bei langsamer Verbindung“, standardmäßig an), und der Chat zeigt „Warte auf die Sprache…“.
+
+Auf der Seite „Ausführlich“ findest du außerdem:
 - „Erkennung“: Streaming (kürzeste Wartezeit, kostet etwa 2,6-mal mehr), in Teilen (Standard) oder ganze Aufnahme;
 - „Wenn die Qwen-Erkennung scheitert, DeepSeek nutzen“ (standardmäßig aus; braucht den DeepSeek-Schlüssel; die Aufnahme geht dann an DeepSeek);
 - „Längste Aufnahme“: 2 (Standard), 5, 10 oder 15 Minuten; höchstens 4 bei ganzer Aufnahme;
@@ -287,17 +304,81 @@ Unter Einstellungen, Stimme und Antworten findest du außerdem:
 - „Qwen-Modell“: das Modell, mit dem Qwen antwortet;
 - „Aufbewahrte gesprochene Antworten“: wie viele der neuesten gesprochenen Antworten zum erneuten Abspielen auf dem Telefon bleiben (voreingestellt 50).
 
+### Warten, späte Antworten und schwache Verbindung
+
+- Während eine Anfrage auf ihre Antwort wartet, erklingen leise Signale. Sie enden nach einem Limit, standardmäßig 30 Sekunden (Einstellungen, „Töne und Vibration“, „Signale stoppen nach“: 15 Sekunden, 30 Sekunden, 1 Minute, 2 Minuten oder kein Limit). Solange Musik läuft, gibt es keine Signale. Nach dem Limit sagt die App einmal, dass die Antwort sich verspätet.
+- Eine späte Antwort wird nicht von selbst vorgelesen. Eine Benachrichtigung „Späte Antworten“ mit Vibration meldet sie, und der Chat markiert die Nachricht als nicht abgespielt. Tippe auf die Benachrichtigung, um den Chat zu öffnen und die Antwort zu hören, oder sag „lies die nicht vorgelesene Nachricht“. Ab Android 13 braucht das die Berechtigung für Benachrichtigungen, die die App beim ersten Start erfragt.
+- „Stopp / Abspielen“, Pause oder „Antwort überspringen“, gedrückt, wenn nichts klingt und eine Anfrage wartet, schalten die Wartesignale stumm. Die Anfrage läuft weiter.
+- Bei schwacher mobiler Verbindung wird die Aufnahme komprimiert gesendet (etwa 12-mal kleiner). Ist das Hochladen langsam, zeigt der Chat eine Zeile: „Die Stimme wird langsam hochgeladen…“.
+
+## Chat-Vorlagen {#templates}
+
+Eine Chat-Vorlage ist eine fertige Art von Chat mit eigenen Regeln. Ein gutes Beispiel ist eine Sprachstunde: Der Assistent führt die Sitzung, spielt eine Rolle, stellt dir Fragen, korrigiert deine Fehler und wertet sie am Ende aus. Eine Vorlage besteht nur aus Textdateien, also aus Daten. Sie enthält keinen Programmcode und kann auf deinem Telefon nichts ausführen.
+
+### Wo sie in der App ist
+
+- Im Tab Agent die Symboltaste „Chat aus einer Vorlage“ in der oberen Reihe, neben „Chats“ und „Neu“. Ist eine Vorlage auf dem Telefon, öffnet sie die Auswahl einer Vorlage. Ist keine da, öffnet sie Einstellungen, Chat-Vorlagen.
+- In den Einstellungen, in der Gruppe „Meine Daten auf dem Telefon“, die Zeile „Chat-Vorlagen“. Dort siehst du die Vorlagen und was sich jede merkt, und von dort lädst du eine Vorlage aus einer Datei.
+
+### Was dieser Alpha-Build hat
+
+Dieser Build hat zwei Testvorlagen, „Test lesson“ und „Test plain“, die zum Ausprobieren der Funktion da sind, und eine englische Vorlage mit Alltagssätzen und Wörtern. Außerdem gibt es ein Beispiel zum Üben von Spanisch (es soll bald als Download verfügbar sein). Builds für App-Stores haben keine Vorlage eingebaut: Dort lädst du eine aus einer Datei (siehe unten).
+
+### Einen Chat aus einer Vorlage beginnen
+
+1. Tippe auf „Chat aus einer Vorlage“ und wähle eine Vorlage („Vorlage wählen“).
+2. Ein Formular öffnet sich. Es wird aus der Vorlage gebaut; seine Felder stehen unten.
+3. Tippe auf „Starten“. Der Chat öffnet sich und ist mit dem Namen der Vorlage gekennzeichnet („Vorlage: ...“).
+
+Das Formular kann enthalten:
+- Optionen, zum Beispiel die Stufe oder den Modus der Stunde;
+- Textfelder, nach denen die Vorlage fragt, etwa dein Vorname oder deine Straße. Was du eintippst, bleibt auf dem Telefon und wird beim nächsten Mal wieder eingesetzt. Es wird auch in die Anweisung dieses Chats geschrieben und geht deshalb mit deinen Anfragen an den KI-Dienst. Gib nur ein, was du senden willst;
+- „Sprechtempo“: „Wie in den Einstellungen“ oder ein Tempo von 0,7 bis 1,3. Eine Vorlage kann eines vorschlagen;
+- „Thema wählen“: ein Thema der Vorlage oder „Ohne Thema“;
+- „Eigene Datei“: deine eigenen .txt- oder .md-Dateien für die Stunde, allein oder mit einem Thema.
+
+### Sprechen in der Stunde
+
+Drück die Aufnahmetaste und sprich wie in jedem Chat. Die Vorlage sagt dem Assistenten, wie er die Stunde führt, zum Beispiel immer nur eine Frage zu stellen und immer nur eine Sache zu korrigieren. Eine Vorlage kann auch eine eigene Sprache für Sprachbefehle und Antworten festlegen; sie ersetzt dann deine Wahl in ihren Chats, und der Ladebildschirm sagt es dir.
+
+In einer Stunde funktionieren immer ein paar ständige Befehle, ohne das KI-Modell. Sie gelten in den Befehlssprachen der Vorlage (der Ladebildschirm nennt sie): Die englischen Vorlagen dieses Builds nehmen englische Sätze, und eine Vorlage, die keine Sprache nennt, behält deine eigenen Befehlssprachen. Die ständigen Befehle sind: „neuer Chat“, „vorheriger Chat“, „wiederhole“, „überspringe die Antwort“, „lauter“, „leiser“, „sprich langsamer“, „sprich schneller“, „Pause“ und „Stopp“. „Verlasse den Chat“ (auch „schließe den Chat“) verlässt die Stunde sofort und öffnet einen neuen gewöhnlichen Chat. Andere Befehle (Musik, Timer, Notizen und so weiter) funktionieren nur, wenn die Vorlage sie erlaubt. Sonst hörst du „Das ist hier nicht verfügbar.“, und die Anfrage wird nicht ausgeführt. Sag „verlasse den Chat“, um zu gehen und dort zu fragen.
+
+### Die Stunde beenden und die Auswertung
+
+Eine Vorlage mit Auswertung kannst du auf drei Wegen beenden:
+- per Stimme. Sag den Satz der Vorlage (in der Testlektion und der englischen Vorlage: "finish the lesson" oder "end the lesson") oder einen der allgemeinen Sätze: „beende das Gespräch“, „Auswertung“, „werte das Gespräch aus“;
+- mit der Schaltfläche „Beenden und auswerten“ in der oberen Reihe des offenen Chats;
+- von selbst: Nach einer Leerlaufzeit (standardmäßig 60 Minuten) macht die App die Auswertung still, solange sie läuft.
+
+Die Auswertung wird in den Chat geschrieben („Auswertung: ...“) und vorgelesen (der stille Lauf nach der Leerlaufzeit liest sie nicht vor). Sie umfasst nur, was seit der vorigen Auswertung gesagt wurde. Nach dem Sprachsatz öffnet sich ein neuer leerer gewöhnlicher Chat, und die Stunde bleibt in der Liste. Die Schaltfläche lässt die Stunde offen. Gibt es nichts Neues, sagt die App es: „Nichts Neues zum Auswerten.“
+
+### Das Gedächtnis für Fehler
+
+Eine Vorlage kann ein eigenes Gedächtnis für deine Fehler führen. Nach einer Auswertung fügt die App hinzu, was sie gefunden hat, und zählt Wiederholungen. Der nächste Chat derselben Vorlage beginnt mit den häufigsten. Um sie zu sehen, öffne Einstellungen, Chat-Vorlagen und tippe auf die Vorlage. Einen Punkt kannst du löschen („Punkt löschen“); das ist die einzige Änderung. Die Punkte bleiben, wenn du einen Chat oder die Vorlage löschst.
+
+Dieses Gedächtnis gehört der Vorlage. Ein Chat aus einer Vorlage liest das allgemeine Gedächtnis des Assistenten nicht und schreibt nicht hinein, und er durchsucht deine anderen Chats nicht, es sei denn, die Vorlage verlangt es und du hast beim Laden zugestimmt. Die Stunde selbst steht wie jeder Chat in der Chatliste, gekennzeichnet mit „Vorlage: ...“. Bittest du in einem anderen Chat darum, sie zu finden oder zu öffnen, sagt der Assistent, dass es eine Stunde ist, öffnet sie nie von selbst und bittet dich zu wählen.
+
+### Eine Vorlage aus einer Zip-Datei laden
+
+1. Öffne Einstellungen, Chat-Vorlagen und tippe auf „Aus Datei laden“. Wähl eine .zip-Datei mit der Vorlage: eine Datei manifest.json und die Textdateien (.md), die sie nennt.
+2. Die App prüft die Datei und zeigt „Diese Vorlage laden?“ mit Titel und Version und dem, was die Vorlage verlangt: allgemeines Gedächtnis (wird nicht genutzt, gelesen, ergänzt), deine anderen Chats (durchsucht oder nicht), die Befehlsgruppen, die sie zusätzlich zu den ständigen bekäme (Stopp, neuer Chat, wiederholen, Lautstärke, Hilfe), und die Sprachen für Sprachbefehle und Antworten, die sie festlegt. Gibt es schon eine Vorlage mit demselben Namen, wirst du gewarnt, dass ihre Dateien ersetzt werden, während Chats und ihr Gedächtnis bleiben.
+3. Tippe auf „Laden“ (oder „Ersetzen“) oder brich ab. Vor deiner Zustimmung wird nichts geschrieben.
+4. Eine schlechte Datei wird mit dem Grund unter „Vorlage nicht geladen“ abgelehnt: zum Beispiel ist die Datei größer als 1 MB, entpackt größer als 5 MB, eine Datei darin größer als 256 KB, es sind mehr als 100 Dateien, es ist kein lesbares Zip oder es hat einen unsicheren Pfad, es gibt andere Dateien als .json und .md, eine Datei ist kein einfacher Text, es fehlt manifest.json, oder die Vorlage selbst ist fehlerhaft (die Meldung nennt, was).
+5. Um eine geladene Vorlage zu entfernen, öffne sie unter Einstellungen, Chat-Vorlagen und tippe auf „Vorlage löschen“. Ihre Chats funktionieren weiter, und was sie sich gemerkt hat, bleibt auf dem Telefon.
+
+Lade nur Vorlagen von Menschen, denen du vertraust. Eine Vorlage kann keinen Code ausführen, aber ihr Text lenkt den Assistenten.
+
 ## Gespeicherte Orte, Designs und der schwarze Bildschirm {#places}
 
 **Gespeicherte Orte.** Tippe unter Einstellungen, dann Gespeicherte Orte auf „Ort hinzufügen“. Gib ihm einen Namen wie „Zuhause“, „Arbeit“ oder „Arzt“. Du kannst weitere Namen, eine Adresse oder Koordinaten hinzufügen oder auf „Mein aktueller Standort“ tippen. Dann sag „bring mich zum Arzt“, und die Karten-App öffnet sich mit der Route. Du kannst auch „merk dir diesen Ort als Ferienhaus“ sagen, wenn du dort bist.
 
-**Designs.** Unter Einstellungen, dann Sprache und Aussehen wählst du die Bildschirmsprache (Englisch, Russisch, Deutsch, Ukrainisch oder „Systemstandard“; siehe „Sprachen“), die Sprachen für Sprachbefehle und das Design: Hell, Dunkel oder Wie das System.
+**Designs.** Unter Einstellungen, dann Sprachen wählst du die Bildschirmsprache (Englisch, Russisch, Deutsch, Ukrainisch oder „Systemstandard“; siehe „Sprachen“) und die Sprachen für Sprachbefehle. Unter Einstellungen, dann Bildschirm wählst du das Design (Hell, Dunkel oder Wie das System) und die Textgröße.
 
-**Schwarzer Bildschirm.** Im selben Abschnitt zeigt die Schaltfläche „Schwarzer Bildschirm“ einen völlig schwarzen, dunklen Bildschirm, der Berührungen ignoriert und eingeschaltet bleibt. Er ist fürs Autofahren gedacht, damit der Bildschirm nicht aufleuchtet. Zum Verlassen drückst du Zurück oder Esc auf einer angeschlossenen Tastatur oder die Ein/Aus-Taste.
+**Schwarzer Bildschirm.** Unter Einstellungen, Aufnahme starten zeigt die Zeile „Schwarzer Bildschirm zum Fahren“ einen völlig schwarzen, dunklen Bildschirm, der Berührungen ignoriert und eingeschaltet bleibt. Er ist fürs Autofahren gedacht, damit der Bildschirm nicht aufleuchtet. Zum Verlassen drückst du Zurück oder Esc auf einer angeschlossenen Tastatur oder die Ein/Aus-Taste.
 
 ## Aktualisieren, Deinstallieren und deine Daten {#update}
 
-**Aktualisieren.** Die Startseite listet die Builds. Die Versionen sind wie 0.2.0-alpha.1, dann 0.2.0-alpha.2 und so weiter nummeriert. Die Website behält nur die neuesten Builds. Zum Aktualisieren lädst du die neueste APK herunter und installierst sie über die alte, so wie beim ersten Mal. Deine Chats, Einstellungen und Fernbedienungsprofile bleiben. Android akzeptiert keinen älteren Build über einem neueren. Die Version deiner App steht in Einstellungen, dann Hilfe und Feedback. Wenn du die schwebende Aufnahmetaste vor 0.2.0-alpha.7 genutzt hast, schalte einmal „Schwebende Aufnahmetaste“ in den Android-Einstellungen für Bedienungshilfen ein.
+**Aktualisieren.** Die Startseite listet die Builds. Die Versionen sind wie 0.2.0-alpha.1, dann 0.2.0-alpha.2 und so weiter nummeriert. Die Website behält nur die neuesten Builds. Zum Aktualisieren lädst du die neueste APK herunter und installierst sie über die alte, so wie beim ersten Mal. Deine Chats, Einstellungen und Fernbedienungsprofile bleiben. Android akzeptiert keinen älteren Build über einem neueren. Die Version deiner App steht in Einstellungen, dann Hilfe, Über die App. Wenn du die schwebende Aufnahmetaste vor 0.2.0-alpha.7 genutzt hast, schalte einmal „Schwebende Aufnahmetaste“ in den Android-Einstellungen für Bedienungshilfen ein.
 
 **Wo deine Daten liegen.** Chats, Notizen, Erinnerungen, Playlists, Einstellungen und Schlüssel werden nur auf deinem Telefon gespeichert. Das Projekt hat keinen Server und kein Konto. Deine Stimme und deine Anfragen werden mit deinen eigenen Schlüsseln an Qwen und DeepSeek gesendet, damit sie antworten können. Details stehen in der [Datenschutzerklärung](../../privacy/de/).
 
@@ -306,7 +387,7 @@ Unter Einstellungen, Stimme und Antworten findest du außerdem:
 ## Wenn etwas nicht funktioniert {#trouble}
 
 **Die Fernbedienung reagiert nicht.**
-- Prüfe Einstellungen, Sprechen und Tasten, Fernbedienung. Steht dort „Noch nicht erlaubt“, ist der Tastenzugriff aus. Nach einem App-Update schaltet Android ihn manchmal aus. Schalte ihn wie unter „Schritt für Schritt installieren“ wieder ein.
+- Prüfe Einstellungen, Aufnahme starten, Fernbedienung und Tastatur. Steht dort „Noch nicht erlaubt“, ist der Tastenzugriff aus. Nach einem App-Update schaltet Android ihn manchmal aus. Schalte ihn wie unter „Schritt für Schritt installieren“ wieder ein.
 - Prüfe, ob die Fernbedienung in den Bluetooth-Einstellungen von Android verbunden ist.
 - Die Fernbedienung ist vielleicht gesperrt. Drück die Entsperrtaste (R1 beim Beispielprofil 8BitDo Micro). Ist der Bildschirm aus, drück sie zweimal.
 - Öffne die Seite Fernbedienung und drück die Taste. Zeigt der Bildschirm „nicht belegt“, hat die Taste keine Aktion: Nutze „Taste anlernen“.
@@ -316,9 +397,9 @@ Unter Einstellungen, Stimme und Antworten findest du außerdem:
 
 **Es kommt keine Antwort oder ein Fehler.**
 - Prüfe deine Internetverbindung.
-- Öffne Einstellungen, dann Schlüssel, und tippe auf „Prüfen“. Das Ergebnis sagt dir, ob ein Schlüssel falsch ist („401“), ob auf dem Konto kein Geld ist („402“) oder ob die Adresse nicht zur Region des Schlüssels passt (wieder „401“). Schlüssel und Adressen müssen aus derselben Region stammen.
+- Öffne Einstellungen, dann KI-Dienste, und tippe auf „Alle prüfen“. Das Ergebnis sagt dir, ob ein Schlüssel falsch ist („401“), ob auf dem Konto kein Geld ist („402“) oder ob die Adresse nicht zur Region des Schlüssels passt (wieder „401“). Schlüssel und Adressen müssen aus derselben Region stammen.
 - Stelle sicher, dass Qwen-Adresse und Schlüssel beide ausgefüllt sind.
-- Sieh dir die Karte Einrichtungsstatus auf dem Tab Einstellungen an.
+- Sieh dir die Karte Einrichtung auf dem Tab Einstellungen an.
 
 **Tonprobleme.**
 - Stell die Lautstärke des Telefons höher. Sag „lauter“.
@@ -333,6 +414,6 @@ Unter Einstellungen, Stimme und Antworten findest du außerdem:
 - Eröffne ein Issue: <https://github.com/[[repo]]/issues>
 - Oder schreib an [[contact]].
 
-Bitte sende keine API-Schlüssel. Bitte poste keine privaten Aufnahmen. Um uns zu helfen, kannst du das Protokoll schicken: Einstellungen, Hilfe und Feedback, „Protokoll teilen“. Das kurze Protokoll enthält keinen Gesprächstext, keine Namen und keine Nummern, und du siehst, was gesendet wird, bevor es das Telefon verlässt.
+Bitte sende keine API-Schlüssel. Bitte poste keine privaten Aufnahmen. Um uns zu helfen, kannst du das Protokoll schicken: Einstellungen, Hilfe, Problem melden („Protokoll teilen“). Das kurze Protokoll enthält keinen Gesprächstext, keine Namen und keine Nummern, und du siehst, was gesendet wird, bevor es das Telefon verlässt.
 
 Danke, dass du die Alpha-Version ausprobierst.

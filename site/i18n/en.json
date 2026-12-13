@@ -26,7 +26,10 @@
       "One button is enough. You can talk to the assistant with a single button on a remote (a fob), a switch, or a key: start a recording, stop, replay the answer. If the remote has more buttons, you can give each one a function. On any one button you can set up to six different actions: a short press and a long press, each as a single, a double or a triple press. You set this up on the screen, button by button, and the app can learn which button you pressed.",
       "Long conversations. A chat continues over many turns and keeps its context, so you can ask a follow-up question without repeating yourself.",
       "Documents. Add a text or Markdown document to a chat with the paperclip (from the clipboard, a file or the documents already on the phone), or with Share from another app. Then ask about it by voice. A document is stored once and can serve several chats. Answers are most accurate when it fits into the request whole (up to about 25,000 tokens); a larger one is read in parts.",
-      "Music. Play by artist, album or track. Pause, resume, next, previous, rewind and forward, louder and quieter. Save and play playlists. Ask what you listened to.",
+      "Music. Play by artist, album or track, from the phone's memory, an SD card or a USB drive. Pause, resume, next, previous, rewind and forward, louder and quieter. Save and play playlists. Ask what you listened to.",
+      "Chat templates. A template is a ready-made kind of chat with its own rules, such as a language lesson. The assistant leads the session, corrects your mistakes, reviews them when you finish, and remembers the frequent ones for the next lesson. A template is only a set of text files, with no program code. This build has a few built in, and you can load one from a zip file after a screen that shows what it asks for.",
+      "Voice and speed. A voice for each speech language and a speech speed from 0.7 to 1.3, also by voice (\"speak slower\"). Optional: a long answer starts to sound within seconds, while it is still being written. Settings are in clear groups, with one choice between Faster, Balanced and Cheaper.",
+      "Waiting. The waiting signals stop after a limit you choose, and a late answer comes as a notification and waits to be played. On a weak mobile connection your voice is sent compressed.",
       "Chats. Start a new chat, go back to the previous one, hear the topics of recent chats, find a chat by its topic and open it, and split a chat in two. On the screen you can also delete a chat, copy its brief summary, and start a new chat from any message.",
       "Timers and reminders, by time or by place. A reminder by place needs location permission.",
       "Notes and lists, such as a shopping list: add, read, cross out, clear.",
@@ -80,7 +83,7 @@
       "Open it. Android asks to allow installing apps from this source (your browser or file manager). Allow it for this install.",
       "Android Play Protect may warn that the app is unknown. This is expected for an app outside Google Play.",
       "Open Audio Agent. When it asks for the microphone and for notifications, allow them.",
-      "Enter your own keys: Settings, Keys. The button \"How to get keys\" in the app explains it. Then press \"Check\".",
+      "Enter your own keys: Settings, AI services. The button \"How to get keys\" in the app explains it. Then press \"Check\".",
       "Optional: compare the SHA-256 value in the table with the file you downloaded."
     ],
     "installText": "These are the short steps. The full guide explains every screen in plain words: how to get and enter your keys, how to turn on the remote control, and what to do when something does not work.",
@@ -152,7 +155,7 @@
       "Hear the answer read aloud.",
       "Ask again. You are back at step 2, in the same chat, and it keeps what was said."
     ],
-    "s1Det": "You can stop, replay or skip an answer, go back to earlier answers, or rephrase your question. Voice works in English, Russian and German (German is new, not yet proofread); screens also in Ukrainian, interface only. Light and dark themes, four text sizes and a black screen for driving.",
+    "s1Det": "You can stop, replay or skip an answer, go back to earlier answers, or rephrase your question. Voice works in English, Russian and German (German is new, not yet proofread); screens also in Ukrainian, interface only. A voice for each language and a speech speed. Light and dark themes, four text sizes and a black screen for driving.",
     "s2Label": "2 · Controls",
     "s2H": "One button can do six things.",
     "s2Lead": "Press it any way you can. Each kind of press can do something different, and you choose what.",
@@ -189,7 +192,8 @@
       "Find an old chat by its topic",
       "Split a chat in two",
       "Copy a short summary",
-      "Start a new chat, or go back"
+      "Start a new chat, or go back",
+      "Run a lesson from a template"
     ],
     "s3Mem": "Memory: it remembers what you told it",
     "s3Text": [
@@ -197,12 +201,14 @@
       "Find an old chat by its topic.",
       "Split a chat in two.",
       "Copy a short summary.",
-      "Start a new chat, or go back to the previous one."
+      "Start a new chat, or go back to the previous one.",
+      "Run a lesson from a chat template, with a review of your mistakes at the end."
     ],
     "s3TextHead": "Your chat, one long line. Along it you can:",
     "s3TextMem": "Memory: it remembers what you told it about yourself.",
     "s3TextEnd": "The line keeps going.",
-    "s3Det": "Add a document with the paperclip (clipboard, file, or one already stored) or with Share. Hear the topics of your recent chats. Memory: you can see, edit and delete everything it remembers, or switch it off.",
+    "s3Det": "Add a document with the paperclip (clipboard, file, or one already stored) or with Share. Hear the topics of your recent chats. Memory: you can see, edit and delete everything it remembers, or switch it off. Chat templates are ready-made kinds of chat with their own rules, such as a language lesson with a review of your mistakes at the end; they are plain text files, and you can load your own from a zip file.",
+    "s3Link": "How chat templates work",
     "s4Label": "4 · Everyday",
     "s4H": "Everyday things, in the same chat.",
     "s4Lead": "You don't switch apps or modes. Just say it.",
