@@ -36,8 +36,24 @@ Die App ist nicht bei Google Play. Du installierst sie aus einer Datei, einer AP
 1. Öffne auf deinem Telefon die Startseite dieser Website und nutze die Download-Schaltfläche. Die Datei wird unter Downloads gespeichert.
 2. Öffne die Datei. Das geht aus der Download-Meldung des Browsers oder aus der Dateien-App.
 3. Android sagt möglicherweise, dass dein Browser oder Dateimanager keine Apps installieren darf. Wähl die Option, es aus dieser Quelle zu erlauben, und geh dann zurück. Das ist eine einmalige Berechtigung für diese App.
-4. Android Play Protect warnt möglicherweise, dass die App unbekannt oder ungeprüft ist. Bei einer App außerhalb von Google Play ist das normal. Lies die Meldung. Wenn du das Risiko akzeptierst, wähl trotzdem installieren.
+4. Android Play Protect warnt möglicherweise, dass die App unbekannt oder ungeprüft ist. Bei einer App außerhalb von Google Play ist das normal. Lies die Meldung. Wenn du das Risiko akzeptierst, tippe auf „Weitere Details“ und dann auf „Trotzdem installieren“. Wenn die Installation blockiert ist und es diese Auswahl nicht gibt, lies unten „Wenn die Installation blockiert wird“.
 5. Warte auf „App installiert“ und wähle dann Öffnen. Auf dem Telefon heißt die App möglicherweise „Audio Agent“ oder „Audio Agent POC“.
+
+### Wenn die Installation blockiert wird
+
+Die Namen der Menüs hängen von deiner Android-Version und vom Hersteller des Telefons ab (bei Samsung von der One-UI-Version). Steht ein Name unten nicht auf deinem Bildschirm, such nach einem ähnlichen.
+
+**Play Protect meldet „Von Play Protect blockiert“ oder dass die App unbekannt ist.**
+- Tippe auf „Weitere Details“ und dann auf „Trotzdem installieren“. Der Link kann unter dem Text stehen: scroll nach unten.
+- Gibt es diese Auswahl nicht, kannst du Play Protect kurz ausschalten. Öffne Google Play, tippe auf dein Profilbild, dann auf Play Protect, dann auf das Zahnrad, und schalte „Apps mit Play Protect prüfen“ aus. Installiere die App. Schalte die Einstellung danach wieder ein. Lass sie nicht ausgeschaltet.
+
+**Samsung: Auto Blocker.** Der Auto Blocker blockiert Installationen von außerhalb der App-Stores. Du findest ihn unter Einstellungen, dann Sicherheit und Datenschutz, dann Auto Blocker; Name und Ort unterscheiden sich je nach One-UI-Version. Schalte ihn für die Installation aus und danach wieder ein. Möglicherweise kommt auch die einmalige Frage, ob Installationen aus dieser Quelle (dein Browser oder „Eigene Dateien“) erlaubt sind: erlaube es, wie in Schritt 3.
+
+**„App nicht installiert“ oder ein Paketkonflikt.** Meist ist schon ein anderer Build mit demselben Namen, aber einer anderen Signatur auf dem Telefon, zum Beispiel ein Test-Build. Der alte muss zuerst deinstalliert werden, und seine Daten verschwinden mit ihm: Chats, Notizen, Erinnerungen, Playlists, Einstellungen und Schlüssel. Der einzige Export, den diese Anleitung beschreibt, ist „Alle exportieren“ für Fernbedienungsprofile (Einstellungen, Fernbedienung und Tastatur); eine Sicherung der Chats ist hier nicht beschrieben. Wenn dir die Daten dieses Builds wichtig sind, deinstalliere noch nicht: sichere, was du kannst, schreib deine API-Schlüssel woanders auf und frag uns zuerst (siehe „Wo du Probleme meldest“). Deinstalliere erst, wenn du sicher bist.
+
+**Die Datei prüfen.** Die Download-Seite und die Liste der Releases nennen den SHA-256 jedes Builds. Zum Vergleichen berechnest du den SHA-256 der heruntergeladenen Datei (am Computer: „certutil -hashfile Datei SHA256“ unter Windows, „sha256sum Datei“ unter Linux, „shasum -a 256 Datei“ am Mac) und vergleichst ihn Zeichen für Zeichen mit dem Wert auf der Seite. Weicht er ab, lösch die Datei und lad sie neu herunter.
+
+**Mit TalkBack.** Die Schaltfläche „Trotzdem installieren“ liegt unter „Weitere Details“. Erkunde den Bildschirm durch Berühren oder wische nach rechts, bis du sie hörst. In den Samsung-Einstellungen findest du eine Einstellung nach ihrem Namen über das Suchfeld oben. Schalte nach der Installation wieder ein, was du ausgeschaltet hast.
 ### Erster Start und Berechtigungen
 
 Der erste Bildschirm erklärt zwei Berechtigungen. Erlaube sie.
@@ -116,8 +132,8 @@ Um ein neues Gespräch zu beginnen, sag „neuer Chat“.
 
 ### Sprachen
 
-- Die Bildschirme gibt es auf Englisch, Russisch, Deutsch und Ukrainisch: wie das Telefon, oder wie in Einstellungen, Sprachen gewählt.
-- Die Sprachbedienung (Befehle, gesprochene Sätze, Hilfe) funktioniert auf Englisch, Russisch und Deutsch. Deutsch ist neu und noch nicht von einer muttersprachlichen Person Korrektur gelesen.
+- Die Bildschirme gibt es auf Englisch, Russisch, Deutsch, Spanisch und Ukrainisch: wie das Telefon, oder wie in Einstellungen, Sprachen gewählt.
+- Die Sprachbedienung (Befehle, gesprochene Sätze, Hilfe) funktioniert auf Englisch, Russisch, Deutsch und Spanisch. Deutsch und Spanisch sind neu und noch nicht von einer muttersprachlichen Person Korrektur gelesen.
 - Ukrainisch ist nur die Oberfläche. Die App versteht und spricht kein Ukrainisch, weil der Sprachanbieter es nicht unterstützt. Bei ukrainischem Bildschirm sind gesprochene Sätze und Hilfe auf Russisch.
 - Auf derselben Seite (Einstellungen, Sprachen) wählst du „Sprachbefehle: Hauptsprache“ (voreingestellt „Wie der Bildschirm“; Russisch bei ukrainischem Bildschirm) und, wenn du willst, „Sprachbefehle: zweite Sprache“. Kurze Befehle laufen nur in diesen Sprachen sofort. Ein Satz in einer anderen Sprache geht an das KI-Modell.
 
@@ -175,7 +191,7 @@ Siehe „Optional: die Ein/Aus-Taste“ oben.
 ## Was du sagen und was du drücken kannst {#say}
 
 Es gibt zwei Arten der Bedienung, und die zweite ist freiwillig.
-- Sprachbefehle: Du sagst sie einfach. Nichts einzurichten. Du kannst normal sprechen, die genauen Worte sind nicht so wichtig. Nutze Englisch, Russisch oder Deutsch; kurze Befehle laufen nur in deinen Befehlssprachen sofort (siehe „Sprachen“).
+- Sprachbefehle: Du sagst sie einfach. Nichts einzurichten. Du kannst normal sprechen, die genauen Worte sind nicht so wichtig. Nutze Englisch, Russisch, Deutsch oder Spanisch; kurze Befehle laufen nur in deinen Befehlssprachen sofort (siehe „Sprachen“).
 - Tasten: Aktionen, die du einer Taste einer Fernbedienung, einer Tastaturtaste oder der Taste auf dem Bildschirm geben kannst. Du kannst sie vergeben, musst aber nicht. Jede gibt es auch als gesprochenen Satz oder Schaltfläche auf dem Bildschirm, eine Taste und deine Stimme genügen also.
 
 Kurze Befehle wie Pause, nächstes Lied oder die Uhrzeit wirken sofort, ohne das KI-Modell. Ein Satz zählt als kurz, wenn die Aufnahme bis etwa 4,5 Sekunden dauert oder höchstens 8 Wörter hat und der ganze Satz zu einem Befehl passt. Ein Timer in anderer Formulierung oder mit Korrektur („stell einen Timer auf zehn, nein, auf fünfzehn Minuten“) geht über das Modell. Direkt nach der Suche in früheren Chats wirken auch kurze Sätze wie „zeig mehr Ergebnisse“, „die vorherigen Ergebnisse“, „lies die Ergebnisse noch einmal vor“ und „öffne den zweiten“ sofort. Kurze Bitten wie Wetter, Uhrzeit oder Timer werden als Befehle markiert und nach einem Tag aus dem Chat gelöscht. Um eine zu behalten, füge „und speichere das im Chat“ hinzu. Ein Satz, den das Telefon nicht als Befehl erkennt, geht nicht verloren: Er geht von selbst an das KI-Modell (LLM). Solche Anfragen dauern ein paar Sekunden.
@@ -386,7 +402,7 @@ Lade nur Vorlagen von Menschen, denen du vertraust. Eine Vorlage kann keinen Cod
 
 **Gespeicherte Orte.** Tippe unter Einstellungen, dann Gespeicherte Orte auf „Ort hinzufügen“. Gib ihm einen Namen wie „Zuhause“, „Arbeit“ oder „Arzt“. Du kannst weitere Namen, eine Adresse oder Koordinaten hinzufügen oder auf „Mein aktueller Standort“ tippen. Dann sag „bring mich zum Arzt“, und die Karten-App öffnet sich mit der Route. Du kannst auch „merk dir diesen Ort als Ferienhaus“ sagen, wenn du dort bist.
 
-**Designs.** Unter Einstellungen, dann Sprachen wählst du die Bildschirmsprache (Englisch, Russisch, Deutsch, Ukrainisch oder „Systemstandard“; siehe „Sprachen“) und die Sprachen für Sprachbefehle. Unter Einstellungen, dann Bildschirm wählst du das Design (Hell, Dunkel oder Wie das System) und die Textgröße.
+**Designs.** Unter Einstellungen, dann Sprachen wählst du die Bildschirmsprache (Englisch, Russisch, Deutsch, Spanisch, Ukrainisch oder „Systemstandard“; siehe „Sprachen“) und die Sprachen für Sprachbefehle. Unter Einstellungen, dann Bildschirm wählst du das Design (Hell, Dunkel oder Wie das System) und die Textgröße.
 
 **Schwarzer Bildschirm.** Unter Einstellungen, Aufnahme starten zeigt die Zeile „Schwarzer Bildschirm zum Fahren“ einen völlig schwarzen, dunklen Bildschirm, der Berührungen ignoriert und eingeschaltet bleibt. Er ist fürs Autofahren gedacht, damit der Bildschirm nicht aufleuchtet. Zum Verlassen drückst du Zurück oder Esc auf einer angeschlossenen Tastatur oder die Ein/Aus-Taste.
 
@@ -399,6 +415,8 @@ Lade nur Vorlagen von Menschen, denen du vertraust. Eine Vorlage kann keinen Cod
 **Deinstallieren.** Öffne die Android-Einstellungen, dann Apps, wähle die App und tippe auf Deinstallieren. Damit wird alles auf dem Telefon gelöscht: Chats, Einstellungen, Schlüssel und Fernbedienungsprofile. Wenn du deine Profile behalten willst, nutze zuerst „Alle exportieren“ und speichere die Datei an einem sicheren Ort.
 
 ## Wenn etwas nicht funktioniert {#trouble}
+
+**Die App lässt sich nicht installieren.** Lies „Wenn die Installation blockiert wird“ unter „Schritt für Schritt installieren“: Play Protect, Samsung Auto Blocker, „App nicht installiert“ und die Datei prüfen.
 
 **Die Fernbedienung reagiert nicht.**
 - Prüfe Einstellungen, Aufnahme starten, Fernbedienung und Tastatur. Steht dort „Noch nicht erlaubt“, ist der Tastenzugriff aus. Nach einem App-Update schaltet Android ihn manchmal aus. Schalte ihn wie unter „Schritt für Schritt installieren“ wieder ein.

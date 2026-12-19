@@ -33,6 +33,14 @@ Requires Android 12 or newer. The app is not in Google Play.
 2. Open the file on the phone. Android asks to allow installing apps from that source (your browser or file manager): allow it for this install. Play Protect may warn that the app is unknown; that is expected for an app outside Google Play.
 3. Open Audio Agent, read the first screens (they explain each permission) and enter your own API keys in Settings.
 
+If the install is blocked (menu names depend on your Android and, on Samsung, One UI version):
+
+- Play Protect ("Blocked by Play Protect" or an unknown app): tap "More details", then "Install anyway"; the link may be below, scroll down. If there is no such choice: in Google Play tap your profile picture, then Play Protect, the gear icon, switch off "Scan apps with Play Protect", install, and switch it on again afterwards.
+- Samsung: Auto Blocker (Settings, Security and privacy, Auto Blocker) blocks installs from outside the stores. Switch it off for the install and on again after it. Also allow installing from this source (your browser or My Files) when asked.
+- "App not installed" or a package conflict: another build with the same name but a different signature (for example a test build) is on the phone. It has to be uninstalled first and its data goes with it (chats, notes, reminders, settings, keys); the guide describes only the export of remote profiles. Do not uninstall before you have saved what matters.
+- Check the file: compare the SHA-256 of the downloaded file (Windows: "certutil -hashfile file SHA256"; Linux: "sha256sum file"; Mac: "shasum -a 256 file") with the value on the page.
+- With TalkBack: "Install anyway" is under "More details"; explore by touch or swipe right until you hear it. Samsung settings can be searched by name.
+
 Step by step, for beginners: the [user guide](https://nnpopov.github.io/audio_agent/guide/) ([по-русски](https://nnpopov.github.io/audio_agent/guide/ru/), [Deutsch](https://nnpopov.github.io/audio_agent/guide/de/), [Español](https://nnpopov.github.io/audio_agent/guide/es/), [українською](https://nnpopov.github.io/audio_agent/guide/uk/)).
 
 ## You need your own keys

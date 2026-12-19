@@ -35,6 +35,14 @@ Requiere Android 12 o más reciente. La app no está en Google Play.
 2. Abre el archivo en el móvil. Android pregunta si permites instalar apps desde esa fuente (tu navegador o gestor de archivos): permítelo para esta instalación. Play Protect puede avisar de que la app es desconocida; es lo esperable en una app que no está en Google Play.
 3. Abre Audio Agent, lee las primeras pantallas (explican cada permiso) e introduce tus propias claves de API en Ajustes.
 
+Si la instalación se bloquea (los nombres de los menús dependen de tu versión de Android y, en Samsung, de One UI):
+
+- Play Protect («Bloqueada por Play Protect» o app desconocida): toca «Más detalles» y después «Instalar de todos modos»; el enlace puede estar más abajo, desplázate. Si no aparece esa opción: en Google Play toca tu foto de perfil, después Play Protect y el engranaje, desactiva «Analizar aplicaciones con Play Protect», instala y vuelve a activarlo después.
+- Samsung: Auto Blocker (Ajustes, Seguridad y privacidad, Auto Blocker) bloquea las instalaciones que no vienen de las tiendas. Desactívalo para la instalación y vuelve a activarlo después. Cuando lo pregunte, permite también instalar desde este origen (tu navegador o Mis archivos).
+- «Aplicación no instalada» o conflicto de paquetes: en el móvil ya hay otra compilación con el mismo nombre pero con otra firma (por ejemplo una de prueba). Hay que desinstalarla primero y sus datos se van con ella (chats, notas, recordatorios, ajustes, claves); la guía solo describe la exportación de los perfiles del mando. No desinstales antes de guardar lo que te importe.
+- Comprobar el archivo: compara el SHA-256 del archivo descargado (Windows: «certutil -hashfile archivo SHA256»; Linux: «sha256sum archivo»; Mac: «shasum -a 256 archivo») con el valor de la página.
+- Con TalkBack: «Instalar de todos modos» está debajo de «Más detalles»; explora con el tacto o desliza a la derecha hasta oírlo. Los ajustes de Samsung se pueden buscar por su nombre.
+
 Paso a paso, para quien empieza: la [guía de usuario](https://nnpopov.github.io/audio_agent/guide/es/) ([in English](https://nnpopov.github.io/audio_agent/guide/en/), [по-русски](https://nnpopov.github.io/audio_agent/guide/ru/), [Deutsch](https://nnpopov.github.io/audio_agent/guide/de/), [українською](https://nnpopov.github.io/audio_agent/guide/uk/)).
 
 ## Necesitas tus propias claves

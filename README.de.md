@@ -35,6 +35,14 @@ Erfordert Android 12 oder neuer. Die App ist nicht bei Google Play.
 2. Öffne die Datei auf dem Telefon. Android fragt, ob das Installieren von Apps aus dieser Quelle (deinem Browser oder Dateimanager) erlaubt sein soll: Erlaube es für diese Installation. Play Protect kann warnen, dass die App unbekannt ist; das ist bei einer App außerhalb von Google Play zu erwarten.
 3. Öffne Audio Agent, lies die ersten Bildschirme (sie erklären jede Berechtigung) und gib in den Einstellungen deine eigenen API-Schlüssel ein.
 
+Wenn die Installation blockiert wird (die Namen der Menüs hängen von deiner Android-Version und bei Samsung von One UI ab):
+
+- Play Protect („Von Play Protect blockiert“ oder unbekannte App): tippe auf „Weitere Details“, dann auf „Trotzdem installieren“; der Link kann weiter unten stehen, scroll nach unten. Gibt es diese Auswahl nicht: tippe in Google Play auf dein Profilbild, dann auf Play Protect und das Zahnrad, schalte „Apps mit Play Protect prüfen“ aus, installiere und schalte es danach wieder ein.
+- Samsung: Der Auto Blocker (Einstellungen, Sicherheit und Datenschutz, Auto Blocker) blockiert Installationen von außerhalb der Stores. Schalte ihn für die Installation aus und danach wieder ein. Erlaube auf Nachfrage auch das Installieren aus dieser Quelle (dein Browser oder „Eigene Dateien“).
+- „App nicht installiert“ oder ein Paketkonflikt: Auf dem Telefon ist schon ein anderer Build mit demselben Namen, aber anderer Signatur (zum Beispiel ein Test-Build). Er muss zuerst deinstalliert werden, und seine Daten verschwinden mit ihm (Chats, Notizen, Erinnerungen, Einstellungen, Schlüssel); die Anleitung beschreibt nur den Export der Fernbedienungsprofile. Deinstalliere nicht, bevor du gesichert hast, was dir wichtig ist.
+- Die Datei prüfen: Vergleiche den SHA-256 der heruntergeladenen Datei (Windows: „certutil -hashfile Datei SHA256“; Linux: „sha256sum Datei“; Mac: „shasum -a 256 Datei“) mit dem Wert auf der Seite.
+- Mit TalkBack: „Trotzdem installieren“ liegt unter „Weitere Details“; erkunde durch Berühren oder wische nach rechts, bis du es hörst. Samsung-Einstellungen kannst du nach Namen suchen.
+
 Schritt für Schritt, für Einsteiger: die [Anleitung](https://nnpopov.github.io/audio_agent/guide/de/) ([in English](https://nnpopov.github.io/audio_agent/guide/en/), [по-русски](https://nnpopov.github.io/audio_agent/guide/ru/), [Español](https://nnpopov.github.io/audio_agent/guide/es/), [українською](https://nnpopov.github.io/audio_agent/guide/uk/)).
 
 ## Du brauchst eigene Schlüssel

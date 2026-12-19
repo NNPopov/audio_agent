@@ -36,8 +36,24 @@ La aplicación no está en Google Play. La instalas desde un archivo, un APK.
 1. En tu móvil, abre la página de inicio de esta web y usa el botón de descarga. El archivo se guarda en Descargas.
 2. Abre el archivo. Puedes hacerlo desde el aviso de descarga del navegador o desde la aplicación Archivos.
 3. Android puede decir que tu navegador o tu gestor de archivos no tiene permiso para instalar aplicaciones. Elige la opción de permitirlo desde este origen y vuelve atrás. Es un permiso único para esa aplicación.
-4. Android Play Protect puede avisar de que la aplicación es desconocida o no está comprobada. Es normal en una aplicación de fuera de Google Play. Lee el aviso. Si aceptas el riesgo, elige instalar de todos modos.
+4. Android Play Protect puede avisar de que la aplicación es desconocida o no está comprobada. Es normal en una aplicación de fuera de Google Play. Lee el aviso. Si aceptas el riesgo, toca «Más detalles» y después «Instalar de todos modos». Si la instalación está bloqueada y no aparece esa opción, consulta abajo «Si la instalación se bloquea».
 5. Espera a que diga «Aplicación instalada» y elige Abrir. En el móvil la aplicación puede llamarse «Audio Agent» o «Audio Agent POC».
+
+### Si la instalación se bloquea
+
+Los nombres de los menús dependen de tu versión de Android y del fabricante del móvil (en Samsung, de la versión de One UI). Si un nombre de los de abajo no está en tu pantalla, busca uno parecido.
+
+**Play Protect dice «Bloqueada por Play Protect» o que la aplicación es desconocida.**
+- Toca «Más detalles» y después «Instalar de todos modos». El enlace puede estar debajo del texto: desplázate hacia abajo.
+- Si no aparece esa opción, puedes desactivar Play Protect un momento. Abre Google Play, toca tu foto de perfil, después Play Protect, después el icono del engranaje y desactiva «Analizar aplicaciones con Play Protect». Instala la aplicación. Después vuelve a activar el ajuste. No lo dejes desactivado.
+
+**Samsung: Auto Blocker.** Auto Blocker bloquea las instalaciones que no vienen de las tiendas de aplicaciones. Está en Ajustes, luego Seguridad y privacidad, luego Auto Blocker; el nombre y el lugar cambian según la versión de One UI. Desactívalo para la instalación y vuelve a activarlo después. También puede salir la pregunta única de si permites instalar desde este origen (tu navegador o Mis archivos): permítelo, como en el paso 3.
+
+**«Aplicación no instalada» o un conflicto de paquetes.** Normalmente significa que en el móvil ya hay otra compilación con el mismo nombre pero con otra firma, por ejemplo una de prueba. Hay que desinstalar primero la antigua, y sus datos se van con ella: chats, notas, recordatorios, listas de reproducción, ajustes y claves. La única exportación que describe esta guía es «Exportar todo» para los perfiles del mando (Ajustes, Mando y teclado); aquí no se describe ninguna copia de seguridad de los chats. Si los datos de esa compilación te importan, no desinstales todavía: guarda lo que puedas, apunta tus claves de API en otro sitio y pregúntanos antes (consulta «Dónde informar de los problemas»). Desinstala solo cuando estés seguro.
+
+**Comprobar el archivo.** La página de descarga y la lista de versiones muestran el SHA-256 de cada compilación. Para compararlo, calcula el SHA-256 del archivo descargado (en un ordenador: «certutil -hashfile archivo SHA256» en Windows, «sha256sum archivo» en Linux, «shasum -a 256 archivo» en Mac) y compáralo carácter por carácter con el valor de la página. Si no coinciden, borra el archivo y descárgalo de nuevo.
+
+**Con TalkBack.** El botón «Instalar de todos modos» está debajo de «Más detalles». Explora la pantalla con el tacto o desliza a la derecha hasta oírlo. En los ajustes de Samsung puedes buscar un ajuste por su nombre con el campo de búsqueda de arriba. Después de instalar, vuelve a activar lo que hayas desactivado.
 ### Primer inicio y permisos
 
 La primera pantalla explica dos permisos. Permítelos.
@@ -399,6 +415,8 @@ Carga solo plantillas de personas de confianza. Una plantilla no puede ejecutar 
 **Desinstalar.** Abre los ajustes de Android, luego Aplicaciones, elige la aplicación y toca Desinstalar. Esto borra todo lo que hay en el móvil: chats, ajustes, claves y perfiles de mando. Si quieres conservar tus perfiles de mando, usa antes «Exportar todo» y guarda el archivo en un lugar seguro.
 
 ## Cuando algo no funciona {#trouble}
+
+**La aplicación no se instala.** Consulta «Si la instalación se bloquea» en «Instalar paso a paso»: Play Protect, Auto Blocker de Samsung, «Aplicación no instalada» y comprobar el archivo.
 
 **El mando no reacciona.**
 - Mira Ajustes, Cómo iniciar la grabación, Mando y teclado. Si dice «No permitido» (o «Acceso a los botones no permitido»), el acceso a los botones está desactivado. Tras actualizar la aplicación, Android a veces lo desactiva. Actívalo de nuevo como se describe en «Instalar paso a paso».

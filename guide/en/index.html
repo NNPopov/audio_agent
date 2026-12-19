@@ -58,9 +58,20 @@
 <li>On your phone, open the home page of this site and use the download button. The file is saved in your Downloads.</li>
 <li>Open the file. You can do this from the browser&#39;s download message or from the Files app.</li>
 <li>Android may say that your browser or file manager is not allowed to install apps. Choose the option to allow it from this source, then go back. This is a one-time permission for that app.</li>
-<li>Android Play Protect may warn that the app is unknown or not checked. This is normal for an app outside Google Play. Read the message. If you accept the risk, choose to install anyway.</li>
+<li>Android Play Protect may warn that the app is unknown or not checked. This is normal for an app outside Google Play. Read the message. If you accept the risk, tap &quot;More details&quot;, then &quot;Install anyway&quot;. If the install is blocked and there is no such choice, see &quot;If the install is blocked&quot; below.</li>
 <li>Wait for &quot;App installed&quot;, then choose Open. On the phone the app may be called &quot;Audio Agent&quot; or &quot;Audio Agent POC&quot;.</li>
 </ol>
+<h3>If the install is blocked</h3>
+<p>Menu names depend on your Android version and on the phone maker (on Samsung, on the One UI version). If a name below is not on your screen, look for one that is close to it.</p>
+<p><strong>Play Protect says &quot;Blocked by Play Protect&quot; or that the app is unknown.</strong></p>
+<ul>
+<li>Tap &quot;More details&quot;, then &quot;Install anyway&quot;. The link may be below the text: scroll down.</li>
+<li>If there is no such choice, you can switch Play Protect off for a moment. Open Google Play, tap your profile picture, then Play Protect, then the gear icon, and switch off &quot;Scan apps with Play Protect&quot;. Install the app. Then switch the setting on again. Do not leave it off.</li>
+</ul>
+<p><strong>Samsung: Auto Blocker.</strong> Auto Blocker blocks installs from outside the stores. It is in Settings, then Security and privacy, then Auto Blocker; the name and the place vary by One UI version. Switch it off for the install and switch it on again afterwards. You may also see the one-time question to allow installing from this source (your browser or My Files): allow it, as in step 3.</p>
+<p><strong>&quot;App not installed&quot;, or a package conflict.</strong> This usually means that another build with the same name but a different signature is already on the phone, for example a test build. The old one must be uninstalled first, and its data goes with it: chats, notes, reminders, playlists, settings and keys. The only export this guide describes is &quot;Export all&quot; for remote profiles (Settings, Remote and keyboard); there is no backup of chats described here. If the data of that build matters to you, do not uninstall yet: save what you can, write down your API keys elsewhere, and ask us first (see &quot;Where to report problems&quot;). Uninstall only when you are sure.</p>
+<p><strong>Check the file.</strong> The download page and the release list show the SHA-256 of every build. To compare, calculate the SHA-256 of the file you downloaded (on a computer: &quot;certutil -hashfile file SHA256&quot; in Windows, &quot;sha256sum file&quot; on Linux, &quot;shasum -a 256 file&quot; on a Mac) and compare it with the value on the page, character by character. If they differ, delete the file and download it again.</p>
+<p><strong>With TalkBack.</strong> The button &quot;Install anyway&quot; is under &quot;More details&quot;. Explore the screen by touch, or swipe right until you hear it. In Samsung settings you can find a setting by name with the search field at the top of the Settings screen. After the install, switch back on whatever you switched off.</p>
 <h3>First start and permissions</h3>
 <p>The first screen explains two permissions. Allow them.</p>
 <ul>
@@ -127,8 +138,8 @@
 <p>To start a fresh conversation, say &quot;new chat&quot;.</p>
 <h3>Languages</h3>
 <ul>
-<li>The screens are in English, Russian, German or Ukrainian: like the phone, or as chosen in Settings, Languages.</li>
-<li>Voice (commands, spoken phrases, help) works in English, Russian and German. German is new and has not yet been proofread by a native-level reader.</li>
+<li>The screens are in English, Russian, German, Spanish or Ukrainian: like the phone, or as chosen in Settings, Languages.</li>
+<li>Voice (commands, spoken phrases, help) works in English, Russian, German and Spanish. German and Spanish are new and have not yet been proofread by a native-level reader.</li>
 <li>Ukrainian is the interface only. The app does not understand or speak Ukrainian, because the speech provider does not support it. With a Ukrainian screen, spoken phrases and help are in Russian.</li>
 <li>On the same page (Settings, Languages) you choose &quot;Voice commands: primary language&quot; (by default &quot;Same as the screen&quot;; Russian when the screen is Ukrainian) and, if you wish, &quot;Voice commands: second language&quot;. Short commands run at once only in these languages. A phrase in another language goes to the AI model.</li>
 </ul>
@@ -172,7 +183,7 @@
 <h2 id="say">What you can say and what you can press</h2>
 <p>There are two kinds of controls, and the second is optional.</p>
 <ul>
-<li>Voice commands: you just say them. Nothing to set up. You can speak normally, the exact words do not matter much. Use English, Russian or German; short commands run at once only in your command languages (see &quot;Languages&quot;).</li>
+<li>Voice commands: you just say them. Nothing to set up. You can speak normally, the exact words do not matter much. Use English, Russian, German or Spanish; short commands run at once only in your command languages (see &quot;Languages&quot;).</li>
 <li>Buttons: actions that you can give to a button of a remote, a keyboard key or the on-screen button. You may give them, or not. Each of them also has a voice phrase or a button on the screen, so one button and your voice are enough.</li>
 </ul>
 <p>Short commands such as pause, next track or the time work at once, without the AI model. A phrase counts as short when the recording lasts up to about 4.5 seconds or has at most 8 words, and the whole phrase matches a command. A timer set in any other wording, or with a correction (&quot;set a timer for ten, no, for fifteen minutes&quot;), goes through the model. Right after you search past chats, short phrases such as &quot;show more&quot;, &quot;previous results&quot;, &quot;read the results again&quot; and &quot;open the second one&quot; also work at once. Short requests such as the weather, the time or a timer are marked as commands and deleted from the chat after a day. To keep one, add &quot;and put this in the chat&quot;. A phrase the phone does not recognise as a command is not lost: it goes to the AI model (LLM) on its own. Such requests take a few seconds.</p>
@@ -363,13 +374,14 @@
 <p>Load only templates from people you trust. A template cannot run code, but its text steers the assistant.</p>
 <h2 id="places">Saved places, themes and the black screen</h2>
 <p><strong>Saved places.</strong> In Settings, then Saved places, tap &quot;Add place&quot;. Give it a name such as &quot;home&quot;, &quot;work&quot; or &quot;doctor&quot;. You can add other names for it, an address or coordinates, or tap &quot;My location now&quot;. Then say &quot;take me to the doctor&quot; and the maps app opens with the route. You can also say &quot;remember this place as cottage&quot; when you are there.</p>
-<p><strong>Themes.</strong> In Settings, then Languages, you can choose the screen language (English, Russian, German, Ukrainian, or &quot;System default&quot;; see &quot;Languages&quot;) and the voice command languages. In Settings, then Screen, you choose the theme (Light, Dark, or Like the system) and the text size.</p>
+<p><strong>Themes.</strong> In Settings, then Languages, you can choose the screen language (English, Russian, German, Spanish, Ukrainian, or &quot;System default&quot;; see &quot;Languages&quot;) and the voice command languages. In Settings, then Screen, you choose the theme (Light, Dark, or Like the system) and the text size.</p>
 <p><strong>Black screen.</strong> In Settings, How to start recording, the row &quot;Black screen for driving&quot; shows a fully black, dim screen that ignores touches and stays on. It is meant for driving, so the screen does not light up. To leave it, press Back or Esc on a connected keyboard, or press the power button.</p>
 <h2 id="update">Updating, uninstalling and your data</h2>
 <p><strong>Updating.</strong> The home page lists the builds. Versions are numbered like 0.2.0-alpha.1, then 0.2.0-alpha.2, and so on. The site keeps only the newest builds. To update, download the newest APK and install it over the old one, the same way as the first time. Your chats, settings and remote profiles stay. Android does not accept an older build over a newer one. The version of your app is in Settings, then Help, About. If you used the floating record button before 0.2.0-alpha.7, switch on &quot;Floating record button&quot; once in Android&#39;s accessibility settings.</p>
 <p><strong>Where your data lives.</strong> Chats, notes, reminders, playlists, settings and keys are stored on your phone only. The project has no server and no account. Your voice and your requests are sent to Qwen and DeepSeek with your own keys, so that they can answer. Read the <a href="../../privacy/en/">privacy policy</a> for details.</p>
 <p><strong>Uninstalling.</strong> Open Android Settings, then Apps, choose the app and tap Uninstall. This erases everything on the phone: chats, settings, keys and remote profiles. If you want to keep your remote profiles, use &quot;Export all&quot; first and save the file somewhere safe.</p>
 <h2 id="trouble">When something does not work</h2>
+<p><strong>The app will not install.</strong> See &quot;If the install is blocked&quot; in &quot;Install step by step&quot;: Play Protect, Samsung Auto Blocker, &quot;App not installed&quot; and checking the file.</p>
 <p><strong>The remote does not react.</strong></p>
 <ul>
 <li>Check Settings, How to start recording, Remote and keyboard. If it says &quot;Not allowed yet&quot;, button access is off. After an app update Android sometimes turns it off. Turn it on again as described in &quot;Install step by step&quot;.</li>
