@@ -83,6 +83,8 @@ Las frases valen en los idiomas de comandos de la plantilla (la pantalla de carg
 **Se ejecuta al instante, sin el modelo.**
 - Siempre dentro de una clase: "nuevo chat", "chat anterior", "lee los temas de los últimos chats", "repite", "lee la respuesta anterior", "salta la respuesta", "para", "voy a reformular la pregunta", "sube el volumen", "baja el volumen", "habla más despacio", "habla más rápido", además de sí o no a una pregunta de la aplicación.
 
+**En una clase en vivo** (compilación completa, una plantilla que permite En vivo; consulta la guía, «Clase en vivo»). La tecla de hablar sujeta el micrófono: mantén pulsada y habla, suelta para oír la respuesta. «Para» (el botón de parar) termina la clase, «repite» (el botón de repetir) reproduce de nuevo la última respuesta, «nuevo chat» la termina y abre un chat nuevo. En una clase en vivo no se lee ningún comando de voz, porque todo lo que dices va a la clase; por eso «habla más despacio» y «habla más rápido» no funcionan allí: usa el botón de velocidad.
+
 **A través del modelo.** Todo lo demás que la plantilla permita, por ejemplo la música en una plantilla con el grupo Música. El modelo sabe que el resto no está disponible aquí.
 
 ## La respuesta {#answer}

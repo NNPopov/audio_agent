@@ -82,6 +82,8 @@ A chat made from a chat template (see the [user guide](../../guide/en/), "Chat t
 - "Exit chat." Also "close the chat" and "leave this chat". The speech stops, the lesson is kept, and a new ordinary chat opens. After a pause or "and" the next request runs in the new chat: "exit chat and find the chat about logging". In an ordinary chat these phrases are ordinary requests.
 - Finish the lesson (the review): "finish the lesson" or "end the lesson" in the test lesson and the English template, and the general phrases "finish", "end this chat", "wrap up", "review my mistakes", "let's finish" in a template that has a review. The review is written into the chat and read aloud, then a new ordinary chat opens. Nothing new since the last review: the app says so.
 
+**In a live lesson** (full build, a template that allows Live; see the guide, "Live lesson"). The talk key holds the microphone: hold and speak, let go to hear the reply. "Stop" (the stop button) ends the lesson, "repeat" (the repeat button) plays the last reply again, "new chat" ends it and opens a new chat. No spoken command is read in a live lesson, because everything you say goes to the lesson, so "speak slower" and "speak faster" do not work there: use the speed button.
+
 **Through the model.** Everything else that the template allows, for example music in a template that has the music group. The model is told that the rest is not available here.
 
 ## The answer {#answer}

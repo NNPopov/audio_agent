@@ -279,6 +279,10 @@ Auf dem Bildschirm: Tippe auf einen Chat in der Liste, um ihn zu öffnen. Halte 
 
 Du kannst den offenen Chat auch per Stimme löschen: „lösche diesen Chat“. Die App fragt zuerst; antworte „ja, löschen“ oder „nein“. Ein gelöschter Chat bleibt 7 Tage im Papierkorb: Sag „stell den Chat wieder her“ oder nutze die Zeile „Papierkorb“ am Ende der Chatliste.
 
+### Ein neuer Chat nach einer Pause
+
+Unter Einstellungen, Gedächtnis gibt es zwei Zeilen: „Neuer Chat nach einer Pause“ (Nie, 30 Minuten, 2 Stunden oder 6 Stunden; Standard ist Nie) und „Neuer Lektions-Chat nach einer Pause“ (Nie, 15 Minuten, 30 Minuten, 1 Stunde oder 2 Stunden; Standard sind 30 Minuten). War der offene Chat länger still als die Wahl, landet deine nächste Anfrage in einem neuen Chat, und der alte bleibt in der Liste. Die App sagt das zuerst mit eigenen Worten („New chat: the pause was about 2 hours.“ oder „New chat: the lesson is finished.“), ohne den alten Chat zu nennen. Ein Chat, den du von Hand aus der Liste öffnest, zählt seine Pause ab dem Moment des Öffnens, und eine beendete Stunde, die du von Hand öffnest, geht in diesem Chat weiter. Der Titel, den die App einem Chat beim Schließen gibt, besteht jetzt aus wenigen Wörtern, die das Thema nennen; ein Titel, den du selbst vergeben hast, wird nie geändert.
+
 ### Gedächtnis
 
 Der Assistent kann kurze Fakten über dich zwischen Chats behalten. Unter Einstellungen, Gedächtnis sind sie nach Thema aufgelistet; du kannst sie ändern oder löschen oder das Gedächtnis ausschalten. Per Stimme: „was weißt du über mich“, „vergiss alles über Autos“. Halte einen Chat gedrückt und wähle „Themen…“, um seine Themen zu sehen oder festzulegen. Die Option „Frühere Chats nach Thema in einem neuen Chat“ ist standardmäßig aus.
@@ -297,7 +301,7 @@ Unter der Überschrift „Stimme“ wählst du eine Stimme für jede Sprache der
 Die gestreamte Antwort steht auf der Seite „Ausführlich“, unter der Überschrift „Antwort“, der Schalter „Gestreamte Antwort“. Er ist standardmäßig aus und funktioniert mit dem neueren Sprachmodell. Eine lange Antwort beginnt dann nach wenigen Sekunden zu klingen, während sie noch geschrieben wird. Stopp, eine neue Aufnahme, „Antwort überspringen“ und Pause funktionieren wie bisher, und „Wiederholen“ spielt die gespeicherte Antwort. Kommt der Ton langsamer an, als er abgespielt wird, wartet der Player auf eine Reserve von einigen Sekunden („Sprachreserve bei langsamer Verbindung“, standardmäßig an), und der Chat zeigt „Warte auf die Sprache…“.
 
 Auf der Seite „Ausführlich“ findest du außerdem:
-- „Erkennung“: Streaming (kürzeste Wartezeit, kostet etwa 2,6-mal mehr), in Teilen (Standard) oder ganze Aufnahme;
+- „Erkennung“: Streaming (kürzeste Wartezeit, kostet etwa 2,6-mal mehr), in Teilen (Standard) oder ganze Aufnahme. Seit Alpha 9 nutzt die Erkennung die neueren Qwen-audio-3.1-Modelle (`qwen-audio-3.1-asr-flash` für eine ganze Aufnahme und für Teile, `qwen-audio-3.1-asr-flash-streaming` für den Stream). Eine Aufnahme ohne Sprache ergibt einen leeren Text und keinen Fehler. Das Audio geht an denselben Dienst (Alibaba Cloud) wie bisher. Die früheren Modelle lassen sich weiter mit einer Zeile in der Einstellungsdatei wählen; es gibt dafür keinen Bildschirm;
 - „Wenn die Qwen-Erkennung scheitert, DeepSeek nutzen“ (standardmäßig aus; braucht den DeepSeek-Schlüssel; die Aufnahme geht dann an DeepSeek);
 - „Längste Aufnahme“: 2 (Standard), 5, 10 oder 15 Minuten; höchstens 4 bei ganzer Aufnahme;
 - „Websuchen pro Anfrage“: 3 (Standard), 5, 7 oder 10;
@@ -322,7 +326,7 @@ Eine Chat-Vorlage ist eine fertige Art von Chat mit eigenen Regeln. Ein gutes Be
 
 ### Was dieser Alpha-Build hat
 
-Dieser Build hat zwei Testvorlagen, „Test lesson“ und „Test plain“, die zum Ausprobieren der Funktion da sind, und eine englische Vorlage mit Alltagssätzen und Wörtern. Außerdem gibt es ein Beispiel zum Üben von Spanisch. Builds für App-Stores haben keine Vorlage eingebaut: Dort lädst du eine aus einer Datei (siehe unten).
+Dieser Build hat diese Vorlagen eingebaut: „English for work“ und „English for daily routine“ (Themen mit Sätzen, Wörtern und Gesprächen, Niveau A1 bis C1; beide können als Live-Stunde laufen, siehe unten), „Spanish: deliveries and returns“ für kastilisches Spanisch und „Test plain“ zum Ausprobieren der Funktion. Builds für App-Stores haben keine Vorlage eingebaut: Dort lädst du eine aus einer Datei (siehe unten).
 
 ### Einen Chat aus einer Vorlage beginnen
 
@@ -342,6 +346,16 @@ Das Formular kann enthalten:
 Drück die Aufnahmetaste und sprich wie in jedem Chat. Die Vorlage sagt dem Assistenten, wie er die Stunde führt, zum Beispiel immer nur eine Frage zu stellen und immer nur eine Sache zu korrigieren. Eine Vorlage kann auch eine eigene Sprache für Sprachbefehle und Antworten festlegen; sie ersetzt dann deine Wahl in ihren Chats, und der Ladebildschirm sagt es dir.
 
 In einer Stunde funktionieren immer ein paar ständige Befehle, ohne das KI-Modell. Sie gelten in den Befehlssprachen der Vorlage (der Ladebildschirm nennt sie): Die englischen Vorlagen dieses Builds nehmen englische Sätze, und eine Vorlage, die keine Sprache nennt, behält deine eigenen Befehlssprachen. Die ständigen Befehle sind: „neuer Chat“, „vorheriger Chat“, „wiederhole“, „überspringe die Antwort“, „lauter“, „leiser“, „sprich langsamer“, „sprich schneller“, „Pause“ und „Stopp“. „Verlasse den Chat“ (auch „schließe den Chat“) verlässt die Stunde sofort und öffnet einen neuen gewöhnlichen Chat. Andere Befehle (Musik, Timer, Notizen und so weiter) funktionieren nur, wenn die Vorlage sie erlaubt. Sonst hörst du „Das ist hier nicht verfügbar.“, und die Anfrage wird nicht ausgeführt. Sag „verlasse den Chat“, um zu gehen und dort zu fragen.
+
+### Live-Stunde: sprechen und die Antwort per Stimme hören
+
+Das gibt es nur im vollen Build (`share`) und nur bei Vorlagen, die es erlauben: „English for work“ und „English for daily routine“. Das Modell einer Live-Stunde hört dir zu und antwortet per Stimme, korrigiert immer nur einen Fehler (es zitiert ihn und nennt den richtigen Satz) und stellt die nächste Frage.
+
+1. Wähle beim Beginn des Chats im Formular „Antwort: Live (Sprachgespräch)“ (Standard ist „Normal“). In einem schon offenen Chat schaltet die Taste „Live-Sprachmodus“, das erste Symbol der rechten Gruppe in der oberen Reihe, Live ein und aus; die Umschaltung wartet, bis eine gesprochene Antwort zu Ende ist.
+2. Noch ist nichts verbunden. Die Verbindung öffnet sich beim ersten Druck auf die Sprechtaste. Halte die Taste gedrückt und sprich, dann lass los, um die Antwort zu hören. Das Mikrofon ist nur offen, solange du die Taste hältst. Drückst du die Taste, während das Modell spricht, bricht es ab, und was du sagst, ist deine Antwort. Die Aufnahmetaste zeigt, dass das Mikrofon offen ist.
+3. „Stopp“ beendet die Stunde; der Chat bleibt und kann gelesen werden. „Wiederholen“ spielt die letzte Antwort noch einmal. „Neuer Chat“ beendet die Stunde und öffnet einen neuen Chat. Die Befehle „sprich langsamer“ und „sprich schneller“ funktionieren in einer Live-Stunde nicht, weil das Mikrofon ihr gehört; nutze die Tempo-Taste des Chats.
+
+Deine Stimme geht an Alibaba Cloud (Qwen realtime), solange du die Taste hältst, und die App speichert den Text der Stunde, nicht das Audio (siehe die Datenschutzerklärung). Eine Live-Stunde kostet nach unserer Messung etwa 3 US-Cent pro 10 Minuten. Sie hat noch keine Längenbegrenzung: Beende sie, wenn du fertig bist. Bricht das Netz ab, hörst du einen kurzen Satz, und die Stunde endet; die bisherigen Wortwechsel bleiben im Chat.
 
 ### Die Stunde beenden und die Auswertung
 

@@ -279,6 +279,10 @@ En la pantalla: toca un chat de la lista para abrirlo. Mantén pulsado un chat p
 
 También puedes borrar el chat abierto con la voz: «borra este chat». La aplicación pregunta antes; responde «sí, borrar» o «no». Un chat borrado se queda 7 días en la papelera: di «restaura el chat», o usa la línea «Papelera» al final de la lista de chats.
 
+### Un chat nuevo tras una pausa
+
+En Ajustes, Memoria hay dos filas: «Chat nuevo tras una pausa» (Nunca, 30 minutos, 2 horas o 6 horas; por defecto, Nunca) y «Chat nuevo de lección tras una pausa» (Nunca, 15 minutos, 30 minutos, 1 hora o 2 horas; por defecto, 30 minutos). Cuando el chat abierto lleva en silencio más tiempo que lo elegido, tu siguiente petición va a un chat nuevo y el anterior queda en la lista. Antes, la aplicación lo dice con sus propias palabras («Chat nuevo: la pausa fue de unas 2 horas.» o «Chat nuevo: la lección ha terminado.»), sin nombrar el chat anterior. Un chat que abres a mano desde la lista cuenta su pausa desde el momento en que lo abres, y una lección terminada que abres a mano continúa en ese chat. El título que la aplicación da a un chat al cerrarlo son ahora unas pocas palabras que nombran el tema; un título que pusiste tú nunca se cambia.
+
 ### Memoria
 
 El asistente puede guardar entre chats datos breves sobre ti. En Ajustes, Memoria aparecen por temas; puedes cambiarlos o borrarlos, o desactivar la memoria. Con la voz: «qué sabes de mí», «olvida todo sobre los coches». Mantén pulsado un chat y elige «Temas…» para ver o fijar sus temas. La opción «Chats anteriores por tema en un chat nuevo» está desactivada por defecto.
@@ -297,7 +301,7 @@ Bajo el encabezado «Voz» eliges una voz para cada idioma de la voz sintética 
 La respuesta en directo está en la página «Detallado», bajo el encabezado «Respuesta», el interruptor «Respuesta en directo». Está desactivado por defecto y funciona con el modelo de voz más nuevo. Una respuesta larga empieza entonces a sonar a los pocos segundos, mientras todavía se está escribiendo. Parar, una grabación nueva, «Saltar la respuesta» y la pausa funcionan como antes, y «Repetir» reproduce la respuesta guardada. Si el audio llega más despacio de lo que se reproduce, el reproductor espera una reserva de unos segundos («Reserva de voz cuando el audio llega despacio», activada por defecto) y el chat muestra «Esperando la voz…».
 
 La página «Detallado» contiene también:
-- «Reconocimiento de voz»: en directo (la espera más corta, cuesta unas 2,6 veces más), por partes (predeterminado) o grabación entera;
+- «Reconocimiento de voz»: en directo (la espera más corta, cuesta unas 2,6 veces más), por partes (predeterminado) o grabación entera. Desde la alfa 9 el reconocimiento usa los modelos más nuevos de Qwen audio 3.1 (`qwen-audio-3.1-asr-flash` para una grabación entera y para las partes, `qwen-audio-3.1-asr-flash-streaming` para la emisión en directo). Una grabación sin voz da un texto vacío y no un error. El audio va al mismo servicio (Alibaba Cloud) que antes. Los modelos anteriores se pueden elegir todavía con una línea del archivo de ajustes; no hay pantalla para ello;
 - «Si falla el reconocimiento de Qwen, usar DeepSeek» (desactivado por defecto; necesita la clave de DeepSeek; la grabación va entonces a DeepSeek);
 - «Grabación más larga»: 2 (predeterminado), 5, 10 o 15 minutos; 4 como máximo para una grabación entera;
 - «Búsquedas web por petición»: 3 (predeterminado), 5, 7 o 10;
@@ -322,7 +326,7 @@ Una plantilla de chat es una clase de chat ya preparada, con sus propias reglas.
 
 ### Qué trae esta compilación alfa
 
-Esta compilación trae dos plantillas de prueba, «Test lesson» y «Test plain», que sirven para probar la función, y una plantilla en inglés de frases y palabras de uso diario. También trae un ejemplo para practicar español, «Spanish: deliveries and returns». Los títulos de las plantillas son datos de cada una y por ahora están en inglés. Las compilaciones hechas para las tiendas de aplicaciones no traen ninguna plantilla incorporada: allí cargas una desde un archivo (consulta más abajo).
+Esta compilación trae estas plantillas incorporadas: «English for work» y «English for daily routine» (temas de frases, palabras y conversación, nivel de A1 a C1; las dos pueden ir como clase en vivo, consulta más abajo), «Spanish: deliveries and returns» para practicar español de España, y «Test plain» para probar la función. Los títulos de las plantillas son datos de cada una y por ahora están en inglés. Las compilaciones hechas para las tiendas de aplicaciones no traen ninguna plantilla incorporada: allí cargas una desde un archivo (consulta más abajo).
 
 ### Empezar un chat a partir de una plantilla
 
@@ -342,6 +346,16 @@ El formulario puede tener:
 Pulsa el botón de grabar y habla como en cualquier chat. La plantilla le dice al asistente cómo dirigir la clase, por ejemplo hacer una sola pregunta cada vez y corregir una sola cosa cada vez. Una plantilla también puede fijar su propio idioma para los comandos de voz y para las respuestas; entonces sustituye a tu elección en sus chats, y la pantalla de carga te lo dice.
 
 Dentro de una clase siempre funcionan unos pocos comandos permanentes, sin el modelo de IA. Funcionan en los idiomas de comandos de la plantilla (la pantalla de carga los indica): la plantilla en español de esta compilación admite frases en español, y una plantilla que no indica idioma mantiene tus propios idiomas de comandos. Los comandos permanentes son, por ejemplo: «nuevo chat», «chat anterior», «repite», «salta la respuesta», «sube el volumen», «baja el volumen», «habla más despacio», «habla más rápido» y «para». Los demás comandos (música, temporizadores, notas, etc.) funcionan solo si la plantilla los permite. Si no, oyes que no está disponible aquí y la petición no se ejecuta. Para preguntar otra cosa, abre un chat normal con el botón «Nuevo» de la pestaña Agente.
+
+### Clase en vivo: habla y oye la respuesta con la voz
+
+Esto solo existe en la compilación completa (share) y solo para las plantillas que lo permiten: «English for work» y «English for daily routine». El modelo de una clase en vivo te escucha y responde con la voz, corrige un solo error cada vez (lo cita y da la frase corregida) y hace la pregunta siguiente.
+
+1. Al empezar el chat, elige «Respuesta: En vivo (conversación de voz)» en el formulario (por defecto es «Normal»). En un chat que ya está abierto, el botón «Modo de voz en vivo», el primer icono del grupo de la derecha de la fila superior, activa y desactiva el modo en vivo; el cambio espera a que termine una respuesta hablada.
+2. Todavía no hay nada conectado. La conexión se abre en tu primera pulsación de la tecla de hablar. Mantén pulsada la tecla y habla, y suéltala para oír la respuesta. El micrófono está abierto solo mientras mantienes la tecla. Si pulsas la tecla mientras el modelo habla, lo cortas, y lo que digas es tu respuesta. El botón de grabar muestra que el micrófono está abierto.
+3. «Para» termina la clase; el chat se queda y se puede leer. «Repite» reproduce de nuevo la última respuesta. «Nuevo chat» termina la clase y abre un chat nuevo. Los comandos «habla más despacio» y «habla más rápido» no funcionan en una clase en vivo, porque el micrófono es suyo; usa el botón de velocidad del chat.
+
+Tu voz va a Alibaba Cloud (Qwen realtime) mientras mantienes la tecla, y la aplicación guarda el texto de la clase, no el audio (consulta la política de privacidad). Una clase en vivo cuesta unos 3 céntimos de dólar por cada 10 minutos según nuestra medición. Todavía no tiene límite de duración: páralo cuando termines. Si se corta la red, oyes una frase corta y la clase termina; los turnos hechos hasta ese momento se quedan en el chat.
 
 ### Terminar la clase y la revisión
 

@@ -277,6 +277,10 @@ On the screen: tap a chat in the list to open it. Press and hold a chat to copy 
 
 You can also delete the open chat by voice: "delete this chat". The app asks first; answer "yes, delete" or "no". A deleted chat stays in the trash for 7 days: say "restore the chat", or use the "Trash" line at the end of the chat list.
 
+### A new chat after a pause
+
+Settings, Memory has two rows: "New chat after a pause" (Never, 30 minutes, 2 hours or 6 hours; the default is Never) and "New lesson chat after a pause" (Never, 15 minutes, 30 minutes, 1 hour or 2 hours; the default is 30 minutes). When the open chat has been silent longer than the choice, your next request goes into a new chat and the old one stays in the list. The app first says so in its own words ("New chat: the pause was about 2 hours." or "New chat: the lesson is finished."), without naming the old chat. A chat that you open by hand from the list counts its pause from the moment you open it, and a finished lesson that you open by hand goes on in that chat. The title that the app gives a chat when it is closed is now a few words that name the topic; a title you set yourself is never changed.
+
 ### Memory
 
 The assistant can keep short facts about you between chats. In Settings, Memory they are listed by topic; you can change or delete them or switch memory off. By voice: "what do you remember about me", "forget everything about cars". Long press a chat and choose "Topics…" to see or set its topics. The option "Past chats by topic in a new chat" is off by default.
@@ -295,7 +299,7 @@ Under the heading "Voice" you choose a voice for each speech language (male voic
 The streamed answer is on the page "Detailed", under the heading "Answer", the switch "Streamed answer". It is off by default and works with the newer speech model. A long answer then starts to sound within a few seconds, while it is still being written. Stop, a new recording, Skip answer and Pause work as before, and Replay plays the saved answer. If the audio arrives slower than it plays, the player waits for a few seconds of reserve ("Speech reserve when audio arrives slowly", on by default) and the chat shows "Waiting for speech...".
 
 The page "Detailed" also holds:
-- "Recognition": streaming (shortest wait, costs about 2.6 times more), in parts (default) or whole recording;
+- "Recognition": streaming (shortest wait, costs about 2.6 times more), in parts (default) or whole recording. Since alpha 9 recognition uses the newer Qwen audio 3.1 models (`qwen-audio-3.1-asr-flash` for a whole recording and for parts, `qwen-audio-3.1-asr-flash-streaming` for the stream). A recording with no speech gives an empty text and not an error. The audio goes to the same service (Alibaba Cloud) as before. The former models can still be chosen with a line in the settings file; there is no screen for it;
 - "If Qwen recognition fails, use DeepSeek" (off by default; needs the DeepSeek key; the recording then goes to DeepSeek);
 - "Longest recording": 2 (default), 5, 10 or 15 minutes; 4 at most for a whole recording;
 - "Web searches per request": 3 (default), 5, 7 or 10;
@@ -320,7 +324,7 @@ A chat template is a ready-made kind of chat with its own rules. A good example 
 
 ### What this alpha build has
 
-This build has two test templates, "Test lesson" and "Test plain", which are for trying the feature, and an English template of everyday phrases and words. It also has an example for Spanish practice. Builds made for stores come with no template built in: there you load one from a file (see below).
+This build has these templates built in: "English for work" and "English for daily routine" (phrase, word and conversation topics, level A1 to C1; both may run as a live lesson, see below), "Spanish: deliveries and returns" for Castilian Spanish, and "Test plain" for trying the feature. Builds made for stores come with no template built in: there you load one from a file (see below).
 
 ### Start a chat from a template
 
@@ -340,6 +344,16 @@ The form may have:
 Press the record button and speak as in any chat. The template tells the assistant how to lead the lesson, for example to ask one question at a time and to correct one thing at a time. A template may also set its own language of voice commands and of answers; these then replace your choice in its chats, and the loading screen tells you so.
 
 Inside a lesson a few permanent commands always work, without the AI model. They work in the command languages of the template (the loading screen names them): the English templates of this build take English phrases, and a template that names no language keeps your own command languages. The permanent commands are: "new chat", "previous chat", "repeat", "skip the answer", "louder", "quieter", "speak slower", "speak faster", "pause" and "stop". "Exit chat" (also "close the chat", "leave this chat") leaves the lesson at once and opens a new ordinary chat. Other commands (music, timers, notes and so on) work only if the template allows them. If not, you hear "That is not available here." and the request is not carried out. Say "exit chat" to leave and ask there.
+
+### Live lesson: speak and hear the reply by voice
+
+This is only in the full (share) build and only for templates that allow it: "English for work" and "English for daily routine". The model of a live lesson listens to you and answers by voice, corrects one mistake at a time (it quotes it and gives the corrected phrase) and asks the next question.
+
+1. When you start the chat, choose "Answer: Live" in the form (the default is "Ordinary"). In a chat that is already open, the Live button, the first icon of the right group in the top row, switches Live on and off; the switch waits until a spoken answer is finished.
+2. Nothing is connected yet. The connection opens at your first press of the talk key. Press and hold the key and speak, then let go to hear the reply. The microphone is open only while you hold the key. Pressing the key while the model speaks cuts it, and what you say is your answer. The record button shows that the microphone is open.
+3. "Stop" ends the lesson; the chat stays and can be read. "Repeat" plays the last reply again. "New chat" ends the lesson and opens a new chat. The commands "speak slower" and "speak faster" do not work in a live lesson, because the microphone belongs to it; use the speed button of the chat.
+
+Your voice goes to Alibaba Cloud (Qwen realtime) while you hold the key, and the app stores the text of the lesson, not the audio (see the privacy policy). A live lesson costs about 3 US cents per 10 minutes by our measurement. It has no length limit yet: stop it when you are done. If the network breaks, you hear one short sentence and the lesson ends; the turns so far stay in the chat.
 
 ### Finish the lesson and the review
 

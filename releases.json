@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "0.2.0-alpha.9",
+      "tag": "v0.2.0-alpha.9",
+      "date": "2026-12-19",
+      "channel": "alpha",
+      "file": "audio-agent-0.2.0-alpha.9.apk",
+      "sha256": "d1ffe492909bc7afb1f6a7f4aedabe342d557b5b939c6f440ee3f37242f657c2",
+      "size": 11825959,
+      "notes": "Alpha 9 moves speech recognition to the newer Qwen models (qwen-audio-3.1) for the whole recording, the parts, the live stream and the lesson transcript; silence now gives an empty text instead of an error. It adds Live lessons, a speech-to-speech mode for language practice (the talk key opens a conversation, the model answers by voice, corrects one mistake and asks the next question; the audio goes to Alibaba Cloud in real time), a \"new chat after a pause\" setting, shorter chat titles, a check that keeps long spoken commands out of the chat text, and two beginner topics about work for English lessons. Several fixes. Still an alpha: some checks of the new parts on a real phone are still open."
+    },
+    {
       "version": "0.2.0-alpha.8",
       "tag": "v0.2.0-alpha.8",
       "date": "2026-12-13",

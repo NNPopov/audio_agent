@@ -84,6 +84,8 @@ Die Sätze gelten in den Befehlssprachen der Vorlage (der Ladebildschirm nennt s
 - „Verlasse den Chat.“ Auch „schließe den Chat“ und „raus aus dem Chat“. Die Sprachausgabe stoppt, die Stunde bleibt erhalten, und ein neuer gewöhnlicher Chat öffnet sich. Nach einer Pause oder „und“ läuft die nächste Anfrage schon im neuen Chat: „verlasse den Chat und finde den Chat über Logging“. In einem gewöhnlichen Chat sind diese Sätze gewöhnliche Anfragen.
 - Die Stunde beenden (die Auswertung): „beende das Gespräch“, „Auswertung“, „werte das Gespräch aus“ in einer Vorlage, die eine Auswertung hat. Die Auswertung wird in den Chat geschrieben und vorgelesen, danach öffnet sich ein neuer gewöhnlicher Chat. Gibt es seit der letzten Auswertung nichts Neues, sagt die App es.
 
+**In einer Live-Stunde** (voller Build, eine Vorlage, die Live erlaubt; siehe die Anleitung, „Live-Stunde“). Die Sprechtaste hält das Mikrofon: Halte sie gedrückt und sprich, lass los, um die Antwort zu hören. „Stopp“ (die Stopp-Taste) beendet die Stunde, „wiederholen“ (die Wiederholen-Taste) spielt die letzte Antwort noch einmal ab, „neuer Chat“ beendet sie und öffnet einen neuen Chat. In einer Live-Stunde wird kein gesprochener Befehl ausgewertet, weil alles, was du sagst, an die Stunde geht; deshalb funktionieren „sprich langsamer“ und „sprich schneller“ dort nicht: Nutze die Tempo-Taste.
+
 **Über das Modell.** Alles andere, was die Vorlage erlaubt, zum Beispiel Musik in einer Vorlage mit der Gruppe Musik. Das Modell weiß, dass der Rest hier nicht verfügbar ist.
 
 ## Die Antwort {#answer}
