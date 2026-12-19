@@ -65,3 +65,5 @@ For a language code `xx`:
 3. Run `tools/build-site.ps1` and `tools/check-site.ps1`. Every page then links the new language, and `privacy/` offers it to browsers that prefer it. Commit.
 
 A language is published only when all five files exist (json, policy, terms, guide, commands); do not add one json without its policy.
+
+A new language also needs a `README.xx.md` (a translation of `README.md`, with a model-translation note) and its entry in the language switch line under the title of every README.

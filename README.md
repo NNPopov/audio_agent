@@ -1,6 +1,6 @@
 # Audio Agent
 
-**English** | [Русский](README.ru.md)
+**English** | [Русский](README.ru.md) | [Deutsch](README.de.md) | [Українська](README.uk.md) | [Español](README.es.md)
 
 A voice assistant for Android that works with one button, a Bluetooth remote control or a keyboard. It is made first of all for blind and low-vision people and for people with limited use of their hands or other disabilities, and for anyone who needs to control a phone by voice without touching the screen. It is not a tool for single commands: it holds a long conversation, the chat goes on for many turns and keeps its context, and you can attach a document to a chat and discuss it by voice.
 
@@ -17,7 +17,7 @@ What it can do, all by voice:
 - Skip the answer that is being spoken, rephrase your last question, light and dark themes.
 - Hear earlier answers again by voice or with the play button on a message, and jump back or forward inside a spoken answer.
 
-**Languages.** Voice (commands, spoken phrases, help): English, Russian, German, Spanish (German and Spanish are new and not yet proofread by a native-level reader). App screens: English, Russian, German, Spanish, Ukrainian. Ukrainian is the interface only: the app does not understand or speak Ukrainian.
+**Languages.** Voice (commands, spoken phrases, help): English, Russian, German, Spanish (German and Spanish are new and not yet proofread by a native-level reader; the Spanish text on this site is machine-written). App screens: English, Russian, German, Spanish, Ukrainian. Ukrainian is the interface only: the app does not understand or speak Ukrainian.
 
 **Web page and downloads:** https://nnpopov.github.io/audio_agent/ (English, Russian, German, Spanish and Ukrainian)
 
